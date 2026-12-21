@@ -43,9 +43,10 @@ countdown line a ~2.2 s gap, then a "Time's up!" line) and run `python3 kvo.py k
 4. `python3 glitch_scan2.py <scan dir of 54x96 pngs> bad.json` on downscaled frames; re-render anything flagged.
 5. Music: `uv run $BEATS <name> --synth ...` inside /home/claude/aud (see pipeline.env), SFX cue list + entry in `mixer.py` CONF,
    captions mapping in `subs.py`, then `./finish2.sh <name> <frames dir>`. ffprobe the result, pull 5 frames and look.
-6. Host the mp4 for Buffer: copy to `videos/` in reel-media, commit, push, use the commit-pinned raw URL
+6. **QA GATE (mandatory): open `pipeline/QA_GATE.md`, run every item on the final mp4, fix + re-render until all PASS (max 3 rounds). Record the result in state.json. NEVER host/schedule/post before it passes.**
+7. Host the mp4 for Buffer: copy to `videos/` in reel-media, commit, push, use the commit-pinned raw URL
    (`https://raw.githubusercontent.com/AnkurN1/reel-media/<sha>/videos/<file>`), `upload_asset`, then `git rm` it again.
-7. Schedule in Buffer (see above), verify status, then append to `state.json` (episode / puzzle + post id) and commit + push.
+8. Schedule in Buffer (see above), verify status, then append to `state.json` (episode / puzzle + post id) and commit + push.
 
 ## Captions for posts
 Hook line, one-line setup, CTA (comment answer / save / send to the smartest friend / follow), 5-6 hashtags.
