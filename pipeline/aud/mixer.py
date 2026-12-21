@@ -203,7 +203,24 @@ def cues_apples():
           (30.0, chord(0.14, 1.4, 440.0)), (34.7, chord(0.16, 1.6, 349.2)), (36.6, whoosh(0.18)), (41.0, bell(0.22, 1175))]
     return c
 
+def cues_bears3():
+    # Part 3: army returns, likes -> puppies, X stamps, puppy eyes, melt, CTA
+    c = [(0.3, whoosh(0.22))]
+    t = 0.5
+    while t < 5.4: c.append((t, thump(0.4 if t < 3.7 else 0.5))); t += 0.5
+    c += [(3.8, impact(0.6)), (5.55, skid(0.35)), (8.4, pop(0.2))]
+    for k, t0 in enumerate([10.15, 10.35, 10.55, 10.75, 10.95]): c.append((t0, 0.22 * sine(600 + 150 * k, 0.12, 1400 + 200 * k) * env(int(0.12 * SR), 0.002, 0.04)))
+    c += [(11.41, pop(0.25)), (12.36, impact(0.45)), (12.4, trombone(0.12)), (13.64, pop(0.25)), (14.59, impact(0.45))]
+    c += [(19.3, shimmer(0.14, 0.8)), (21.2, chord(0.14, 2.2, 349.2))]
+    for k in range(6): c.append((21.25 + k * 0.25, pop(0.12)))
+    c += [(23.95, impact(0.7)), (25.9, whoosh(0.15, 0.8))]
+    for k in range(14): c.append((26.0 + k * 0.17 + 0.05 * rng.random(), pop(0.1)))
+    c += [(28.7, chord(0.16, 2.0, 392.0)), (31.0, bell(0.2, 1046)), (34.3, whoosh(0.18))]
+    c += [(36.75, pop(0.25)), (37.96, pop(0.25)), (39.1, pop(0.25)), (40.5, chord(0.18, 2.4, 349.2)), (41.6, bell(0.22, 1175))]
+    return c
+
 CONF = {
+    "bears3": ("/home/claude/vo/kbears3/vo.wav", "bears3", cues_bears3, 0.3),
     "apples": ("/home/claude/vo/kapples/vo.wav", "apples", cues_apples, 0.28),
     "boxes": ("/home/claude/vo/kboxes/vo.wav", "boxes", cues_boxes, 0.28),
     "castle": ("/home/claude/vo/kcastle/vo.wav", "castle", cues_castle, 0.3),

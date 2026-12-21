@@ -3,7 +3,7 @@
 import json, re, sys
 
 name = sys.argv[1]
-tl = json.load(open(f"/home/claude/vo/{ {'bears': 'kbears2', 'castle': 'kcastle', 'riddle': 'kriddle_v2', 'boxes': 'kboxes', 'apples': 'kapples'}[name] }/timeline.json"))
+tl = json.load(open(f"/home/claude/vo/{ {'bears': 'kbears2', 'castle': 'kcastle', 'riddle': 'kriddle_v2', 'boxes': 'kboxes', 'bears3': 'kbears3', 'apples': 'kapples'}[name] }/timeline.json"))
 COL = {"narr": "&H00FFFFFF", "traveler": "&H0058D8FF", "guard": "&H008F8FFF", "general": "&H006FB0FF", "puppy": "&H00F0C8A8"}
 
 def ts(t):
@@ -43,6 +43,11 @@ if name == "castle":
         n = min(200, int(round(200 * (t - 8.35) / 3.0)))
         out.append(f"Dialogue: 1,{ts(t)},{ts(t + 0.1)},Top,,0,0,0,,VIEWS = BRICKS: {n}\n"); t += 0.1
     out.append(f"Dialogue: 1,{ts(11.4)},{ts(12.5)},Top,,0,0,0,,{{\\fscx120\\fscy120\\t(0,200,\\fscx100\\fscy100)}}200 BRICKS!\n")
+if name == "bears3":
+    out.append(f"Dialogue: 1,{ts(9.4)},{ts(11.3)},Top,,0,0,0,,{{\\fad(120,100)}}5 LIKES = 5 PUPPIES\n")
+    out.append(f"Dialogue: 1,{ts(11.36)},{ts(13.55)},Top,,0,0,0,,{{\\fad(120,100)}}0 COMMENTS = NO MECH\n")
+    out.append(f"Dialogue: 1,{ts(13.6)},{ts(15.8)},Top,,0,0,0,,{{\\fad(120,100)}}0 SHARES = NO JET\n")
+    out.append(f"Dialogue: 1,{ts(36.7)},{ts(42.9)},Top,,0,0,0,,{{\\fad(150,150)}}LIKE  COMMENT  SHARE\\NPART 4 IS COMING\n")
 if name in ("riddle", "boxes", "apples"):
     P, D = tl["think"] if name == "riddle" else (15.7, 6.1) if name == "boxes" else (20.9, 5.9)
     out.append(f"Dialogue: 1,{ts(P + 0.1)},{ts(P + D - 0.4)},Top,,0,0,0,,{{\\fad(150,150)}}PAUSE AND THINK\n")

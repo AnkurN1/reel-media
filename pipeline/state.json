@@ -4,7 +4,7 @@
   "snip_farming": {
    "channel": "6b2534cdb77058c0400f9823",
    "posts_per_day": 1,
-   "post_time_ist": "08:00"
+   "post_time_ist": "19:00"
   },
   "viral_ai_clash": {
    "channel": "6b268b21b77058c0402400b3",
@@ -35,9 +35,40 @@
     "ig": "https://www.instagram.com/reel/DhMaO6gt3m9/",
     "buffer_post": "6b278135544619e160ee51c2",
     "film": "bears.ts"
+   },
+   {
+    "n": 3,
+    "name": "Puppy Eyes: bears return bigger ('no picnics!'); Part 2's real engagement (5 likes, 0 comments, 0 shares as of 21 Dec ~16:00 IST) = 5 extra puppies, no mech, no jet; six puppies do head tilts + puppy eyes, the army melts, general offers belly rubs; general holds a new plan. CTA: like = +1 puppy, comment = mech, share = jet; 'See you in part four'",
+    "ig": null,
+    "buffer_post": "6b2959fe4dfb42af070ca844",
+    "film": "bears3.ts",
+    "posted": "2026-12-21 ~22:25 IST (late: workspace restart killed the render; shareNow)",
+    "part2_metrics_used": {
+     "likes": 5,
+     "comments": 0,
+     "shares": 0,
+     "views": 143
+    },
+    "qa": {
+     "hook_0_3s": "PASS (army marching + 'Part three... Bigger')",
+     "new_every_2_4s": "PASS (12 shots)",
+     "payoff_last_third": "PASS (melt + belly rubs)",
+     "next_part_setup": "PASS",
+     "length": "PASS 43.1 s",
+     "original_kid_friendly": "PASS",
+     "engagement_mechanic": "PASS (real numbers shown on screen)",
+     "continuity": "PASS",
+     "voices": "PASS locked cast narr/general/puppy",
+     "loudness": "PASS -14.1 LUFS, TP -2.3",
+     "glitch_scan": "PASS 0/1292",
+     "frames_checked": "8 frames viewed",
+     "captions": "PASS readable, faces clear",
+     "file": "PASS 1080x1920 h264/aac 30fps",
+     "not_duplicate": "PASS"
+    }
    }
   ],
-  "next": "Part 3: read Part 2's likes/comments/shares (Buffer get_post includeMetrics, or public counts) and build the puppy's army from them: one puppy per like (cap the crowd visually, show the real number in a counter), the mech if there were comments, the jet if there were shares. The bears return; the puppy's side wins in a fun, non-violent way. End with a new CTA for Part 4."
+  "next": "Part 4: read Part 3's likes/comments/shares (Buffer get_post includeMetrics on 6b2959fe4dfb42af070ca844) and add to the 6 puppies: +1 puppy per like (cap crowd visually, real number on screen), mech if any comments, jet if any shares. The general reveals his new plan (kid-friendly, e.g. the bears bring their own puppy-eyes champion / a giant honey cake). Puppies win in a fun non-violent way. New CTA for Part 5. Note: full render at ~13 s/frame per worker = ~75 min; start renders by 17:00 IST for a 19:00 slot."
  },
  "viral_puzzles_done": [
   {
@@ -70,6 +101,7 @@
    "slot": "19:00",
    "post": "6b2943a1b8d896cf24feb36e",
    "note": "posted late (20:50 IST) via shareNow after render interruption"
-  }
+  },
+  "2026-12-21: routine skipped (Part 2 already posted 08:01 IST); owner said post Part 3 anyway; posted late ~22:25 IST via shareNow after a workspace restart interrupted rendering."
  ]
 }
