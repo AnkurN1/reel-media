@@ -3,7 +3,7 @@
 import json, re, sys
 
 name = sys.argv[1]
-tl = json.load(open(f"/home/claude/vo/{ {'bears': 'kbears2', 'castle': 'kcastle', 'riddle': 'kriddle_v2', 'boxes': 'kboxes'}[name] }/timeline.json"))
+tl = json.load(open(f"/home/claude/vo/{ {'bears': 'kbears2', 'castle': 'kcastle', 'riddle': 'kriddle_v2', 'boxes': 'kboxes', 'apples': 'kapples'}[name] }/timeline.json"))
 COL = {"narr": "&H00FFFFFF", "traveler": "&H0058D8FF", "guard": "&H008F8FFF", "general": "&H006FB0FF", "puppy": "&H00F0C8A8"}
 
 def ts(t):
@@ -43,11 +43,16 @@ if name == "castle":
         n = min(200, int(round(200 * (t - 8.35) / 3.0)))
         out.append(f"Dialogue: 1,{ts(t)},{ts(t + 0.1)},Top,,0,0,0,,VIEWS = BRICKS: {n}\n"); t += 0.1
     out.append(f"Dialogue: 1,{ts(11.4)},{ts(12.5)},Top,,0,0,0,,{{\\fscx120\\fscy120\\t(0,200,\\fscx100\\fscy100)}}200 BRICKS!\n")
-if name in ("riddle", "boxes"):
-    P, D = tl["think"] if name == "riddle" else (15.7, 6.1)
+if name in ("riddle", "boxes", "apples"):
+    P, D = tl["think"] if name == "riddle" else (15.7, 6.1) if name == "boxes" else (20.9, 5.9)
     out.append(f"Dialogue: 1,{ts(P + 0.1)},{ts(P + D - 0.4)},Top,,0,0,0,,{{\\fad(150,150)}}PAUSE AND THINK\n")
     for k in range(5):
         t0 = P + 0.5 + k
         out.append(f"Dialogue: 2,{ts(t0)},{ts(t0 + 0.95)},Big,,0,0,0,,{{\\an5\\pos(200,840)\\fscx150\\fscy150\\t(0,180,\\fscx100\\fscy100)\\fad(0,120)\\c&H{'0058D8FF' if k < 3 else '003B3BFF'}&}}{5 - k}\n")
+if name == "apples":
+    out.append(f"Dialogue: 1,{ts(0.05)},{ts(3.1)},Top,,0,0,0,,{{\\fad(100,150)}}9 OUT OF 10 GET THIS WRONG\n")
+    out.append(f"Dialogue: 1,{ts(27.6)},{ts(30.0)},Top,,0,0,0,,{{\\fscx130\\fscy130\\t(0,200,\\fscx100\\fscy100)\\c&H0058FF7F&}}YOU HAVE 2!\n")
+    out.append(f"Dialogue: 1,{ts(30.0)},{ts(32.2)},Top,,0,0,0,,{{\\fad(100,100)}}1 LEFT ON THE TABLE\n")
+    out.append(f"Dialogue: 1,{ts(32.2)},{ts(34.6)},Top,,0,0,0,,{{\\fad(100,100)}}2 IN YOUR HANDS\n")
 open(f"/home/claude/aud/{name}/subs.ass", "w").write("".join(out))
 print(name, len(out) - 1, "captions")

@@ -192,7 +192,19 @@ def cues_boxes():
     c += [(41.0, bell(0.22, 1175)), (41.8, whoosh(0.18))]
     return c
 
+def cues_apples():
+    c = [(0.3, whoosh(0.2)), (3.6, pop(0.22))]
+    for t0 in [8.15, 8.45]: c += [(t0, whoosh(0.15, 0.4)), (t0 + 0.4, pop(0.2))]
+    for t0 in [12.84, 15.75]: c += [(t0, impact(0.4)), (t0, pop(0.18))]
+    P = 20.9
+    for k in range(5):
+        c += [(P + 0.5 + k, tick(0.34, True)), (P + 0.5 + k, heartbeat(0.3 + 0.04 * k)), (P + 1.0 + k, tick(0.22, False))]
+    c += [(P + 5.55, bell(0.25, 1320)), (P + 5.6, whoosh(0.2, 0.5)), (27.6, pop(0.3)), (27.6, shimmer(0.16, 1.0)),
+          (30.0, chord(0.14, 1.4, 440.0)), (34.7, chord(0.16, 1.6, 349.2)), (36.6, whoosh(0.18)), (41.0, bell(0.22, 1175))]
+    return c
+
 CONF = {
+    "apples": ("/home/claude/vo/kapples/vo.wav", "apples", cues_apples, 0.28),
     "boxes": ("/home/claude/vo/kboxes/vo.wav", "boxes", cues_boxes, 0.28),
     "castle": ("/home/claude/vo/kcastle/vo.wav", "castle", cues_castle, 0.3),
     "bears": ("/home/claude/vo/kbears2/vo.wav", "bears", lambda: cues_bears(), 0.32),

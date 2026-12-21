@@ -1,0 +1,81 @@
+{
+ "lead": 0.3,
+ "tail": 1.6,
+ "lines": [
+  {
+   "who": "narr",
+   "text": "Nine out of ten people get this wrong. Can you?",
+   "gap": 0.3
+  },
+  {
+   "who": "guard",
+   "text": "Solve my riddle, and the apples are free.",
+   "gap": 0.3
+  },
+  {
+   "who": "guard",
+   "text": "There are three apples on my table.",
+   "gap": 0.35
+  },
+  {
+   "who": "guard",
+   "text": "You take away two. How many apples do you have?",
+   "gap": 0.35
+  },
+  {
+   "who": "traveler",
+   "text": "Easy! Three take away two. That's one!",
+   "gap": 0.3
+  },
+  {
+   "who": "guard",
+   "text": "Wrong!",
+   "gap": 0.35
+  },
+  {
+   "who": "traveler",
+   "text": "What? Then it's zero. They're gone!",
+   "gap": 0.3
+  },
+  {
+   "who": "guard",
+   "text": "Wrong again!",
+   "gap": 0.35
+  },
+  {
+   "who": "narr",
+   "text": "Listen again. How many do you have?",
+   "gap": 0.3
+  },
+  {
+   "who": "narr",
+   "text": "Five seconds. Comment your answer first.",
+   "gap": 5.3
+  },
+  {
+   "who": "narr",
+   "text": "Time's up!",
+   "gap": 0.4
+  },
+  {
+   "who": "traveler",
+   "text": "Wait. I took two apples. So I have two!",
+   "gap": 0.3
+  },
+  {
+   "who": "narr",
+   "text": "One apple stays on the table. But he asked how many you have. And you took two.",
+   "gap": 0.3
+  },
+  {
+   "who": "guard",
+   "text": "Fair is fair. Enjoy your apples.",
+   "gap": 0.35
+  },
+  {
+   "who": "narr",
+   "text": "Did you fall for it? Comment yes or no, send it to a friend, and follow for more.",
+   "gap": 0.2
+  }
+ ]
+}
