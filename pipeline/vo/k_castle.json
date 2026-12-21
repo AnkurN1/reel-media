@@ -1,0 +1,71 @@
+{
+ "lead": 0.3,
+ "tail": 1.6,
+ "lines": [
+  {
+   "who": "narr",
+   "text": "A hundred thousand bears. One tiny puppy. You asked how he won.",
+   "gap": 0.3
+  },
+  {
+   "who": "narr",
+   "text": "Simple. You gave him two hundred views.",
+   "gap": 0.5
+  },
+  {
+   "who": "puppy",
+   "text": "Every view is a brick!",
+   "gap": 0.3
+  },
+  {
+   "who": "narr",
+   "text": "Brick by brick. View by view. He built a castle.",
+   "gap": 1.6
+  },
+  {
+   "who": "general",
+   "text": "A castle? Bears, attack!",
+   "gap": 0.3
+  },
+  {
+   "who": "narr",
+   "text": "So the bears charged.",
+   "gap": 0.4
+  },
+  {
+   "who": "puppy",
+   "text": "Fire the honey!",
+   "gap": 1.3
+  },
+  {
+   "who": "narr",
+   "text": "Honey everywhere. Sticky bears. Stuck bears.",
+   "gap": 0.3
+  },
+  {
+   "who": "general",
+   "text": "I can't move my feet!",
+   "gap": 0.4
+  },
+  {
+   "who": "narr",
+   "text": "One by one, the bears gave up and went home.",
+   "gap": 0.6
+  },
+  {
+   "who": "narr",
+   "text": "The puppy won. But deep in the forest, the bears started planning.",
+   "gap": 0.4
+  },
+  {
+   "who": "general",
+   "text": "Next time, we bring everyone.",
+   "gap": 0.5
+  },
+  {
+   "who": "narr",
+   "text": "Follow, so you don't miss the revenge.",
+   "gap": 0.2
+  }
+ ]
+}

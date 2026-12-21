@@ -1,0 +1,21 @@
+{
+  "accounts": {
+    "buffer_org": "6b253413a9a69efa570ee336",
+    "snip_farming": {"channel": "6b2534cdb77058c0400f9823", "posts_per_day": 1, "post_time_ist": "08:00"},
+    "viral_ai_clash": {"channel": "6b268b21b77058c0402400b3", "posts_per_day": 2, "post_time_ist": ["08:00", "19:00"]}
+  },
+  "snip_series": {
+    "title": "100,000 bears vs 1 tiny puppy",
+    "episodes": [
+      {"n": 0, "name": "Original reel (2D): 100,000 bears vs 1 tiny puppy", "ig": null},
+      {"n": 1, "name": "How the puppy won: 200 views -> 200 bricks -> honey castle; bears stuck, go home; General plots revenge ('Next time, we bring everyone')", "ig": "https://www.instagram.com/reel/DhLAtVKzsjX/", "film": "castle.ts"},
+      {"n": 2, "name": "The bears come back with EVERYONE; puppy naps, stops the charge with 'Did anyone bring snacks?', sunset picnic. CTA: like = +1 puppy, comment = puppy MECH, share = fighter jet; 'See you in part three'", "ig": "https://www.instagram.com/reel/DhMaO6gt3m9/", "buffer_post": "6b278135544619e160ee51c2", "film": "bears.ts"}
+    ],
+    "next": "Part 3: read Part 2's likes/comments/shares (Buffer get_post includeMetrics, or public counts) and build the puppy's army from them: one puppy per like (cap the crowd visually, show the real number in a counter), the mech if there were comments, the jet if there were shares. The bears return; the puppy's side wins in a fun, non-violent way. End with a new CTA for Part 4."
+  },
+  "viral_puzzles_done": [
+    {"name": "Two doors, truth guard / liar guard, one question", "film": "riddle.ts", "ig": "https://www.instagram.com/reel/DhLAtR5ueDS/"},
+    {"name": "Three boxes, every label wrong, take one fruit", "film": "boxes.ts", "ig": null}
+  ],
+  "log": []
+}

@@ -1,0 +1,52 @@
+# Daily reel runbook (snip_farming + viral_ai_clash)
+
+Owner's standing instructions (Ankur, Asia/Kolkata):
+- **snip_farming: 1 reel every day, posts at 08:00 IST.** Continues the puppy-vs-bears series (or something new in the same world if the series needs a break).
+- **viral_ai_clash: 2 reels every day, at 08:00 and 19:00 IST.** Dopamine content: puzzles, riddles, brain teasers, short twist stories. Always a hook, a **5-second "PAUSE AND THINK" countdown** before the answer (5-4-3-2-1 with ticks + heartbeat, "comment your answer first"), then a satisfying reveal and a CTA (comment / save / send to a friend / follow).
+- **Post automatically** (owner chose this). Schedule the finished reel in Buffer with `create_post` mode `customScheduled` at the slot time (or `shareNow` if the slot has passed), `metadata.instagram = {type: "reel", shouldShareToFeed: true}`, `schedulingType: "automatic"`. Never re-post or delete anything already live.
+- Content rules: original stories only, never copy another creator's video, characters, script or shots. Classic public-domain puzzles are fine, told in our own words. Kid-friendly, no violence beyond cartoon slapstick (honey, pillows, snacks), no real people, no brands.
+
+## Setup (every run, ~5 min)
+```
+git clone https://github.com/AnkurN1/reel-media.git /home/claude/reel-media   # or git pull
+bash /home/claude/reel-media/pipeline/setup.sh
+```
+Then read `pipeline/state.json` (series so far, puzzles already used, channel ids).
+
+## Look + engine
+`/home/claude/studio3d/src/videos/toon/` is the cartoon-3d-short look (ink outlines, painted town, depth of field, glide
+cameras) as a reusable engine. A film is one file in `films/` exporting a `Film`: shots, camera keys, lens (DOF) table,
+`stage()` (who stands where doing what, per frame), optional `build()`/`pose()` for set pieces. **Copy the closest
+existing film and adapt it**: `bears.ts`/`castle.ts` (army, puppy, general, honey, castle), `riddle.ts` (wall, doors,
+guards, traveler, thinking pause via time-remap), `boxes.ts` (table, crates, labels, natural-timing puzzle with countdown).
+Characters: `critters.ts` (bear, general, puppy + coat variants, mech, jet, props/fx cards), `toon.ts` (`soldier()` and human
+outfits, expressions, mouths). Register new films in `src/Root.tsx`.
+
+Hard-won rules:
+- Vertical 9:16 frames are narrow: horizontal half-FOV is ~12.7° at fov 44. Check every character you need is actually in frame (wide shots: fov 58, centre the camera on the group).
+- The camera looks along +z from the -z side, so **+x appears on screen LEFT**. A character's raised (wave) hand is on screen right → put held props at x − 0.4.
+- Captions/countdown must never cover faces (countdown number sits at `\pos(200,840)`).
+- Never pitch-shift voices (that's what made them sound like old TTS).
+
+## Voice (locked cast, Kokoro, free, offline)
+`/home/claude/vo/kvo.py` — narrator `af_heart` (female, owner loves it), bears / male heroes `am_michael` (owner picked "option 1"),
+puppy `af_bella`, a second male `am_fenrir`. Do not change the cast. Write `k_<name>.json` (lines with who/text/gap; give the
+countdown line a ~2.2 s gap, then a "Time's up!" line) and run `python3 kvo.py k_<name>.json k<name>`. Copy timeline+env into
+`films/data/<name>.json` (see how boxes.json was made: `{"total","lines","env"}`). Lip sync reads `env`.
+
+## Build → check → render (budget ~90 min)
+1. Write the film; `npx tsc --noEmit -p tsconfig.json`; `npx remotion bundle src/index.ts --out-dir build_<name>`.
+2. Render ~10 check stills with `restill.mjs` (2 workers), contact-sheet them, LOOK at them, fix framing; repeat until right.
+3. Full render: **only ever with `restill.mjs`** (one page per browser; the `remotion render --concurrency` path produced
+   mosaic-glitch frames). Two workers: `SKIP_EXISTING=1 node restill.mjs build_<name> <Comp> all.json out/<name>/frames 0 2` and `... 1 2`,
+   run under nohup (the workspace can restart; SKIP_EXISTING resumes). ~0.55 frames/s total.
+4. `python3 glitch_scan2.py <scan dir of 54x96 pngs> bad.json` on downscaled frames; re-render anything flagged.
+5. Music: `uv run $BEATS <name> --synth ...` inside /home/claude/aud (see pipeline.env), SFX cue list + entry in `mixer.py` CONF,
+   captions mapping in `subs.py`, then `./finish2.sh <name> <frames dir>`. ffprobe the result, pull 5 frames and look.
+6. Host the mp4 for Buffer: copy to `videos/` in reel-media, commit, push, use the commit-pinned raw URL
+   (`https://raw.githubusercontent.com/AnkurN1/reel-media/<sha>/videos/<file>`), `upload_asset`, then `git rm` it again.
+7. Schedule in Buffer (see above), verify status, then append to `state.json` (episode / puzzle + post id) and commit + push.
+
+## Captions for posts
+Hook line, one-line setup, CTA (comment answer / save / send to the smartest friend / follow), 5-6 hashtags.
+Series reels: "PART N" + the engagement mechanic.

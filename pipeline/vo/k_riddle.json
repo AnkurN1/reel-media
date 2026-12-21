@@ -1,0 +1,56 @@
+{
+ "lines": [
+  {
+   "who": "narr",
+   "text": "Two doors. One leads to treasure. The other leads to a very hungry crocodile."
+  },
+  {
+   "who": "narr",
+   "text": "Two guards. One always tells the truth. One always lies."
+  },
+  {
+   "who": "narr",
+   "text": "And you only get one question."
+  },
+  {
+   "who": "traveler",
+   "text": "Just one? No problem."
+  },
+  {
+   "who": "guard",
+   "text": "Choose wisely, traveler."
+  },
+  {
+   "who": "narr",
+   "text": "Most people get eaten right here. Pause now. What would you ask?"
+  },
+  {
+   "who": "traveler",
+   "text": "If I asked the other guard which door is safe, what would they say?"
+  },
+  {
+   "who": "guard",
+   "text": "They would say... the left door."
+  },
+  {
+   "who": "traveler",
+   "text": "Thank you. I will take the right one."
+  },
+  {
+   "who": "narr",
+   "text": "Here is the trick. The liar lies about the honest answer. The honest guard repeats the lie."
+  },
+  {
+   "who": "narr",
+   "text": "Either way, you hear the wrong door. So you pick the other one."
+  },
+  {
+   "who": "traveler",
+   "text": "Treasure!"
+  },
+  {
+   "who": "narr",
+   "text": "Did you solve it before the answer? Be honest. Tell us in the comments."
+  }
+ ]
+}

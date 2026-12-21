@@ -1,0 +1,16 @@
+{"lead": 0.3, "tail": 1.6, "lines": [
+ {"who": "narr", "text": "Three boxes. One has apples. One has oranges. One has both.", "gap": 0.3},
+ {"who": "narr", "text": "But every single label is wrong.", "gap": 0.35},
+ {"who": "guard", "text": "Take out one fruit, from one box. Then fix all three labels.", "gap": 0.3},
+ {"who": "traveler", "text": "Just one fruit? That's impossible.", "gap": 0.35},
+ {"who": "narr", "text": "It's not. But most people get it wrong.", "gap": 0.3},
+ {"who": "narr", "text": "You've got five seconds. Which box would you pick? Comment it first.", "gap": 2.2},
+ {"who": "narr", "text": "Time's up!", "gap": 0.4},
+ {"who": "traveler", "text": "I'll pick from the box marked mixed.", "gap": 0.3},
+ {"who": "narr", "text": "That label is wrong, so it's only apples, or only oranges.", "gap": 0.3},
+ {"who": "traveler", "text": "An apple! So this box is all apples.", "gap": 0.35},
+ {"who": "narr", "text": "The box marked oranges can't be oranges. And the apples are taken. So it's the mixed box.", "gap": 0.3},
+ {"who": "narr", "text": "Which leaves oranges for the last one. Three labels. One fruit.", "gap": 0.3},
+ {"who": "traveler", "text": "Easy.", "gap": 0.4},
+ {"who": "narr", "text": "Did you get it before the answer? Comment yes or no, and follow for tomorrow's puzzle.", "gap": 0.2}
+]}

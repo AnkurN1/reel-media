@@ -1,0 +1,234 @@
+#!/usr/bin/env python3
+"""Synthesized SFX + mix for the toon shorts. usage: mixer.py bears|riddle"""
+import sys, json, subprocess, numpy as np, wave
+
+SR = 48000
+rng = np.random.default_rng(7)
+
+
+def load(path):
+    out = subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"], capture_output=True, check=True).stdout
+    return np.frombuffer(out, dtype=np.float32).copy()
+
+
+def env(n, a=0.005, r=0.1):
+    t = np.arange(n) / SR
+    e = np.minimum(1, t / max(a, 1e-4)) * np.exp(-np.maximum(0, t - a) / max(r, 1e-4))
+    return e
+
+
+def lp(x, k):
+    # one-pole low-pass, k in (0,1): bigger = brighter
+    y = np.empty_like(x); s = 0.0
+    for i, v in enumerate(x):
+        s += k * (v - s); y[i] = s
+    return y
+
+
+def noise(d): return rng.standard_normal(int(d * SR)).astype(np.float32)
+def sine(f, d, f2=None):
+    n = int(d * SR); t = np.arange(n) / SR
+    fr = np.full(n, f) if f2 is None else np.geomspace(f, f2, n)
+    return np.sin(2 * np.pi * np.cumsum(fr) / SR).astype(np.float32)
+
+# ---------------- sounds ----------------
+def thump(g=1.0):
+    d = 0.35
+    return g * (0.9 * sine(70, d, 40) * env(int(d * SR), 0.002, 0.09) + 0.35 * lp(noise(d), 0.05) * env(int(d * SR), 0.001, 0.05))
+def step(g=0.4):
+    d = 0.12
+    return g * lp(noise(d), 0.25) * env(int(d * SR), 0.001, 0.025)
+def impact(g=1.0):
+    d = 0.9
+    return g * (sine(90, d, 35) * env(int(d * SR), 0.001, 0.22) + 0.6 * lp(noise(d), 0.12) * env(int(d * SR), 0.001, 0.12))
+def whoosh(g=0.35, d=0.5):
+    n = int(d * SR); x = noise(d); w = np.sin(np.linspace(0, np.pi, n)) ** 2
+    return g * lp(x, 0.08) * w * 3
+def skid(g=0.6, d=0.75):
+    n = int(d * SR); x = noise(d)
+    y = np.zeros(n, np.float32); s = 0.0
+    k = np.linspace(0.5, 0.05, n)
+    for i in range(n):
+        s += k[i] * (x[i] - s); y[i] = s
+    return g * y * np.linspace(1, 0, n) ** 0.7 * 2.2
+def chirp(g=0.18):
+    return g * sine(3200, 0.09, 4800) * env(int(0.09 * SR), 0.005, 0.03)
+def cricket(g=0.12):
+    out = np.zeros(int(0.5 * SR), np.float32)
+    for k in range(3):
+        s = sine(4400, 0.04) * env(int(0.04 * SR), 0.003, 0.012)
+        i = int(k * 0.065 * SR); out[i:i + len(s)] += s
+    return g * out
+def tick(g=0.25, hi=True):
+    d = 0.05
+    return g * sine(2400 if hi else 1800, d) * env(int(d * SR), 0.0005, 0.008) + g * 0.5 * lp(noise(d), 0.6) * env(int(d * SR), 0.0005, 0.004)
+def chomp(g=0.7):
+    d = 0.2
+    return g * (lp(noise(d), 0.35) * env(int(d * SR), 0.001, 0.03) + 0.6 * sine(160, d, 90) * env(int(d * SR), 0.001, 0.05))
+def creak(g=0.3, d=0.7):
+    n = int(d * SR); t = np.arange(n) / SR
+    f = 180 + 60 * np.sin(2 * np.pi * 3 * t)
+    saw = 2 * ((np.cumsum(f) / SR) % 1) - 1
+    return g * saw * (0.6 + 0.4 * np.sin(2 * np.pi * 23 * t)) * np.sin(np.linspace(0, np.pi, n))
+def shimmer(g=0.18, d=1.4):
+    out = np.zeros(int(d * SR), np.float32)
+    for k in range(18):
+        f = 2000 + 3000 * rng.random(); s = sine(f, 0.25) * env(int(0.25 * SR), 0.002, 0.08)
+        i = int(rng.random() * (d - 0.25) * SR); out[i:i + len(s)] += s
+    return g * out
+def chord(g=0.2, d=2.2, root=293.66):
+    out = np.zeros(int(d * SR), np.float32)
+    for m in [1, 1.26, 1.5, 2]:
+        out += sine(root * m, d)
+    n = len(out)
+    return g * out * np.minimum(1, np.arange(n) / (0.25 * SR)) * np.exp(-np.arange(n) / (1.1 * SR)) / 4
+def bell(g=0.25, f=880):
+    d = 1.6
+    return g * (sine(f, d) + 0.5 * sine(f * 2.76, d) + 0.25 * sine(f * 5.4, d)) * env(int(d * SR), 0.002, 0.5)
+def trombone(g=0.3):
+    out = []
+    for f0, f1, d in [(233, 226, 0.32), (220, 213, 0.32), (208, 200, 0.32), (196, 170, 0.9)]:
+        n = int(d * SR); t = np.arange(n) / SR
+        fr = np.geomspace(f0, f1, n) * (1 + 0.012 * np.sin(2 * np.pi * 5.5 * t))
+        ph = np.cumsum(fr) / SR
+        saw = sum(np.sin(2 * np.pi * k * ph) / k for k in range(1, 8))
+        out.append(lp(saw.astype(np.float32), 0.15) * np.minimum(1, t / 0.03) * np.minimum(1, (d - t) / 0.06))
+    return g * np.concatenate(out)
+def snore(g=0.12, d=1.0):
+    n = int(d * SR); t = np.arange(n) / SR
+    return g * lp(noise(d), 0.04) * 6 * np.sin(np.pi * t / d) ** 2 * (1 + 0.5 * np.sin(2 * np.pi * 28 * t))
+def pop(g=0.3):
+    return g * sine(500, 0.12, 1200) * env(int(0.12 * SR), 0.002, 0.04)
+
+# ---------------- cue sheets ----------------
+def cues_bears():
+    c = [(3.93, whoosh(0.25)), (7.70, whoosh(0.2))]
+    t = 8.0
+    while t < 16.75:
+        c.append((t, thump(0.55 if 12.1 < t < 14.6 else 0.32))); t += 0.5
+    for k in range(12): c.append((12.9 + k * 0.13 + 0.05 * rng.random(), chirp(0.14)))
+    for k in range(2): c.append((14.75 + k * 0.95, snore(0.10, 0.85)))
+    c.append((16.6, impact(0.8)))
+    t = 16.8
+    while t < 18.4: c.append((t, thump(0.45))); t += 0.28
+    c += [(18.40, skid(0.55)), (18.45, impact(0.9)), (20.1, pop(0.15))]
+    t = 23.2
+    while t < 26.6: c.append((t, cricket(0.11))); t += 0.62
+    c += [(26.75, pop(0.25)), (27.45, whoosh(0.2, 0.8)), (27.6, chord(0.16, 2.6, 349.2))]
+    # the ending: the army returns, likes / comments / shares build the puppy's army
+    c.append((29.9, whoosh(0.22)))
+    t = 30.0
+    while t < 32.0: c.append((t, thump(0.4))); t += 0.5
+    c.append((31.2, impact(0.8)))
+    c.append((34.2, pop(0.25)))
+    for k, t0 in enumerate([34.55, 34.85, 35.15, 35.45]): c.append((t0, 0.22 * sine(600 + 150 * k, 0.12, 1400 + 200 * k) * env(int(0.12 * SR), 0.002, 0.04)))
+    c += [(36.6, pop(0.25)), (37.6, 0.3 * sine(1400, 0.75, 300) * np.linspace(0.3, 1, int(0.75 * SR))), (38.35, impact(1.0)),
+          (38.6, 0.18 * sine(220, 0.6, 1300) * env(int(0.6 * SR), 0.05, 0.4)), (39.1, pop(0.25))]
+    d = 2.6; nj = int(d * SR); tt = np.linspace(-1, 1, nj)
+    jet = lp(noise(d), 0.3) * (1 / (0.25 + tt * tt)) * 0.12 + 0.05 * sine(900, d, 500) * np.exp(-tt * tt * 4)
+    c.append((39.5, jet.astype(np.float32)))
+    c.append((42.0, (0.4 * jet).astype(np.float32)))
+    c += [(41.42, chord(0.18, 2.6, 349.2)), (43.6, bell(0.22, 1046))]
+    return c
+
+def cues_riddle():
+    c = [(3.55, creak(0.25, 0.5)), (4.15, chomp(0.75)), (4.45, chomp(0.6)), (5.12, whoosh(0.2))]
+    t = 9.35
+    while t < 11.1: c.append((t, step(0.35))); t += 0.36
+    c += [(14.55, creak(0.2, 0.4)), (15.0, chomp(0.75)), (15.3, chomp(0.6))]
+    t, hi = 16.0, True
+    while t < 19.4: c.append((t, tick(0.22, hi))); hi = not hi; t += 0.5
+    c.append((22.66, pop(0.12)))
+    t = 25.85
+    while t < 27.4: c.append((t, step(0.35))); t += 0.36
+    c += [(31.65, creak(0.2, 0.4)), (32.4, chomp(0.7)), (35.25, creak(0.35, 0.5)), (35.4, impact(0.7)),
+          (35.45, shimmer(0.22, 1.6)), (35.5, chord(0.2, 2.4)), (37.1, trombone(0.22)), (39.9, bell(0.2, 880))]
+    return c
+
+def heartbeat(g=0.35):
+    a = thump(g * 0.9); out = np.zeros(int(0.6 * SR), np.float32)
+    out[:len(a)] += a[:len(out)]; b = thump(g * 0.6); i = int(0.18 * SR); out[i:i + len(b)] += b[:len(out) - i]
+    return out
+
+def shift(cues, at, d):
+    return [(t + d if t >= at else t, s) for t, s in cues]
+
+def cues_riddle2():
+    P, D = 18.3, 6.4
+    c = shift(cues_riddle(), P, D)
+    for k in range(5):  # 5..1
+        c += [(P + 0.5 + k, tick(0.34, True)), (P + 0.5 + k, heartbeat(0.3 + 0.04 * k)), (P + 1.0 + k, tick(0.22, False))]
+    c += [(P + 5.65, bell(0.25, 1320)), (P + 5.7, whoosh(0.2, 0.5))]
+    return c
+
+def cues_castle():
+    c = [(0.25, whoosh(0.2)), (4.4, pop(0.18)), (7.0, pop(0.2))]
+    for L in range(15):  # each brick level lands with a thunk + click
+        t = 8.4 + L * 0.2
+        c += [(t, thump(0.28)), (t + 0.02, tick(0.12, L % 2 == 0))]
+    c += [(11.35, impact(0.55)), (11.5, chord(0.16, 2.0, 392.0)), (13.3, whoosh(0.25))]
+    t = 14.2
+    while t < 16.3: c.append((t, thump(0.45))); t += 0.28
+    c += [(16.25, skid(0.45)), (16.3, impact(0.7))]
+    for k in range(11):
+        t0 = 16.45 + k * 0.16
+        c += [(t0, pop(0.18)), (t0, whoosh(0.12, 0.6)), (t0 + 0.7, chomp(0.45))]
+    t = 22.0
+    while t < 24.9: c.append((t, thump(0.22))); t += 0.5
+    c += [(24.9, chord(0.18, 2.4, 392.0)), (26.6, 0.1 * lp(noise(4.0), 0.03) * 8)]
+    t = 26.8
+    while t < 30.4: c.append((t, cricket(0.08))); t += 0.7
+    c += [(30.5, whoosh(0.18)), (32.6, bell(0.22, 1175))]
+    return c
+
+def cues_boxes():
+    c = [(0.3, whoosh(0.2))]
+    for t0 in [5.15, 5.4, 5.65]: c += [(t0, impact(0.35)), (t0, pop(0.2))]
+    P = 15.35
+    for k in range(5):
+        c += [(P + 0.85 + k, tick(0.34, True)), (P + 0.85 + k, heartbeat(0.3 + 0.04 * k)), (P + 1.35 + k, tick(0.22, False))]
+    c += [(21.25, bell(0.25, 1320)), (21.3, whoosh(0.2, 0.5)), (22.4, pop(0.18)), (28.1, pop(0.3)), (28.1, shimmer(0.14, 0.8))]
+    for t0 in [29.6, 35.3, 38.6]: c += [(t0, chord(0.16, 1.4, 440.0)), (t0, pop(0.25))]
+    c += [(41.0, bell(0.22, 1175)), (41.8, whoosh(0.18))]
+    return c
+
+CONF = {
+    "boxes": ("/home/claude/vo/kboxes/vo.wav", "boxes", cues_boxes, 0.28),
+    "castle": ("/home/claude/vo/kcastle/vo.wav", "castle", cues_castle, 0.3),
+    "bears": ("/home/claude/vo/kbears2/vo.wav", "bears", lambda: cues_bears(), 0.32),
+    "riddle": ("/home/claude/vo/kriddle_v2/vo.wav", "riddle", cues_riddle2, 0.28),
+}
+
+# ---------------- mix ----------------
+def main():
+    name = sys.argv[1]
+    vpath, mname, cuef, mus_gain = CONF[name]
+    vo = load(vpath)
+    music = load(f"/home/claude/aud/{mname}/audio/music.wav")
+    n = len(vo)
+    music = np.pad(music, (0, max(0, n - len(music))))[:n]
+    sfx = np.zeros(n, np.float32)
+    for t0, s in cuef():
+        i = int(t0 * SR)
+        if i >= n: continue
+        m = min(len(s), n - i); sfx[i:i + m] += s[:m]
+    # duck the music under the voice (envelope follower, 60 ms attack / 400 ms release)
+    a = np.abs(vo); hop = 480
+    lev = np.array([a[k:k + hop].max() for k in range(0, n, hop)])
+    on = (lev > 0.02).astype(np.float32)
+    sm = np.zeros_like(on); s = 0.0
+    for k, v in enumerate(on):
+        s += (0.6 if v > s else 0.12) * (v - s); sm[k] = s
+    duck = np.repeat(1 - 0.62 * sm, hop)[:n]
+    mix = 1.0 * vo + mus_gain * music * duck + 0.9 * sfx
+    mix = np.clip(mix, -1, 1).astype(np.float32)
+    raw = f"/home/claude/aud/{name}/mix_raw.wav"
+    with wave.open(raw, "w") as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
+        w.writeframes((mix * 32767).astype(np.int16).tobytes())
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", raw, "-af", "loudnorm=I=-14:TP=-1.5:LRA=9", "-ar", str(SR), "-ac", "2",
+                    f"/home/claude/aud/{name}/mix.wav"], check=True)
+    print(name, "mixed", n / SR, "s")
+
+if __name__ == "__main__":
+    main()
