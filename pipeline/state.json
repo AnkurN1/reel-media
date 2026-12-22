@@ -145,11 +145,12 @@
    "date": "2026-12-22",
    "slot": "19:00",
    "buffer_post": "6b2a6df58c14d634a8652225",
-   "ig": null,
+   "ig": "https://www.instagram.com/reel/DhQKh1SBmWK/",
    "qa": {
     "result": "PASS",
     "checks": "hook '9 out of 10' text+VO by 3s, map path starts drawing 3.45s; 14 shots, cuts every 2-4s; ?! pop, BROWN! bubble + red X; 5s countdown 22.0-27.5 with ticks+heartbeat, 'comment your answer first'; Time's up 27.5; board flips to globe 31.25 + path from pole, real white bear pops in 36.55; CTA end wide; 46.2s; 1080x1920 h264/aac 30fps; -14.1 LUFS TP -2.5 (audio +1.6 dB after finish); glitch scan 0/1386; 8 final frames viewed, captions readable, countdown digit touches hair edge only; locked cast narr af_heart / traveler am_michael / guard am_fenrir, no pitch shift; answer verified: from the North Pole every direction is south, walking east along a latitude circle then north returns to the pole; bears there are polar bears (white)"
-   }
+   },
+   "posted": "2026-12-22 19:01 IST"
   }
  ],
  "log": [
