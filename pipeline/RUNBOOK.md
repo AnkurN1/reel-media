@@ -51,3 +51,15 @@ countdown line a ~2.2 s gap, then a "Time's up!" line) and run `python3 kvo.py k
 ## Captions for posts
 Hook line, one-line setup, CTA (comment answer / save / send to the smartest friend / follow), 5-6 hashtags.
 Series reels: "PART N" + the engagement mechanic.
+
+
+## DAILY PRODUCTION (all 3 reels, one run) - read this first on every scheduled run
+Usage limits can kill a run, so production is front-loaded and catch-up runs finish anything missing.
+1. Pull repo, run setup.sh, read state.json. Work out TODAY's (Asia/Kolkata) status: which of the 3 slots already have a reel posted/scheduled
+   in Buffer (list_posts on both channels): clash 08:00, snip 19:00, clash 19:00. Only make what is MISSING.
+2. Do the trend + analytics step in `pipeline/GROWTH.md` once per day (skip if state.json "trends" already has today's date).
+3. Make missing reels in this order: clash-morning, snip, clash-evening. Start the next film's voice/build while the previous one renders, but
+   never run more than 2 render workers at once (2 CPU). Each reel: build -> check stills -> render -> finish -> QA gate (QA_GATE.md) -> growth items (GROWTH.md) -> schedule.
+4. Schedule each as soon as it PASSES (customScheduled at its slot; shareNow only if the slot time already passed). Do not wait for the others.
+5. After each reel: commit state.json (+ qa result + learning). If you run low on time/limit, stop cleanly after pushing state; the catch-up runs continue.
+6. Never post anything that has not passed QA_GATE.md. If a reel can't pass in 3 rounds, skip it and tell the owner.
