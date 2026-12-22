@@ -1,0 +1,25 @@
+{
+ "lead": 0.3,
+ "tail": 1.6,
+ "lines": [
+  {"who": "narr", "text": "Only one in ten people get this right. Are you one of them?", "gap": 0.3},
+  {"who": "guard", "text": "Answer my riddle, and the prize is yours.", "gap": 0.3},
+  {"who": "guard", "text": "Mary's father has five daughters.", "gap": 0.35},
+  {"who": "guard", "text": "Nana.", "gap": 0.18},
+  {"who": "guard", "text": "Nene.", "gap": 0.18},
+  {"who": "guard", "text": "Nini.", "gap": 0.18},
+  {"who": "guard", "text": "Nono.", "gap": 0.35},
+  {"who": "guard", "text": "What is the name of the fifth daughter?", "gap": 0.35},
+  {"who": "traveler", "text": "Easy! Na, ne, ni, no... Nunu!", "gap": 0.3},
+  {"who": "guard", "text": "Wrong!", "gap": 0.35},
+  {"who": "traveler", "text": "What? It has to be Nunu!", "gap": 0.3},
+  {"who": "guard", "text": "Wrong again!", "gap": 0.35},
+  {"who": "narr", "text": "Listen to the very first words again.", "gap": 0.3},
+  {"who": "narr", "text": "Five seconds. Comment your answer first.", "gap": 5.3},
+  {"who": "narr", "text": "Time's up!", "gap": 0.4},
+  {"who": "traveler", "text": "Wait. Mary's father! The fifth daughter is Mary!", "gap": 0.3},
+  {"who": "narr", "text": "Nana, Nene, Nini, Nono, and Mary. Her name was in the very first word.", "gap": 0.3},
+  {"who": "guard", "text": "Correct! The prize is yours.", "gap": 0.35},
+  {"who": "narr", "text": "Did you say Nunu? Comment yes or no, send it to a friend, and follow for the next puzzle.", "gap": 0.2}
+ ]
+}

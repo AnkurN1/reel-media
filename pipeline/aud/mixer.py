@@ -219,7 +219,23 @@ def cues_bears3():
     c += [(36.75, pop(0.25)), (37.96, pop(0.25)), (39.1, pop(0.25)), (40.5, chord(0.18, 2.4, 349.2)), (41.6, bell(0.22, 1175))]
     return c
 
+def cues_daughters():
+    # fifth daughter: cards pop, wrong guesses, countdown, card flip reveal, recap bounces, coins, CTA
+    c = [(0.3, whoosh(0.2))]
+    for t0 in [8.18, 8.85, 9.51, 10.15]: c.append((t0, pop(0.22)))
+    c += [(11.7, pop(0.28)), (11.7, whoosh(0.15, 0.4)), (14.2, pop(0.18))]
+    for t0 in [15.24, 17.76]: c += [(t0, impact(0.4)), (t0, pop(0.18))]
+    P = 23.1
+    for k in range(5):
+        c += [(P + 0.5 + k, tick(0.34, True)), (P + 0.5 + k, heartbeat(0.3 + 0.04 * k)), (P + 1.0 + k, tick(0.22, False))]
+    c += [(P + 5.55, bell(0.25, 1320)), (P + 5.6, whoosh(0.2, 0.5)), (32.0, whoosh(0.18, 0.3)), (32.15, pop(0.3)), (32.15, shimmer(0.16, 1.0)),
+          (32.3, chord(0.14, 1.4, 440.0))]
+    for t0 in [32.77, 33.23, 33.77, 34.17]: c.append((t0, pop(0.14)))
+    c += [(34.7, pop(0.22)), (34.7, shimmer(0.12, 0.8)), (37.6, chord(0.16, 1.6, 349.2)), (39.35, shimmer(0.14, 1.0)), (39.35, whoosh(0.18)), (44.6, bell(0.22, 1175))]
+    return c
+
 CONF = {
+    "daughters": ("/home/claude/vo/kdaughters/vo.wav", "daughters", cues_daughters, 0.28),
     "bears3": ("/home/claude/vo/kbears3/vo.wav", "bears3", cues_bears3, 0.3),
     "apples": ("/home/claude/vo/kapples/vo.wav", "apples", cues_apples, 0.28),
     "boxes": ("/home/claude/vo/kboxes/vo.wav", "boxes", cues_boxes, 0.28),

@@ -3,7 +3,7 @@
 import json, re, sys
 
 name = sys.argv[1]
-tl = json.load(open(f"/home/claude/vo/{ {'bears': 'kbears2', 'castle': 'kcastle', 'riddle': 'kriddle_v2', 'boxes': 'kboxes', 'bears3': 'kbears3', 'apples': 'kapples'}[name] }/timeline.json"))
+tl = json.load(open(f"/home/claude/vo/{ {'bears': 'kbears2', 'castle': 'kcastle', 'riddle': 'kriddle_v2', 'boxes': 'kboxes', 'bears3': 'kbears3', 'apples': 'kapples', 'daughters': 'kdaughters'}[name] }/timeline.json"))
 COL = {"narr": "&H00FFFFFF", "traveler": "&H0058D8FF", "guard": "&H008F8FFF", "general": "&H006FB0FF", "puppy": "&H00F0C8A8"}
 
 def ts(t):
@@ -48,8 +48,8 @@ if name == "bears3":
     out.append(f"Dialogue: 1,{ts(11.36)},{ts(13.55)},Top,,0,0,0,,{{\\fad(120,100)}}0 COMMENTS = NO MECH\n")
     out.append(f"Dialogue: 1,{ts(13.6)},{ts(15.8)},Top,,0,0,0,,{{\\fad(120,100)}}0 SHARES = NO JET\n")
     out.append(f"Dialogue: 1,{ts(36.7)},{ts(42.9)},Top,,0,0,0,,{{\\fad(150,150)}}LIKE  COMMENT  SHARE\\NPART 4 IS COMING\n")
-if name in ("riddle", "boxes", "apples"):
-    P, D = tl["think"] if name == "riddle" else (15.7, 6.1) if name == "boxes" else (20.9, 5.9)
+if name in ("riddle", "boxes", "apples", "daughters"):
+    P, D = tl["think"] if name == "riddle" else (15.7, 6.1) if name == "boxes" else (23.1, 5.9) if name == "daughters" else (20.9, 5.9)
     out.append(f"Dialogue: 1,{ts(P + 0.1)},{ts(P + D - 0.4)},Top,,0,0,0,,{{\\fad(150,150)}}PAUSE AND THINK\n")
     for k in range(5):
         t0 = P + 0.5 + k
@@ -59,5 +59,10 @@ if name == "apples":
     out.append(f"Dialogue: 1,{ts(27.6)},{ts(30.0)},Top,,0,0,0,,{{\\fscx130\\fscy130\\t(0,200,\\fscx100\\fscy100)\\c&H0058FF7F&}}YOU HAVE 2!\n")
     out.append(f"Dialogue: 1,{ts(30.0)},{ts(32.2)},Top,,0,0,0,,{{\\fad(100,100)}}1 LEFT ON THE TABLE\n")
     out.append(f"Dialogue: 1,{ts(32.2)},{ts(34.6)},Top,,0,0,0,,{{\\fad(100,100)}}2 IN YOUR HANDS\n")
+if name == "daughters":
+    out.append(f"Dialogue: 1,{ts(0.05)},{ts(3.4)},Top,,0,0,0,,{{\\fad(100,150)}}ONLY 1 IN 10 GET THIS RIGHT\n")
+    out.append(f"Dialogue: 1,{ts(11.0)},{ts(12.9)},Top,,0,0,0,,{{\\fad(100,150)}}5TH DAUGHTER = ?\n")
+    out.append(f"Dialogue: 1,{ts(32.0)},{ts(34.6)},Top,,0,0,0,,{{\\fscx130\\fscy130\\t(0,200,\\fscx100\\fscy100)\\c&H0058FF7F&}}IT'S MARY!\n")
+    out.append(f"Dialogue: 1,{ts(34.6)},{ts(37.4)},Top,,0,0,0,,{{\\fad(100,100)}}\"MARY'S father...\"\n")
 open(f"/home/claude/aud/{name}/subs.ass", "w").write("".join(out))
 print(name, len(out) - 1, "captions")
