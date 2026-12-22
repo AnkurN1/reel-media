@@ -27,11 +27,11 @@ export type BearExpr = "stern" | "happy" | "shock" | "confused" | "dazed" | "she
 export type BearMouth = "closed" | "smile" | "o" | "O" | "roar";
 export type BearOpts = {
   v?: number; mode?: BearMode; phase?: number; expr?: BearExpr; mouth?: BearMouth; look?: number; blink?: number;
-  general?: boolean; arm?: number; tilt?: number;
+  general?: boolean; arm?: number; tilt?: number; fur?: string;
 };
 export const bear = (p: Pen, o: BearOpts, light: number) => {
   const { v = 0, mode = "stand", phase = 0, expr = "neutral", look = 0, blink = 0, general = false, arm = 0, tilt = 0 } = o;
-  const fur = FUR[v % FUR.length], belly = "#e6c294", inner = "#d8968a";
+  const fur = o.fur ?? FUR[v % FUR.length], belly = "#e6c294", inner = "#d8968a";
   const mouthK: BearMouth = o.mouth ?? (expr === "happy" || expr === "sheepish" ? "smile" : expr === "shock" ? "O" : "closed");
   const step = mode === "march" || mode === "run";
   const s1 = Math.sin(TAU * phase), bob = step ? (mode === "run" ? 16 : 10) * Math.cos(2 * TAU * phase) : 0;

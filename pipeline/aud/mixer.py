@@ -219,6 +219,29 @@ def cues_bears3():
     c += [(36.75, pop(0.25)), (37.96, pop(0.25)), (39.1, pop(0.25)), (40.5, chord(0.18, 2.4, 349.2)), (41.6, bell(0.22, 1175))]
     return c
 
+def cues_bears4():
+    # Part 4: army returns, +2 puppies, X stamps, cub walks out, puppy eyes, invitation, cub switches sides, CTA
+    c = [(0.3, whoosh(0.22))]
+    t = 0.5
+    while t < 5.0: c.append((t, thump(0.4 if t < 3.7 else 0.5))); t += 0.5
+    c += [(3.9, impact(0.6)), (5.1, skid(0.35)), (6.95, pop(0.2)), (7.25, pop(0.2))]
+    for k, t0 in enumerate([8.6, 8.85]): c.append((t0, 0.22 * sine(600 + 150 * k, 0.12, 1400 + 200 * k) * env(int(0.12 * SR), 0.002, 0.04)))
+    c += [(8.8, pop(0.16)), (9.05, pop(0.16))]
+    c += [(10.22, pop(0.25)), (10.92, impact(0.45)), (10.96, trombone(0.12)), (11.62, pop(0.25)), (12.32, impact(0.45))]
+    t = 13.7
+    while t < 15.7: c.append((t, thump(0.18))); t += 0.4
+    c += [(16.45, shimmer(0.16, 1.0)), (16.95, pop(0.16)), (18.66, impact(0.6)), (20.5, chord(0.12, 1.6, 392.0))]
+    for k in range(4): c.append((22.74 + k * 0.3, pop(0.12)))
+    c += [(24.84, pop(0.2)), (26.5, whoosh(0.18, 0.5))]
+    t = 26.6
+    while t < 27.6: c.append((t, thump(0.15))); t += 0.22
+    c += [(27.75, pop(0.22)), (27.8, chord(0.14, 1.6, 440.0)), (28.58, impact(0.8)), (28.7, trombone(0.12))]
+    c += [(30.3, chord(0.16, 2.2, 349.2)), (30.4, bell(0.2, 1046))]
+    for k in range(6): c.append((30.54 + k * 0.45, pop(0.1)))
+    c += [(33.6, whoosh(0.18))]
+    c += [(37.07, pop(0.25)), (38.22, pop(0.25)), (39.32, pop(0.25)), (40.5, chord(0.18, 2.4, 349.2)), (41.6, bell(0.22, 1175))]
+    return c
+
 def cues_daughters():
     # fifth daughter: cards pop, wrong guesses, countdown, card flip reveal, recap bounces, coins, CTA
     c = [(0.3, whoosh(0.2))]
@@ -235,6 +258,7 @@ def cues_daughters():
     return c
 
 CONF = {
+    "bears4": ("/home/claude/vo/kbears4/vo.wav", "bears4", cues_bears4, 0.3),
     "daughters": ("/home/claude/vo/kdaughters/vo.wav", "daughters", cues_daughters, 0.28),
     "bears3": ("/home/claude/vo/kbears3/vo.wav", "bears3", cues_bears3, 0.3),
     "apples": ("/home/claude/vo/kapples/vo.wav", "apples", cues_apples, 0.28),
