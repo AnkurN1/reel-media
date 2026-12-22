@@ -99,11 +99,12 @@
    "date": "2026-12-22",
    "slot": "08:00",
    "buffer_post": "6b29cfdb57f52dcb11ebaf76",
-   "ig": null,
+   "ig": "https://www.instagram.com/reel/DhO_CKTqeKN/",
    "qa": {
     "result": "PASS",
     "checks": "hook 'only 1 in 10' text+VO by 3s; 16 shots, cuts every 2-4s; cards pop per name; NUNU? bubble + red X on wrong guesses; 5s countdown 23.6-27.6 with ticks+heartbeat, 'comment your answer first'; Time's up 28.65; ? card flips to MARY with sparkle 32.0 + recap bounces; coins + CTA; 46.2s; 1080x1920 h264/aac 30fps; -14.0 LUFS TP -2.4; glitch scan 0/1386; 8 final frames viewed, captions readable and clear of faces (countdown digit touches hair edge only); locked cast narr af_heart / traveler am_michael / guard am_fenrir, no pitch shift; answer verified: the father is Mary's father, so Mary is the 5th daughter"
-   }
+   },
+   "posted": "2026-12-22 08:01 IST"
   }
  ],
  "log": [
