@@ -49,7 +49,7 @@ if name == "bears3":
     out.append(f"Dialogue: 1,{ts(13.6)},{ts(15.8)},Top,,0,0,0,,{{\\fad(120,100)}}0 SHARES = NO JET\n")
     out.append(f"Dialogue: 1,{ts(36.7)},{ts(42.9)},Top,,0,0,0,,{{\\fad(150,150)}}LIKE  COMMENT  SHARE\\NPART 4 IS COMING\n")
 if name == "bears4":
-    P = "{\\an5\\pos(540,1200)\\fad(120,100)}"
+    P = "{\\an5\\pos(540,1430)\\fad(120,100)}"
     out.append(f"Dialogue: 1,{ts(0.05)},{ts(3.5)},Top,,0,0,0,,{{\\fad(100,150)}}PART 4: THE SECRET WEAPON\n")
     out.append(f"Dialogue: 1,{ts(6.4)},{ts(8.5)},Top,,0,0,0,,{P}2 LIKES = +2 PUPPIES\n")
     out.append(f"Dialogue: 1,{ts(8.6)},{ts(9.9)},Top,,0,0,0,,{P}6 + 2 = 8 PUPPIES!\n")
