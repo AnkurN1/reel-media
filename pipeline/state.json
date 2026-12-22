@@ -105,6 +105,18 @@
     "checks": "hook 'only 1 in 10' text+VO by 3s; 16 shots, cuts every 2-4s; cards pop per name; NUNU? bubble + red X on wrong guesses; 5s countdown 23.6-27.6 with ticks+heartbeat, 'comment your answer first'; Time's up 28.65; ? card flips to MARY with sparkle 32.0 + recap bounces; coins + CTA; 46.2s; 1080x1920 h264/aac 30fps; -14.0 LUFS TP -2.4; glitch scan 0/1386; 8 final frames viewed, captions readable and clear of faces (countdown digit touches hair edge only); locked cast narr af_heart / traveler am_michael / guard am_fenrir, no pitch shift; answer verified: the father is Mary's father, so Mary is the 5th daughter"
    },
    "posted": "2026-12-22 08:01 IST"
+  },
+  {
+   "name": "Visual brain teaser: a bear walks 1 km south, 1 km east, 1 km north and ends where it started - what colour is the bear? (answer white: North Pole -> polar bear)",
+   "film": "polar.ts",
+   "date": "2026-12-22",
+   "slot": "19:00",
+   "buffer_post": "6b2a6df58c14d634a8652225",
+   "ig": null,
+   "qa": {
+    "result": "PASS",
+    "checks": "hook '9 out of 10' text+VO by 3s, map path starts drawing 3.45s; 14 shots, cuts every 2-4s; ?! pop, BROWN! bubble + red X; 5s countdown 22.0-27.5 with ticks+heartbeat, 'comment your answer first'; Time's up 27.5; board flips to globe 31.25 + path from pole, real white bear pops in 36.55; CTA end wide; 46.2s; 1080x1920 h264/aac 30fps; -14.1 LUFS TP -2.5 (audio +1.6 dB after finish); glitch scan 0/1386; 8 final frames viewed, captions readable, countdown digit touches hair edge only; locked cast narr af_heart / traveler am_michael / guard am_fenrir, no pitch shift; answer verified: from the North Pole every direction is south, walking east along a latitude circle then north returns to the pole; bears there are polar bears (white)"
+   }
   }
  ],
  "log": [
@@ -122,6 +134,23 @@
    "slot": "08:00",
    "post": "6b29cfdb57f52dcb11ebaf76",
    "note": "scheduled on time (customScheduled 08:00 IST)"
+  },
+  {
+   "date": "2026-12-22",
+   "account": "viral_ai_clash",
+   "slot": "19:00",
+   "post": "6b2a6df58c14d634a8652225",
+   "note": "scheduled on time (customScheduled 19:00 IST)"
   }
+ ],
+ "trends": [
+  {
+   "date": "2026-12-22",
+   "what": "classic trick riddles/brain teasers still widely shared (viral riddle round-ups); no new rising format found in a quick search",
+   "how_used": "visual teaser with an animated map + globe reveal"
+  }
+ ],
+ "learnings": [
+  "2026-12-22: apples reel (12-21) 134 views, 3 likes, 2 comments, 0 shares/saves, avg watch 14s of 43s -> retention drops early; put visual action on screen by ~3s (polar reel draws the map path at 3.45s)"
  ]
 }
