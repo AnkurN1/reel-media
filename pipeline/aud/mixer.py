@@ -257,7 +257,22 @@ def cues_daughters():
     c += [(34.7, pop(0.22)), (34.7, shimmer(0.12, 0.8)), (37.6, chord(0.16, 1.6, 349.2)), (39.35, shimmer(0.14, 1.0)), (39.35, whoosh(0.18)), (44.6, bell(0.22, 1175))]
     return c
 
+def cues_polar():
+    # bear's walk: map legs draw, ?! pop, wrong guess, countdown, board flip to globe, globe legs, white bear pops in, CTA
+    c = [(0.3, whoosh(0.2))]
+    for t0 in [3.45, 5.35, 7.05]: c += [(t0, whoosh(0.12, 0.35)), (t0 + 1.1, pop(0.16))]
+    c += [(8.95, pop(0.3)), (8.95, impact(0.25)), (14.3, pop(0.18)), (15.55, impact(0.4)), (15.55, pop(0.18))]
+    P = 22.0
+    for k in range(5):
+        c += [(P + 0.5 + k, tick(0.34, True)), (P + 0.5 + k, heartbeat(0.3 + 0.04 * k)), (P + 1.0 + k, tick(0.22, False))]
+    c += [(P + 5.55, bell(0.25, 1320)), (P + 5.6, whoosh(0.2, 0.5)), (31.25, whoosh(0.18, 0.3)), (31.4, pop(0.3)), (31.4, shimmer(0.16, 1.0)),
+          (31.55, chord(0.14, 1.4, 440.0))]
+    for t0 in [32.3, 33.85, 34.6]: c.append((t0, whoosh(0.1, 0.3)))
+    c += [(35.5, pop(0.22)), (35.5, shimmer(0.12, 0.8)), (36.55, pop(0.3)), (36.55, shimmer(0.16, 1.0)), (36.7, chord(0.16, 1.6, 349.2)), (44.6, bell(0.22, 1175))]
+    return c
+
 CONF = {
+    "polar": ("/home/claude/vo/kpolar/vo.wav", "polar", cues_polar, 0.28),
     "bears4": ("/home/claude/vo/kbears4/vo.wav", "bears4", cues_bears4, 0.3),
     "daughters": ("/home/claude/vo/kdaughters/vo.wav", "daughters", cues_daughters, 0.28),
     "bears3": ("/home/claude/vo/kbears3/vo.wav", "bears3", cues_bears3, 0.3),
