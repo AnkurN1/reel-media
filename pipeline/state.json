@@ -66,9 +66,41 @@
      "file": "PASS 1080x1920 h264/aac 30fps",
      "not_duplicate": "PASS"
     }
+   },
+   {
+    "n": 4,
+    "name": "The Secret Weapon: bears return with a 'champion', a tiny honey-gold cub with the biggest puppy eyes; Part 3's real engagement (2 likes, 0 comments, 0 shares as of 22 Dec ~14:58 IST) = 2 more puppies (8 total), no mech, no jet; the puppies invite the cub to play, the cub switches sides; general: 'Next time, I'm bringing Grandma Bear.' CTA: like = +1 puppy, comment = mech, share = jet; 'See you in part five'",
+    "ig": null,
+    "buffer_post": "6b2a6fa88c14d634a865aae3",
+    "film": "bears4.ts",
+    "scheduled": "2026-12-22 19:00 IST (customScheduled)",
+    "part3_metrics_used": {
+     "likes": 2,
+     "comments": 0,
+     "shares": 0,
+     "views": 56,
+     "avg_watch_s": 7.8
+    },
+    "qa": {
+     "hook_0_3s": "PASS (army crane + 'PART 4: THE SECRET WEAPON' + VO)",
+     "new_every_2_4s": "PASS (15 shots + pops/hearts/X stamps)",
+     "payoff_last_third": "PASS (cub joins puppies, general shocked, golden finale)",
+     "next_part_setup": "PASS (Grandma Bear + 'See you in part five')",
+     "length": "PASS 43.4 s",
+     "original_kid_friendly": "PASS",
+     "engagement_mechanic": "PASS (real numbers on screen: 2 LIKES = +2 PUPPIES, 6+2=8, 0 COMMENTS = NO MECH, 0 SHARES = NO JET; mid-reel LIKE = +1 PUPPY)",
+     "continuity": "PASS (6 puppies from part 3 + 2)",
+     "voices": "PASS locked cast narr af_heart / general am_michael / puppy af_bella, no pitch shift",
+     "loudness": "PASS -14.0 LUFS, TP -2.7",
+     "glitch_scan": "PASS 0/1302",
+     "frames_checked": "10 final frames viewed + check stills (2 rounds of framing fixes)",
+     "captions": "PASS readable, stat overlays on empty floor (pos 540,1430), faces clear",
+     "file": "PASS 1080x1920 h264/aac 30fps",
+     "not_duplicate": "PASS"
+    }
    }
   ],
-  "next": "Part 4: read Part 3's likes/comments/shares (Buffer get_post includeMetrics on 6b2959fe4dfb42af070ca844) and add to the 6 puppies: +1 puppy per like (cap crowd visually, real number on screen), mech if any comments, jet if any shares. The general reveals his new plan (kid-friendly, e.g. the bears bring their own puppy-eyes champion / a giant honey cake). Puppies win in a fun non-violent way. New CTA for Part 5. Note: full render at ~13 s/frame per worker = ~75 min; start renders by 17:00 IST for a 19:00 slot."
+  "next": "Part 5: read Part 4's likes/comments/shares (Buffer get_post includeMetrics on 6b2a6fa88c14d634a865aae3) and add to the 8 puppies + the cub (now on the puppies' side): +1 puppy per like (real number on screen), mech if any comments, jet if any shares. Grandma Bear arrives (set up in Part 4) - kid-friendly, e.g. she brings cookies/knits scarves and ends up adopting everyone; Christmas-week festive touch fits (25 Dec). Puppies win in a fun non-violent way. New CTA for Part 6. Part 3 avg watch was only 7.8 s of 43 s: make the first 3 s punchier (show the new threat immediately). Render ~6-9 s/frame per worker = ~80 min; start renders by 17:00 IST for a 19:00 slot. Cub = bear() with fur '#d9a35f', scale 0.42 (CS)."
  },
  "viral_puzzles_done": [
   {
@@ -141,6 +173,13 @@
    "slot": "19:00",
    "post": "6b2a6df58c14d634a8652225",
    "note": "scheduled on time (customScheduled 19:00 IST)"
+  },
+  {
+   "date": "2026-12-22",
+   "account": "snip_farming",
+   "slot": "19:00",
+   "post": "6b2a6fa88c14d634a865aae3",
+   "note": "Part 4 scheduled on time (customScheduled 19:00 IST)"
   }
  ],
  "trends": [
@@ -148,6 +187,12 @@
    "date": "2026-12-22",
    "what": "classic trick riddles/brain teasers still widely shared (viral riddle round-ups); no new rising format found in a quick search",
    "how_used": "visual teaser with an animated map + globe reveal"
+  },
+  {
+   "date": "2026-12-22",
+   "what": "quick check: episodic animated series with cliffhangers + Christmas-week festive content",
+   "how": "Part 4 ends on a named cliffhanger (Grandma Bear); Part 5 can carry a festive touch",
+   "learning": "Part 3: 56 views, 2 likes, avg watch 7.8 s/43 s -> retention drops early; hook must show the new threat in the first second"
   }
  ],
  "learnings": [
