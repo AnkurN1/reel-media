@@ -63,3 +63,6 @@ Usage limits can kill a run, so production is front-loaded and catch-up runs fin
 4. Schedule each as soon as it PASSES (customScheduled at its slot; shareNow only if the slot time already passed). Do not wait for the others.
 5. After each reel: commit state.json (+ qa result + learning). If you run low on time/limit, stop cleanly after pushing state; the catch-up runs continue.
 6. Never post anything that has not passed QA_GATE.md. If a reel can't pass in 3 rounds, skip it and tell the owner.
+
+## Visual upgrade (from 2026-12-23)
+Read `pipeline/VISUAL_FX.md` before building any film; implement missing effects as modules in toon/fx/ and use them as specified.

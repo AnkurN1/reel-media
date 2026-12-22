@@ -30,6 +30,7 @@ Write the filled checklist into state.json under the episode ("qa": {...}) and t
 16. Glitch scan = 0 flagged frames; looked at 8 frames across the reel by eye.
 17. Faces never covered by captions/numbers; nothing important cropped in 9:16; text readable at phone size.
 18. Captions: accurate to the spoken words, big, high contrast, in sync, inside Instagram safe zone.
+19b. VISUAL_FX.md applied: emissive+bloom, procedural textures, particles + 2 scene-fitting effects, checked on stills, within render budget.
 19. Camera/framing: subject centred, no characters out of frame in wides, no clipping/z-fighting.
 
 ## E. Post readiness
