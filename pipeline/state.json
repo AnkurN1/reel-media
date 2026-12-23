@@ -172,6 +172,26 @@
     "checks": "hook 'ONLY 1 IN 10' text+VO with barn+rooster board on frame 0; 14 shots, cuts every 2-4s, pops on rooster/egg/?!; LEFT! bubble + red X; mid-reel 'COMMENT YOUR ANSWER BEFORE THE TIMER ENDS' at 17.1s; 5s countdown 22.95-27.95 with ticks+heartbeat; Time's up 28.0; board flips to HEN vs ROOSTER card 31.1 + god rays + sparkle, 0 EGGS stamp 33.9; spoken+on-screen CTA (like/send/follow) on golden end wide; 44.8s; 1080x1920 h264/aac 30fps; -14.0 LUFS TP -2.4 (audio +1.7 dB after finish); glitch scan 0/1346; 10 final frames viewed, captions readable, countdown digit at hair edge only; locked cast narr af_heart / traveler am_michael / guard am_fenrir, no pitch shift; lines checked against the voice timeline (no audio transcription tool here); answer verified: a rooster is a male chicken and cannot lay eggs, so there is no egg to roll"
    },
    "posted": "2026-12-23 08:01 IST"
+  },
+  {
+   "name": "Festive maths trap: a present and a bow cost $1.10, the present costs $1.00 more than the bow - how much is the bow? (answer 5 cents)",
+   "film": "gift.ts",
+   "date": "2026-12-23",
+   "slot": "19:00",
+   "buffer_post": "6b2b3d6ec966e5f43c035234",
+   "ig": null,
+   "fx": [
+    "#1 emissive festoon bulbs + bloom",
+    "#2 alpha-masked grass tufts",
+    "#3 procedural textures",
+    "#9 curl-flow particles (snow + reveal sparkle)",
+    "#10 god-ray cards on the reveal + golden end"
+   ],
+   "render_min": 55,
+   "qa": {
+    "result": "PASS (round 2: moved 'BOW = 5c!' from the board bottom to its title so the bottom caption no longer covers it; 54 frames re-rendered)",
+    "checks": "hook '9 OUT OF 10 GET THIS WRONG' text+VO, board with present+bow on frame 0; 13 shots, cuts every 2-4s, row pops; 10c! bubble + red X; 10c check with TOO MUCH stamp + $1.20 X; mid-reel 'COMMENT YOUR ANSWER BEFORE THE TIMER ENDS' 19.8s; 5s countdown 22.35-27.35 with ticks+heartbeat; Time's up 27.4; flip to answer card 30.85 + god rays + sparkle; answer rows with ticks; spoken+on-screen CTA on golden end; 46.2s; 1080x1920 h264/aac 30fps; -13.9 LUFS TP -1.8; glitch scan 0/1387 (+0/54 re-render); 13 final frames viewed; locked cast narr af_heart / traveler am_michael / guard am_fenrir; lines checked against the voice timeline; answer verified: b + (b + 1.00) = 1.10 -> b = 0.05, present 1.05, difference 1.00, total 1.10"
+   }
   }
  ],
  "log": [
@@ -210,6 +230,13 @@
    "slot": "08:00",
    "post": "6b2b2d9c0e2d6912ecc54e3b",
    "note": "scheduled on time (customScheduled 08:00 IST)"
+  },
+  {
+   "date": "2026-12-23",
+   "account": "viral_ai_clash",
+   "slot": "19:00",
+   "post": "6b2b3d6ec966e5f43c035234",
+   "note": "scheduled (customScheduled 19:00 IST) at ~08:48 IST"
   }
  ],
  "trends": [

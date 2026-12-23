@@ -97,13 +97,12 @@ const fxGift = (p: Pen, tot: number, rel: number, qk: number, c: number[]) => {
 /** answer card (400 x 500) */
 const fxAnswer = (p: Pen, a: number[]) => {
   p.poly([[8, 8], [392, 8], [392, 492], [8, 492]], "#f4ecd8", 9);
-  txt(p, "THE ANSWER", 200, 40, 34, "#6a3fb5");
+  if (a[3] > 0) txt(p, "BOW = 5\u00a2!", 200, 42, 40 * Math.min(1.1, a[3]), "#2f9f5a", 7); else txt(p, "THE ANSWER", 200, 40, 34, "#6a3fb5");
   present(p, 118, 210, 1); bow(p, 292, 200, 1.15);
   tag(p, 118, 248, a[1] > 0 ? "$1.05" : "?", "#2f9f5a", a[1] > 0 ? Math.min(1.1, a[1]) : 1);
   tag(p, 292, 248, a[0] > 0 ? "5\u00a2" : "?", "#2f9f5a", a[0] > 0 ? Math.min(1.15, a[0]) : 1);
   row(p, 330, "$1.05 - 5\u00a2 = $1.00", a[2]); tick(p, 370, 330, true, a[2]);
   row(p, 400, "$1.05 + 5\u00a2 = $1.10", a[3]); tick(p, 370, 400, true, a[3]);
-  if (a[3] > 0) txt(p, "BOW = 5\u00a2!", 200, 458, 40 * Math.min(1, a[3]), "#ffffff", 9);
 };
 /** speech bubble (360 x 220) */
 const fxGuess = (p: Pen) => {
