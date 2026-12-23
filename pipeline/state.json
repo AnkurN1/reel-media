@@ -151,6 +151,26 @@
     "checks": "hook '9 out of 10' text+VO by 3s, map path starts drawing 3.45s; 14 shots, cuts every 2-4s; ?! pop, BROWN! bubble + red X; 5s countdown 22.0-27.5 with ticks+heartbeat, 'comment your answer first'; Time's up 27.5; board flips to globe 31.25 + path from pole, real white bear pops in 36.55; CTA end wide; 46.2s; 1080x1920 h264/aac 30fps; -14.1 LUFS TP -2.5 (audio +1.6 dB after finish); glitch scan 0/1386; 8 final frames viewed, captions readable, countdown digit touches hair edge only; locked cast narr af_heart / traveler am_michael / guard am_fenrir, no pitch shift; answer verified: from the North Pole every direction is south, walking east along a latitude circle then north returns to the pole; bears there are polar bears (white)"
    },
    "posted": "2026-12-22 19:01 IST"
+  },
+  {
+   "name": "Trick question: a rooster lays an egg on the peak of a barn roof - which way does it roll? (answer: neither, roosters don't lay eggs)",
+   "film": "rooster.ts",
+   "date": "2026-12-23",
+   "slot": "08:00",
+   "buffer_post": "6b2b2d9c0e2d6912ecc54e3b",
+   "ig": null,
+   "fx": [
+    "#1 emissive festoon bulbs + bloom",
+    "#2 alpha-masked grass tufts",
+    "#3 procedural textures",
+    "#9 curl-flow particles (ambient dust + reveal sparkle)",
+    "#10 god-ray cards on the reveal + golden end"
+   ],
+   "render_min": 100,
+   "qa": {
+    "result": "PASS",
+    "checks": "hook 'ONLY 1 IN 10' text+VO with barn+rooster board on frame 0; 14 shots, cuts every 2-4s, pops on rooster/egg/?!; LEFT! bubble + red X; mid-reel 'COMMENT YOUR ANSWER BEFORE THE TIMER ENDS' at 17.1s; 5s countdown 22.95-27.95 with ticks+heartbeat; Time's up 28.0; board flips to HEN vs ROOSTER card 31.1 + god rays + sparkle, 0 EGGS stamp 33.9; spoken+on-screen CTA (like/send/follow) on golden end wide; 44.8s; 1080x1920 h264/aac 30fps; -14.0 LUFS TP -2.4 (audio +1.7 dB after finish); glitch scan 0/1346; 10 final frames viewed, captions readable, countdown digit at hair edge only; locked cast narr af_heart / traveler am_michael / guard am_fenrir, no pitch shift; lines checked against the voice timeline (no audio transcription tool here); answer verified: a rooster is a male chicken and cannot lay eggs, so there is no egg to roll"
+   }
   }
  ],
  "log": [
@@ -182,6 +202,13 @@
    "slot": "19:00",
    "post": "6b2a6fa88c14d634a865aae3",
    "note": "Part 4 scheduled on time (customScheduled 19:00 IST)"
+  },
+  {
+   "date": "2026-12-23",
+   "account": "viral_ai_clash",
+   "slot": "08:00",
+   "post": "6b2b2d9c0e2d6912ecc54e3b",
+   "note": "scheduled on time (customScheduled 08:00 IST)"
   }
  ],
  "trends": [
