@@ -298,7 +298,7 @@ const stage = (id: number, t: number, _f: number, cam: CamInfo): Stage => {
     case 10: case 11: case 14: {
       const k10 = id === 10;
       army(cam, t, out, "stand", "happy", melt);
-      const [gx, gz] = grandma(cam, t, out, { mode: "sit", expr: "happy", mouth: "smile" }, [1.55, 2.2]);
+      const [gx, gz] = grandma(cam, t, out, { mode: "sit", expr: "happy", mouth: "smile" }, [1.1, 2.3]);
       out.fx.push({ key: "blanket", cw: 512, ch: 512, draw: (p) => fxBlanket(p, "#c8323a"), x: 0.05, y: D0 + 0.012, z: 0.9, w: 2.6, h: 2.0, flat: true });
       out.fx.push({ key: "basket", cw: 600, ch: 500, draw: fxBasket, x: gx - 0.55, y: D0 + 0.2, z: gz - 0.35, w: 0.45, h: 0.36 });
       const snowman = popS(t, L(9) + 1.6, 0.4);
@@ -306,7 +306,7 @@ const stage = (id: number, t: number, _f: number, cam: CamInfo): Stage => {
       const waving = id === 14 && t > L(14);
       restSquad((k) => ({ mode: waving && k % 2 === 0 ? "paw" : "sit", mouth: "tongue", tilt: (k % 3 - 1) * 5 }),
         { mode: waving ? "paw" : "sit", mouth: id === 14 ? pupMouth(t) : "tongue", wag: (t * 2.6) % 1, blink: lidAt(t, 500) });
-      bearAt(cam, out, GEN_X + 0.4, 4.4, { general: true, mode: "stand", expr: "sheepish", blink: lidAt(t, 999) }, GS * 0.92, 0.8);
+      bearAt(cam, out, GEN_X - 0.6, 4.4, { general: true, mode: "stand", expr: "sheepish", blink: lidAt(t, 999) }, GS * 0.92, 0.8);
       if (k10) for (let k = 0; k < 6; k++) heart(out, t, L(9) + 0.6 + k * 0.4, (hh(k, 3) - 0.5) * 2.2, D0 + 0.9, 0.2 + hh(k, 4), 0.22);
       if (id === 14) {
         const ic = (kind: "like" | "comment" | "share", t0: number, x: number, y: number) => {
