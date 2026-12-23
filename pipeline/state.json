@@ -158,7 +158,7 @@
    "date": "2026-12-23",
    "slot": "08:00",
    "buffer_post": "6b2b2d9c0e2d6912ecc54e3b",
-   "ig": null,
+   "ig": "https://www.instagram.com/reel/DhRjwMQudtN/",
    "fx": [
     "#1 emissive festoon bulbs + bloom",
     "#2 alpha-masked grass tufts",
@@ -170,7 +170,8 @@
    "qa": {
     "result": "PASS",
     "checks": "hook 'ONLY 1 IN 10' text+VO with barn+rooster board on frame 0; 14 shots, cuts every 2-4s, pops on rooster/egg/?!; LEFT! bubble + red X; mid-reel 'COMMENT YOUR ANSWER BEFORE THE TIMER ENDS' at 17.1s; 5s countdown 22.95-27.95 with ticks+heartbeat; Time's up 28.0; board flips to HEN vs ROOSTER card 31.1 + god rays + sparkle, 0 EGGS stamp 33.9; spoken+on-screen CTA (like/send/follow) on golden end wide; 44.8s; 1080x1920 h264/aac 30fps; -14.0 LUFS TP -2.4 (audio +1.7 dB after finish); glitch scan 0/1346; 10 final frames viewed, captions readable, countdown digit at hair edge only; locked cast narr af_heart / traveler am_michael / guard am_fenrir, no pitch shift; lines checked against the voice timeline (no audio transcription tool here); answer verified: a rooster is a male chicken and cannot lay eggs, so there is no egg to roll"
-   }
+   },
+   "posted": "2026-12-23 08:01 IST"
   }
  ],
  "log": [
