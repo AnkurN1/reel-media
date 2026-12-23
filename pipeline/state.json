@@ -98,10 +98,58 @@
      "file": "PASS 1080x1920 h264/aac 30fps",
      "not_duplicate": "PASS"
     },
-    "posted": "2026-12-22 19:01 IST"
+    "posted": "2026-12-22 19:01 IST",
+    "metrics_at_2026-12-23_14:24IST": {
+     "likes": 1,
+     "comments": 0,
+     "shares": 0,
+     "views": 10,
+     "reach": 8,
+     "avg_watch_s": 6.5
+    }
+   },
+   {
+    "n": 5,
+    "name": "Grandma Bear: the bears bring Grandma Bear; Part 4's real engagement (1 like, 0 comments, 0 shares as of 23 Dec 14:24 IST) = 1 more puppy (9 total), no mech, no jet; Grandma opens a basket of honey cookies, snow + Christmas picnic, the army melts; general: 'Not you too, Grandma!' then 'Next time, I'm calling the Polar Bears.' CTA: like = +1 puppy, comment = mech, share = jet; 'See you in part six'",
+    "ig": null,
+    "buffer_post": "6b2b9f52d2c51bc3825909ec",
+    "film": "bears5.ts",
+    "scheduled": "2026-12-23 19:00 IST (customScheduled)",
+    "part4_metrics_used": {
+     "likes": 1,
+     "comments": 0,
+     "shares": 0,
+     "views": 10,
+     "avg_watch_s": 6.5
+    },
+    "fx": [
+     "#1 festoon bulbs switch on at the picnic (emissive + bloom)",
+     "#2 alpha grass tufts",
+     "#3 procedural textures",
+     "#9 snow + cookie sparkle (curl-flow particles)",
+     "#10 god rays in the golden picnic/CTA"
+    ],
+    "render_min": 62,
+    "qa": {
+     "hook_0_3s": "PASS (Grandma Bear close on frame 0 + 'PART 5: GRANDMA BEAR' + VO)",
+     "new_every_2_4s": "PASS (14 shots + pops/hearts/X stamps/cookies)",
+     "payoff_last_third": "PASS (Christmas picnic, army melts, general 'not you too')",
+     "next_part_setup": "PASS (Polar Bears + 'See you in part six')",
+     "length": "PASS 43.3 s",
+     "original_kid_friendly": "PASS",
+     "engagement_mechanic": "PASS (real numbers on screen: 1 LIKE = +1 PUPPY, 8 + 1 = 9, 0 COMMENTS = NO MECH, 0 SHARES = NO JET; mid-reel LIKE = +1 PUPPY at ~58%)",
+     "continuity": "PASS (8 puppies + cub from part 4, +1; Grandma set up in part 4)",
+     "voices": "PASS locked cast narr af_heart / general am_michael / puppy af_bella, no pitch shift; Grandma silent",
+     "loudness": "PASS -14.0 LUFS, TP -2.2",
+     "glitch_scan": "PASS 0/1300",
+     "frames_checked": "16 final frames viewed + 2 rounds of check stills (festoon moved behind the general, basket close reframed, grandma/general moved out of the CTA icons)",
+     "captions": "PASS readable, stat overlays on empty floor, faces clear",
+     "file": "PASS 1080x1920 h264/aac 30fps",
+     "not_duplicate": "PASS"
+    }
    }
   ],
-  "next": "Part 5: read Part 4's likes/comments/shares (Buffer get_post includeMetrics on 6b2a6fa88c14d634a865aae3) and add to the 8 puppies + the cub (now on the puppies' side): +1 puppy per like (real number on screen), mech if any comments, jet if any shares. Grandma Bear arrives (set up in Part 4) - kid-friendly, e.g. she brings cookies/knits scarves and ends up adopting everyone; Christmas-week festive touch fits (25 Dec). Puppies win in a fun non-violent way. New CTA for Part 6. Part 3 avg watch was only 7.8 s of 43 s: make the first 3 s punchier (show the new threat immediately). Render ~6-9 s/frame per worker = ~80 min; start renders by 17:00 IST for a 19:00 slot. Cub = bear() with fur '#d9a35f', scale 0.42 (CS)."
+  "next": "Part 6: read Part 5's likes/comments/shares (Buffer get_post includeMetrics on 6b2b9f52d2c51bc3825909ec; metrics appeared ~19 h after posting for Part 4, so check from ~13:00 IST) and add to the 9 puppies + the cub + Grandma (now on the puppies' side): +1 puppy per like, mech if any comments, jet if any shares. The Polar Bears arrive (set up in Part 5) - snowy, kid-friendly; puppies win in a fun non-violent way. Part 4 avg watch 6.5 s: keep the new threat on frame 0. Render ~60 min with 2 workers on this machine."
  },
  "viral_puzzles_done": [
   {
@@ -237,6 +285,13 @@
    "slot": "19:00",
    "post": "6b2b3d6ec966e5f43c035234",
    "note": "scheduled (customScheduled 19:00 IST) at ~08:48 IST"
+  },
+  {
+   "date": "2026-12-23",
+   "account": "snip_farming",
+   "slot": "19:00",
+   "post": "6b2b9f52d2c51bc3825909ec",
+   "note": "Part 5 scheduled (customScheduled 19:00 IST) at 15:46 IST after waiting for Part 4 metrics (appeared ~14:24 IST)"
   }
  ],
  "trends": [
@@ -259,6 +314,7 @@
  ],
  "learnings": [
   "2026-12-22: apples reel (12-21) 134 views, 3 likes, 2 comments, 0 shares/saves, avg watch 14s of 43s -> retention drops early; put visual action on screen by ~3s (polar reel draws the map path at 3.45s)",
-  "2026-12-23: own numbers (Buffer, as of 22 Dec ~18:00 IST): puzzles avg watch 14-17 s (daughters 146 views/2 likes/1 comment/16.9 s; doors 165 views/16.3 s; apples 138 views/2 comments/14.3 s); series avg watch ~8 s (Part 2 8.2 s, Part 3 7.9 s) and likes falling 5 -> 2; 0 shares and 0 saves on every reel. Doubling down: puzzles keep the 'most people get it wrong' hook + visual on screen from frame 0; series shows the new threat on frame 0 (Grandma Bear) and on-screen numbers; every caption gets a sharper 'send this to the friend who...' line. Part 4 metrics not yet available at 06:00 IST."
+  "2026-12-23: own numbers (Buffer, as of 22 Dec ~18:00 IST): puzzles avg watch 14-17 s (daughters 146 views/2 likes/1 comment/16.9 s; doors 165 views/16.3 s; apples 138 views/2 comments/14.3 s); series avg watch ~8 s (Part 2 8.2 s, Part 3 7.9 s) and likes falling 5 -> 2; 0 shares and 0 saves on every reel. Doubling down: puzzles keep the 'most people get it wrong' hook + visual on screen from frame 0; series shows the new threat on frame 0 (Grandma Bear) and on-screen numbers; every caption gets a sharper 'send this to the friend who...' line. Part 4 metrics not yet available at 06:00 IST.",
+  "2026-12-23: Part 4 (as of 14:24 IST next day): 10 views, 1 like, 0 comments/shares, avg watch 6.5 s - series reach is collapsing (153 -> 71 -> 10 views); puzzles hold ~140 views. Consider a series recap/standalone hook or a puzzle-style twist in Part 6. Buffer metrics for a 19:00 post only appeared ~19 h later."
  ]
 }
