@@ -111,7 +111,7 @@
    {
     "n": 5,
     "name": "Grandma Bear: the bears bring Grandma Bear; Part 4's real engagement (1 like, 0 comments, 0 shares as of 23 Dec 14:24 IST) = 1 more puppy (9 total), no mech, no jet; Grandma opens a basket of honey cookies, snow + Christmas picnic, the army melts; general: 'Not you too, Grandma!' then 'Next time, I'm calling the Polar Bears.' CTA: like = +1 puppy, comment = mech, share = jet; 'See you in part six'",
-    "ig": null,
+    "ig": "posted via shareNow 2026-12-23 ~16:45 IST",
     "buffer_post": "6b2b9f52d2c51bc3825909ec",
     "film": "bears5.ts",
     "scheduled": "2026-12-23 19:00 IST (customScheduled)",
@@ -149,7 +149,7 @@
     }
    }
   ],
-  "next": "Part 6: read Part 5's likes/comments/shares (Buffer get_post includeMetrics on 6b2b9f52d2c51bc3825909ec; metrics appeared ~19 h after posting for Part 4, so check from ~13:00 IST) and add to the 9 puppies + the cub + Grandma (now on the puppies' side): +1 puppy per like, mech if any comments, jet if any shares. The Polar Bears arrive (set up in Part 5) - snowy, kid-friendly; puppies win in a fun non-violent way. Part 4 avg watch 6.5 s: keep the new threat on frame 0. Render ~60 min with 2 workers on this machine."
+  "status": "STOPPED by owner 2026-12-23 (Part 5 was the last). Do NOT make Part 6."
  },
  "viral_puzzles_done": [
   {
@@ -316,5 +316,22 @@
   "2026-12-22: apples reel (12-21) 134 views, 3 likes, 2 comments, 0 shares/saves, avg watch 14s of 43s -> retention drops early; put visual action on screen by ~3s (polar reel draws the map path at 3.45s)",
   "2026-12-23: own numbers (Buffer, as of 22 Dec ~18:00 IST): puzzles avg watch 14-17 s (daughters 146 views/2 likes/1 comment/16.9 s; doors 165 views/16.3 s; apples 138 views/2 comments/14.3 s); series avg watch ~8 s (Part 2 8.2 s, Part 3 7.9 s) and likes falling 5 -> 2; 0 shares and 0 saves on every reel. Doubling down: puzzles keep the 'most people get it wrong' hook + visual on screen from frame 0; series shows the new threat on frame 0 (Grandma Bear) and on-screen numbers; every caption gets a sharper 'send this to the friend who...' line. Part 4 metrics not yet available at 06:00 IST.",
   "2026-12-23: Part 4 (as of 14:24 IST next day): 10 views, 1 like, 0 comments/shares, avg watch 6.5 s - series reach is collapsing (153 -> 71 -> 10 views); puzzles hold ~140 views. Consider a series recap/standalone hook or a puzzle-style twist in Part 6. Buffer metrics for a 19:00 post only appeared ~19 h later."
- ]
+ ],
+ "snip_plan": {
+  "from": "2026-12-24",
+  "snip_farming_posts": [
+   {
+    "slot": "08:00 IST",
+    "series": "Tiny Town",
+    "spec": "pipeline/SERIES_TINYTOWN.md"
+   },
+   {
+    "slot": "19:00 IST",
+    "series": "Fruit drama (original cast)",
+    "spec": "pipeline/SERIES_FRUIT.md"
+   }
+  ],
+  "approved": false,
+  "approval_note": "First Tiny Town + Fruit reels are SAMPLES for owner review. Until approved=true, make them but do NOT schedule/post; message owner."
+ }
 }

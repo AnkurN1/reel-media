@@ -66,3 +66,8 @@ Usage limits can kill a run, so production is front-loaded and catch-up runs fin
 
 ## Visual upgrade (from 2026-12-23)
 Read `pipeline/VISUAL_FX.md` before building any film; implement missing effects as modules in toon/fx/ and use them as specified.
+
+## CHANGE 2026-12-23: snip_farming plan
+The bear/puppy series is STOPPED (do not make Part 6). snip_farming now posts 2/day: 08:00 Tiny Town (pipeline/SERIES_TINYTOWN.md) and
+19:00 Fruit drama (pipeline/SERIES_FRUIT.md). viral_ai_clash is unchanged (puzzles 08:00 + 19:00). While state.json snip_plan.approved is false,
+build the snip reels but do not schedule them; message the owner for approval.
