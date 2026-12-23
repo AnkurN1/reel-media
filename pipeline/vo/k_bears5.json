@@ -14,12 +14,12 @@
   },
   {
    "who": "narr",
-   "text": "But you helped the puppies again. Two more likes.",
+   "text": "But you helped the puppies again. One more like.",
    "gap": 0.25
   },
   {
    "who": "puppy",
-   "text": "Two more puppies! That's ten!",
+   "text": "One more puppy! That's nine!",
    "gap": 0.35
   },
   {
@@ -54,7 +54,7 @@
   },
   {
    "who": "narr",
-   "text": "Ten puppies, one cub, and a grandma. Bears, zero. Again.",
+   "text": "Nine puppies, one cub, and a grandma. Bears, zero. Again.",
    "gap": 0.35
   },
   {
