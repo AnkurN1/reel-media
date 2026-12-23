@@ -1,0 +1,81 @@
+{
+ "lead": 0.4,
+ "tail": 1.6,
+ "lines": [
+  {
+   "who": "narr",
+   "text": "Part five. The bears brought their biggest weapon yet. Grandma Bear!",
+   "gap": 0.3
+  },
+  {
+   "who": "general",
+   "text": "Grandma, show them who's boss!",
+   "gap": 0.35
+  },
+  {
+   "who": "narr",
+   "text": "But you helped the puppies again. Two more likes.",
+   "gap": 0.25
+  },
+  {
+   "who": "puppy",
+   "text": "Two more puppies! That's ten!",
+   "gap": 0.35
+  },
+  {
+   "who": "narr",
+   "text": "Still no comments. No mech. Still no shares. No jet.",
+   "gap": 0.35
+  },
+  {
+   "who": "narr",
+   "text": "Grandma Bear marched right up to the tiniest puppy,",
+   "gap": 0.15
+  },
+  {
+   "who": "narr",
+   "text": "and opened her basket. Fresh honey cookies!",
+   "gap": 0.3
+  },
+  {
+   "who": "general",
+   "text": "Grandma! No! You're supposed to fight!",
+   "gap": 0.3
+  },
+  {
+   "who": "puppy",
+   "text": "Thank you, Grandma!",
+   "gap": 0.35
+  },
+  {
+   "who": "narr",
+   "text": "Then it started to snow, and Grandma threw the cosiest Christmas picnic ever.",
+   "gap": 0.3
+  },
+  {
+   "who": "narr",
+   "text": "Ten puppies, one cub, and a grandma. Bears, zero. Again.",
+   "gap": 0.35
+  },
+  {
+   "who": "general",
+   "text": "Not you too, Grandma!",
+   "gap": 0.3
+  },
+  {
+   "who": "general",
+   "text": "Fine. Next time, I'm calling the Polar Bears.",
+   "gap": 0.3
+  },
+  {
+   "who": "puppy",
+   "text": "Like for more puppies! Comment for my mech! Share for my jet!",
+   "gap": 0.25
+  },
+  {
+   "who": "puppy",
+   "text": "See you in part six!",
+   "gap": 0.3
+  }
+ ]
+}

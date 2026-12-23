@@ -1,0 +1,19 @@
+{
+ "lead": 0.3,
+ "tail": 1.6,
+ "lines": [
+  {"who": "narr", "text": "Nine out of ten people get this maths question wrong. Ready?", "gap": 0.3},
+  {"who": "guard", "text": "A present and a bow cost one dollar ten, together.", "gap": 0.35},
+  {"who": "guard", "text": "The present costs one dollar more than the bow.", "gap": 0.35},
+  {"who": "guard", "text": "So tell me. How much is the bow?", "gap": 0.35},
+  {"who": "traveler", "text": "Easy! Ten cents!", "gap": 0.3},
+  {"who": "guard", "text": "Wrong!", "gap": 0.35},
+  {"who": "narr", "text": "If the bow was ten cents, the present would be one dollar ten. Together, that's one twenty. Too much!", "gap": 0.3},
+  {"who": "narr", "text": "Five seconds. Comment your answer first.", "gap": 5.3},
+  {"who": "narr", "text": "Time's up!", "gap": 0.4},
+  {"who": "traveler", "text": "Five cents! The bow is five cents!", "gap": 0.3},
+  {"who": "narr", "text": "Bow, five cents. Present, one dollar five. That's exactly one dollar more, and together, one dollar ten.", "gap": 0.3},
+  {"who": "guard", "text": "Five cents. Correct!", "gap": 0.35},
+  {"who": "narr", "text": "Did you say ten? Comment yes or no, send this to a friend, and follow for a new puzzle every day.", "gap": 0.2}
+ ]
+}

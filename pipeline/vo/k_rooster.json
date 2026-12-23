@@ -1,0 +1,20 @@
+{
+ "lead": 0.3,
+ "tail": 1.6,
+ "lines": [
+  {"who": "narr", "text": "Only one in ten people get this right. Ready?", "gap": 0.3},
+  {"who": "guard", "text": "A rooster sits on the very top of a barn roof.", "gap": 0.35},
+  {"who": "guard", "text": "One side slopes left. One side slopes right.", "gap": 0.35},
+  {"who": "guard", "text": "It lays an egg, right on the peak!", "gap": 0.35},
+  {"who": "guard", "text": "So tell me. Which way does the egg roll?", "gap": 0.35},
+  {"who": "traveler", "text": "Easy. The wind blows left, so, left!", "gap": 0.3},
+  {"who": "guard", "text": "Wrong!", "gap": 0.35},
+  {"who": "narr", "text": "Left? Right? Or something else? Read the question again.", "gap": 0.3},
+  {"who": "narr", "text": "Five seconds. Comment your answer first.", "gap": 5.3},
+  {"who": "narr", "text": "Time's up!", "gap": 0.4},
+  {"who": "traveler", "text": "Wait. Roosters don't lay eggs!", "gap": 0.3},
+  {"who": "narr", "text": "A rooster is a boy chicken. Only hens lay eggs. So there's no egg to roll!", "gap": 0.3},
+  {"who": "guard", "text": "No egg at all. Correct!", "gap": 0.35},
+  {"who": "narr", "text": "Got it? Like if you did, send this to the friend who'll say left, and follow for a new puzzle every day.", "gap": 0.2}
+ ]
+}

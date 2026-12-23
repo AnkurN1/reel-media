@@ -271,7 +271,51 @@ def cues_polar():
     c += [(35.5, pop(0.22)), (35.5, shimmer(0.12, 0.8)), (36.55, pop(0.3)), (36.55, shimmer(0.16, 1.0)), (36.7, chord(0.16, 1.6, 349.2)), (44.6, bell(0.22, 1175))]
     return c
 
+def cues_gift():
+    # setup rows pop, ? pulse, wrong guess, the 10c check (TOO MUCH stamp), countdown, flip, answer rows + ticks, CTA
+    c = [(0.3, whoosh(0.2)), (4.0, whoosh(0.12, 0.3)), (5.4, pop(0.26)), (7.9, pop(0.26)), (9.6, pop(0.15)), (11.45, pop(0.18)),
+         (12.85, impact(0.4)), (12.85, pop(0.18)), (14.2, pop(0.2)), (16.1, pop(0.2)), (17.9, impact(0.35)), (17.9, trombone(0.1))]
+    P = 21.85
+    for k in range(5):
+        c += [(P + 0.5 + k, tick(0.34, True)), (P + 0.5 + k, heartbeat(0.3 + 0.04 * k)), (P + 1.0 + k, tick(0.22, False))]
+    c += [(P + 5.55, bell(0.25, 1320)), (P + 5.6, whoosh(0.2, 0.5)), (28.4, pop(0.2)), (30.85, whoosh(0.18, 0.3)), (31.0, pop(0.3)), (31.0, shimmer(0.16, 1.0)),
+          (31.2, pop(0.25)), (32.4, pop(0.25)), (34.1, bell(0.18, 988)), (35.6, bell(0.2, 1175)), (35.6, chord(0.14, 1.6, 440.0)), (37.45, chord(0.12, 1.4, 349.2)), (43.8, bell(0.22, 1175))]
+    return c
+
+def cues_bears5():
+    import json as _j
+    L = [l["start"] for l in _j.load(open("/home/claude/vo/kbears5/timeline.json"))["lines"]]
+    c = [(0.3, whoosh(0.22))]
+    t = 0.5
+    while t < L[2] - 0.4: c.append((t, thump(0.4 if t < 3.5 else 0.5))); t += 0.5
+    c += [(L[1] + 0.1, impact(0.6)), (L[2] - 0.4, skid(0.35)), (L[2] + 1.3, pop(0.2)), (L[2] + 1.6, pop(0.2))]
+    for k in range(6): c.append((L[3] + 0.15 + k * 0.2, pop(0.14)))
+    c += [(L[4] + 0.3, pop(0.25)), (L[4] + 1.0, impact(0.4)), (L[4] + 1.04, trombone(0.1)), (L[4] + 1.7, pop(0.25)), (L[4] + 2.4, impact(0.4))]
+    t = L[5] + 0.1
+    while t < L[6] - 0.2: c.append((t, thump(0.2))); t += 0.45
+    c += [(L[6] + 0.6, pop(0.3)), (L[6] + 1.0, shimmer(0.18, 1.2)), (L[6] + 1.05, chord(0.12, 1.6, 392.0))]
+    for k in range(7): c.append((L[6] + 1.1 + k * 0.18, whoosh(0.06, 0.25)))
+    c += [(L[7] + 0.1, impact(0.7)), (L[8] + 0.5, pop(0.15)), (L[9] + 0.4, bell(0.2, 1046)), (L[9] + 0.45, shimmer(0.2, 1.6)), (L[9] + 0.5, chord(0.14, 2.2, 349.2))]
+    for k in range(6): c.append((L[9] + 0.6 + k * 0.4, pop(0.1)))
+    c += [(L[9] + 1.6, pop(0.22)), (L[10], whoosh(0.18, 0.5)), (L[11] + 0.1, impact(0.6)), (L[11] + 0.2, trombone(0.12)), (L[12] + 1.6, pop(0.2))]
+    c += [(L[13] + 0.05, pop(0.25)), (L[13] + 1.2, pop(0.25)), (L[13] + 2.3, pop(0.25)), (L[14], chord(0.18, 2.4, 349.2)), (L[14] + 1.0, bell(0.22, 1175))]
+    return c
+
+def cues_rooster():
+    # barn draws, rooster pops, arrows, egg, wrong guess, ?!, countdown, flip to reveal card, 0 EGGS stamp, CTA
+    c = [(0.3, whoosh(0.2)), (3.3, whoosh(0.14, 0.35)), (4.4, pop(0.22)), (6.45, whoosh(0.12, 0.35)), (7.75, whoosh(0.12, 0.35)),
+         (9.9, pop(0.26)), (9.9, shimmer(0.1, 0.6)), (13.6, pop(0.18)), (16.27, impact(0.4)), (16.27, pop(0.18)), (17.1, pop(0.3))]
+    P = 22.45
+    for k in range(5):
+        c += [(P + 0.5 + k, tick(0.34, True)), (P + 0.5 + k, heartbeat(0.3 + 0.04 * k)), (P + 1.0 + k, tick(0.22, False))]
+    c += [(P + 5.55, bell(0.25, 1320)), (P + 5.6, whoosh(0.2, 0.5)), (29.0, pop(0.2)), (31.1, whoosh(0.18, 0.3)), (31.25, pop(0.3)), (31.25, shimmer(0.16, 1.0)),
+          (31.4, chord(0.14, 1.4, 440.0)), (33.9, impact(0.35)), (33.9, pop(0.25)), (36.0, chord(0.14, 1.4, 349.2)), (42.6, bell(0.22, 1175))]
+    return c
+
 CONF = {
+    "rooster": ("/home/claude/vo/krooster/vo.wav", "rooster", cues_rooster, 0.28),
+    "gift": ("/home/claude/vo/kgift/vo.wav", "gift", cues_gift, 0.28),
+    "bears5": ("/home/claude/vo/kbears5/vo.wav", "bears5", cues_bears5, 0.3),
     "polar": ("/home/claude/vo/kpolar/vo.wav", "polar", cues_polar, 0.28),
     "bears4": ("/home/claude/vo/kbears4/vo.wav", "bears4", cues_bears4, 0.3),
     "daughters": ("/home/claude/vo/kdaughters/vo.wav", "daughters", cues_daughters, 0.28),
