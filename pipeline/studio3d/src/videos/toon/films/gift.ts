@@ -89,8 +89,8 @@ const fxGift = (p: Pen, tot: number, rel: number, qk: number, c: number[]) => {
     row(p, 424, "TOTAL = $1.20", c[2], "#e0303a"); tick(p, 340, 424, false, c[2]);
     if (c[2] > 0) {
       const g = p.g, s = Math.min(1, c[2]); g.save(); g.translate(200, 140); g.rotate(-0.18); g.scale(s, s);
-      g.fillStyle = "rgba(255,255,255,0.85)"; g.fillRect(-120, -34, 240, 68); g.strokeStyle = "#e0303a"; g.lineWidth = 9; g.strokeRect(-120, -34, 240, 68);
-      g.fillStyle = "#e0303a"; g.font = "bold 44px sans-serif"; g.textAlign = "center"; g.textBaseline = "middle"; g.fillText("TOO MUCH!", 0, 3); g.restore();
+      g.fillStyle = "rgba(255,255,255,0.85)"; g.fillRect(-125, -30, 250, 60); g.strokeStyle = "#e0303a"; g.lineWidth = 8; g.strokeRect(-125, -30, 250, 60);
+      g.fillStyle = "#e0303a"; g.font = "bold 34px sans-serif"; g.textAlign = "center"; g.textBaseline = "middle"; g.fillText("TOO MUCH!", 0, 3); g.restore();
     }
   }
 };

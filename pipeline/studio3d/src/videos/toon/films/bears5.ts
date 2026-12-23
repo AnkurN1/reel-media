@@ -77,7 +77,7 @@ const S1b = (f: number) => { const z = F(f); return dolly([7, 9, z - 16], [0, 0.
 const S2a = (f: number) => dolly([GEN_X + 0.6, 1.95, 4.6 - 2.7], [GEN_X, 2.02, 4.6], pushK(f, LF(1), 0.002, 0.007, 25), { fov: 36, roll: -0.04 });
 const SW = (f0: number, k = 0.0008) => (f: number) => dolly([0.1, 1.1, -2.7], [0.1, 0.42, 0.55], pushK(f, f0, k), { fov: 60 });
 const S6a = (f: number) => dolly([1.4, 1.0, -1.4], [0.4, 0.8, 3.2], pushK(f, LF(5), 0.0012), { fov: 50 });
-const S7a = (f: number) => dolly([-0.35, 1.25, GRAN_HOME[2] - 2.3], [0.05, 1.3, GRAN_HOME[2]], pushK(f, LF(6), 0.0025, 0.007, 20), { fov: 40, roll: 0.03 });
+const S7a = (f: number) => dolly([-0.55, 1.45, GRAN_HOME[2] - 3.5], [-0.12, 1.5, GRAN_HOME[2]], pushK(f, LF(6), 0.0022, 0.006, 20), { fov: 42, roll: 0.03 });
 const S8a = (f: number) => dolly([GEN_X - 0.6, 1.95, 4.6 - 2.7], [GEN_X, 2.02, 4.6], pushK(f, LF(7), 0.002, 0.009, 25), { fov: 36, roll: 0.04 });
 const S9a = (f: number) => dolly([0.35, 0.42, -1.45], [0, 0.36, 0], pushK(f, LF(8), 0.0025), { fov: 38, roll: 0.02 });
 const S10a = (f: number) => dolly([1.2, 1.3, -3.2], [0, 0.8, 2.0], pushK(f, LF(9), 0.0012), { fov: 56 });
@@ -128,8 +128,8 @@ const build = (root: THREE.Group) => {
     for (let y = 0; y < 256; y += 12) { g.fillStyle = `rgba(0,0,0,${0.08 + (y % 36) / 400})`; g.fillRect(0, y, 64, 3); }
   }) }));
   const add = (g: THREE.BufferGeometry) => { const m = new THREE.Mesh(g, wood); m.castShadow = true; m.receiveShadow = true; root.add(m); };
-  for (const x of [-3.2, 3.2]) add(boxGeo(V3n(x - 0.06, D0, 3.15), V3n(x + 0.06, D0 + 2.75, 3.27), 1));
-  const lights = [new Festoon(V3n(-3.2, 2.7, 3.2), V3n(3.2, 2.7, 3.2), 22, 0.5, 0.045)];
+  for (const x of [-6.4, 6.4]) add(boxGeo(V3n(x - 0.08, D0, 7.45), V3n(x + 0.08, D0 + 3.85, 7.61), 1));
+  const lights = [new Festoon(V3n(-6.4, 3.8, 7.5), V3n(6.4, 3.8, 7.5), 30, 0.7, 0.06)];
   for (const l of lights) root.add(l.group);
   const spots: [number, number, number][] = [];
   for (let k = 0; k < 30; k++) { const a = k * 2.39996, r = 1.8 + (k % 6) * 0.35; const x = Math.cos(a) * r * 1.3, z = 0.9 + Math.sin(a) * r * 0.8; if (Math.abs(x) > 1.35 || z < -0.6) spots.push([x, z, 0.16 + (k % 3) * 0.06]); }
@@ -182,8 +182,8 @@ const squad = (cam: CamInfo, t: number, out: Stage, o: (k: number) => PupOpts, h
 };
 const cub = (cam: CamInfo, t: number, out: Stage) =>
   bearAt(cam, out, CUB_HOME[0], CUB_HOME[2], { v: 3, fur: CUB_FUR, mode: "sit", expr: "happy", mouth: "smile", blink: lidAt(t, 777), tilt: 6 * Math.sin(t * 2.2) }, CS, 0.8);
-const grandma = (cam: CamInfo, t: number, out: Stage, o: Partial<BearOpts> = {}) => {
-  const [x, , z] = granPos(t);
+const grandma = (cam: CamInfo, t: number, out: Stage, o: Partial<BearOpts> = {}, at?: [number, number]) => {
+  const [x, , z] = at ? [at[0], 0, at[1]] : granPos(t);
   const walking = t < STOP || (t > GRAN_W0 && t < GRAN_W1);
   bearAt(cam, out, x, z, { v: 7, fur: GRAN_FUR, belly: GRAN_BELLY, mode: walking ? "march" : "stand", phase: q((t * 1.3) % 1, 60), expr: "happy", mouth: "smile", blink: lidAt(t, 888), ...o }, GRAN_S, 0.9);
   return [x, z];
@@ -298,7 +298,7 @@ const stage = (id: number, t: number, _f: number, cam: CamInfo): Stage => {
     case 10: case 11: case 14: {
       const k10 = id === 10;
       army(cam, t, out, "stand", "happy", melt);
-      const [gx, gz] = grandma(cam, t, out, { mode: "sit", expr: "happy", mouth: "smile" });
+      const [gx, gz] = grandma(cam, t, out, { mode: "sit", expr: "happy", mouth: "smile" }, [1.55, 2.2]);
       out.fx.push({ key: "blanket", cw: 512, ch: 512, draw: (p) => fxBlanket(p, "#c8323a"), x: 0.05, y: D0 + 0.012, z: 0.9, w: 2.6, h: 2.0, flat: true });
       out.fx.push({ key: "basket", cw: 600, ch: 500, draw: fxBasket, x: gx - 0.55, y: D0 + 0.2, z: gz - 0.35, w: 0.45, h: 0.36 });
       const snowman = popS(t, L(9) + 1.6, 0.4);
