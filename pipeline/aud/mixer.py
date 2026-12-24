@@ -388,7 +388,16 @@ def cues_hole():
           (L[9] + 0.3, whoosh(0.25, 1.0)), (L[9] + 2.3, whoosh(0.2, 1.0)), (L[9] + 4.3, whoosh(0.15, 1.0)), (L[10], chord(0.14, 2.0, 440.0)), (L[10] + 4.8, bell(0.22, 1175))]
     return c
 
+def cues_odyssey1():
+    import json as _j
+    L = [l["start"] for l in _j.load(open("/home/claude/vo/kodyssey1/timeline.json"))["lines"]]
+    c = [x for x in cues_odyssey() if x[0] < L[7] - 0.2]
+    c += [(L[7] + 0.1, impact(0.8)), (L[7] + 0.8, whoosh(0.2, 0.8)), (L[7] + 3.6, whoosh(0.3, 1.0)), (L[7] + 3.8, impact(0.6)), (L[7] + 4.0, trombone(0.08)),
+          (L[7] + 5.8, chord(0.16, 2.4, 146.8)), (L[7] + 7.0, bell(0.22, 1175))]
+    return c
+
 CONF = {
+    "odyssey1": ("/home/claude/vo/kodyssey1/vo.wav", "odyssey", cues_odyssey1, 0.3),
     "odyssey": ("/home/claude/vo/kodyssey/vo.wav", "odyssey", cues_odyssey, 0.3),
     "hole": ("/home/claude/vo/khole/vo.wav", "hole", cues_hole, 0.28),
     "fruit1": ("/home/claude/vo/kfruit1/vo.wav", "fruit1", cues_fruit1, 0.3),

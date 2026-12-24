@@ -4,7 +4,7 @@ import json, re, sys
 GIFT_P = 21.85
 
 name = sys.argv[1]
-tl = json.load(open(f"/home/claude/vo/{ {'bears': 'kbears2', 'castle': 'kcastle', 'riddle': 'kriddle_v2', 'boxes': 'kboxes', 'bears3': 'kbears3', 'bears4': 'kbears4', 'apples': 'kapples', 'daughters': 'kdaughters', 'polar': 'kpolar', 'rooster': 'krooster', 'gift': 'kgift', 'bears5': 'kbears5', 'race': 'krace', 'months': 'kmonths', 'fruit1': 'kfruit1', 'tiny1': 'ktiny1', 'odyssey': 'kodyssey', 'hole': 'khole'}[name] }/timeline.json"))
+tl = json.load(open(f"/home/claude/vo/{ {'bears': 'kbears2', 'castle': 'kcastle', 'riddle': 'kriddle_v2', 'boxes': 'kboxes', 'bears3': 'kbears3', 'bears4': 'kbears4', 'apples': 'kapples', 'daughters': 'kdaughters', 'polar': 'kpolar', 'rooster': 'krooster', 'gift': 'kgift', 'bears5': 'kbears5', 'race': 'krace', 'months': 'kmonths', 'fruit1': 'kfruit1', 'tiny1': 'ktiny1', 'odyssey': 'kodyssey', 'hole': 'khole', 'odyssey1': 'kodyssey1'}[name] }/timeline.json"))
 COL = {"odys": "&H0058D8FF", "cyclops": "&H0090F0A0", "peach": "&H008FB0FF", "banana": "&H0040E0FF", "lemon": "&H0060F0E0", "blue": "&H00FFC090", "mayor": "&H00FFB070", "nana": "&H00F0A8D8", "bo": "&H0060E090", "narr": "&H00FFFFFF", "traveler": "&H0058D8FF", "guard": "&H008F8FFF", "general": "&H006FB0FF", "puppy": "&H00F0C8A8"}
 
 def ts(t):
@@ -149,5 +149,11 @@ if name == "hole":
     out.append(f"Dialogue: 1,{ts(Lt[7] + 0.3)},{ts(Lt[8] - 0.1)},Top,,0,0,0,,{P}TIME: ~40 MINUTES\n")
     out.append(f"Dialogue: 1,{ts(Lt[6])},{ts(Lt[6] + 1.4)},Top,,0,0,0,,{{\\fad(150,150)}}WOULD YOU JUMP? COMMENT\n")
     out.append(f"Dialogue: 1,{ts(Lt[10])},{ts(tl['total'] - 0.1)},Top,,0,0,0,,{{\\fad(150,150)}}WOULD YOU JUMP?\\NCOMMENT  SEND  FOLLOW\n")
+if name == "odyssey1":
+    Lt = [l["start"] for l in tl["lines"]]
+    out.append(f"Dialogue: 1,{ts(0.05)},{ts(Lt[1] - 0.1)},Top,,0,0,0,,{{\\fad(100,150)}}THE ODYSSEY\\NPART 1\n")
+    out.append(f"Dialogue: 1,{ts(Lt[4])},{ts(Lt[5] + 1.2)},Top,,0,0,0,,{{\\fscx120\\fscy120\\t(0,200,\\fscx100\\fscy100)}}\"NOBODY\"\n")
+    out.append(f"Dialogue: 1,{ts(Lt[6] + 3.0)},{ts(Lt[7] - 0.1)},Top,,0,0,0,,{{\\fad(150,150)}}WOULD YOU HAVE SHOUTED\\NYOUR NAME? COMMENT\n")
+    out.append(f"Dialogue: 1,{ts(Lt[7] + 2.0)},{ts(tl['total'] - 0.1)},Top,,0,0,0,,{{\\fad(150,150)}}PART 2 COMING\\NFOLLOW SO YOU DON'T MISS IT\n")
 open(f"/home/claude/aud/{name}/subs.ass", "w").write("".join(out))
 print(name, len(out) - 1, "captions")
