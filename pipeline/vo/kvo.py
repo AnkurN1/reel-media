@@ -24,6 +24,8 @@ CAST = {
     "banana":   ("am_michael", 1.05, 1.0),  # Fruit: Banana Bob (clown)
     "lemon":    ("am_fenrir", 0.95, 1.0),   # Fruit: Lemon (brutal truths)
     "blue":     ("af_heart",  0.92, 1.0),   # Fruit: Blue (shy blueberry, soft)
+    "odys":     ("am_michael", 0.95, 1.0),  # Odyssey recap: Odysseus
+    "cyclops":  ("am_fenrir", 0.82, 1.0),   # Odyssey recap: the Cyclops (slow, deep)
     "mayor":    ("am_michael", 1.0, 1.0),   # Tiny Town: Mayor Pip
     "nana":     ("af_heart",  0.9, 1.0),    # Tiny Town: Nana Dot
     "bo":       ("af_bella",  1.08, 1.0),   # Tiny Town: kid Bo

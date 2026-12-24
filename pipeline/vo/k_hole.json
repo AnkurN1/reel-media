@@ -1,0 +1,13 @@
+{"lead": 0.15, "tail": 1.8, "lines": [
+ {"who": "narr", "text": "What if you jumped into a hole that goes all the way through the Earth?", "gap": 0.35},
+ {"who": "narr", "text": "First problem. The deepest hole humans have ever dug is just twelve kilometres. That's about zero point two percent of the way to the centre.", "gap": 0.35},
+ {"who": "narr", "text": "But let's say the hole exists. You jump.", "gap": 0.25},
+ {"who": "traveler", "text": "Okay... here goes nothing!", "gap": 0.3},
+ {"who": "narr", "text": "You fall faster and faster. Through the crust... through almost three thousand kilometres of hot, squishy rock.", "gap": 0.3},
+ {"who": "narr", "text": "By the centre, you're doing almost thirty thousand kilometres an hour. And it's about as hot as the surface of the Sun.", "gap": 0.35},
+ {"who": "narr", "text": "But here's the weird part. Right at the centre, you'd feel completely weightless.", "gap": 0.35},
+ {"who": "narr", "text": "About forty minutes after you jumped, you pop out on the other side of the planet.", "gap": 0.3},
+ {"who": "traveler", "text": "Wait... where am I?", "gap": 0.3},
+ {"who": "narr", "text": "And then you fall right back in. Back and forth, forever. Add air, and you'd slowly stop, floating in the middle of the Earth.", "gap": 0.35},
+ {"who": "narr", "text": "Would you jump? Comment yes or no, send this to the friend who would, and follow for more what ifs.", "gap": 0.2}
+]}

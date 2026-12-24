@@ -360,7 +360,37 @@ def cues_tiny1():
           (L[11] - 0.4, whoosh(0.3, 0.6)), (L[11] - 0.1, impact(1.0)), (L[11] - 0.08, thump(0.8)), (L[11] + 1.5, chord(0.12, 2.0, 392.0)), (L[11] + 6.6, bell(0.22, 1175))]
     return c
 
+def cues_odyssey():
+    import json as _j
+    L = [l["start"] for l in _j.load(open("/home/claude/vo/kodyssey/timeline.json"))["lines"]]
+    c = [(0.25, impact(0.9)), (0.3, whoosh(0.3, 1.2)), (3.6, impact(0.8)), (1.5, whoosh(0.15, 1.0)), (2.8, whoosh(0.12, 0.4)),
+         (L[1] - 0.15, whoosh(0.15, 0.5)), (L[1] + 0.4, chord(0.12, 1.6, 293.7)), (L[1] + 2.4, pop(0.18)),
+         (L[2] - 0.1, whoosh(0.15, 0.5)), (L[3] - 0.1, thump(0.6)), (L[3] + 0.1, impact(0.35)), (L[4] + 0.6, pop(0.2)),
+         (L[5] + 0.5, whoosh(0.1, 0.4)), (L[5] + 2.2, impact(0.5)), (L[5] + 3.4, impact(0.6)), (L[6] + 0.3, pop(0.2)),
+         (L[6] + 2.9, whoosh(0.3, 1.0)), (L[6] + 4.2, impact(0.9)), (L[6] + 4.3, chord(0.14, 2.0, 146.8)),
+         (L[7] + 0.1, impact(0.8)), (L[7] + 1.25, whoosh(0.2, 0.6)), (L[7] + 2.5, shimmer(0.16, 1.4)), (L[8] - 0.1, whoosh(0.12, 0.4)),
+         (L[9] - 0.1, whoosh(0.2, 0.7)), (L[9] + 0.3, chord(0.12, 2.0, 220.0)), (L[10] - 0.1, whoosh(0.1, 0.4)), (L[10] + 3.1, pop(0.18)),
+         (L[11] - 0.1, whoosh(0.1, 0.4)), (L[11] + 1.6, trombone(0.08)), (L[11] + 2.6, whoosh(0.1, 0.3)), (L[11] + 3.9, whoosh(0.35, 0.9)),
+         (L[11] + 4.9, impact(0.5)), (L[11] + 4.9, shimmer(0.2, 1.4)), (L[11] + 5.0, chord(0.16, 2.2, 293.7)),
+         (L[12] - 0.15, whoosh(0.15, 0.6)), (L[12] + 0.3, bell(0.2, 1175)), (L[12] + 0.35, chord(0.16, 2.6, 349.2)), (L[13] + 3.0, bell(0.22, 1175))]
+    return c
+
+def cues_hole():
+    import json as _j
+    L = [l["start"] for l in _j.load(open("/home/claude/vo/khole/timeline.json"))["lines"]]
+    J = L[3] + 1.4; FA = L[4] - 0.1; CE = L[5] + 0.6; PO = L[7] + 2.4
+    c = [(0.1, pop(0.25)), (L[1] - 0.1, whoosh(0.2, 0.8)), (L[1] + 3.6, pop(0.3)), (L[1] + 3.6, trombone(0.08)), (L[2] - 0.1, whoosh(0.12, 0.4)),
+         (L[3] - 0.1, pop(0.18)), (J, whoosh(0.4, 1.6)), (FA, whoosh(0.3, 1.6))]
+    t = FA + 1.0
+    while t < CE: c.append((t, whoosh(0.08 + 0.1 * (t - FA) / (CE - FA), 0.5))); t += 0.7
+    c += [(CE, impact(0.5)), (CE, shimmer(0.18, 1.6)), (L[6] + 0.2, chord(0.12, 2.4, 440.0)), (L[6] + 1.5, shimmer(0.12, 1.2)),
+          (L[7] - 0.1, whoosh(0.3, 1.4)), (PO, pop(0.35)), (PO, impact(0.4)), (PO + 0.1, chord(0.14, 1.6, 523.3)), (L[8] + 0.2, pop(0.15)),
+          (L[9] + 0.3, whoosh(0.25, 1.0)), (L[9] + 2.3, whoosh(0.2, 1.0)), (L[9] + 4.3, whoosh(0.15, 1.0)), (L[10], chord(0.14, 2.0, 440.0)), (L[10] + 4.8, bell(0.22, 1175))]
+    return c
+
 CONF = {
+    "odyssey": ("/home/claude/vo/kodyssey/vo.wav", "odyssey", cues_odyssey, 0.3),
+    "hole": ("/home/claude/vo/khole/vo.wav", "hole", cues_hole, 0.28),
     "fruit1": ("/home/claude/vo/kfruit1/vo.wav", "fruit1", cues_fruit1, 0.3),
     "tiny1": ("/home/claude/vo/ktiny1/vo.wav", "tiny1", cues_tiny1, 0.3),
     "race": ("/home/claude/vo/krace/vo.wav", "race", cues_race, 0.28),

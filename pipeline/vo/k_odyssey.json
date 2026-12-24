@@ -1,0 +1,16 @@
+{"lead": 0.15, "tail": 1.8, "lines": [
+ {"who": "narr", "text": "This man needed ten years to sail home. And almost every disaster... was his own fault.", "gap": 0.4},
+ {"who": "narr", "text": "Meet Odysseus. He just won the Trojan War with a giant wooden horse.", "gap": 0.35},
+ {"who": "narr", "text": "On the way home, his crew lands on an island, and walks straight into a giant's cave.", "gap": 0.3},
+ {"who": "cyclops", "text": "Who are you, little man?", "gap": 0.3},
+ {"who": "odys", "text": "My name... is Nobody.", "gap": 0.4},
+ {"who": "narr", "text": "So when the giant fell asleep and they escaped, the Cyclops screamed, Nobody tricked me! And nobody came to help.", "gap": 0.35},
+ {"who": "narr", "text": "But Odysseus couldn't resist. He shouted his real name. And the giant's father, Poseidon, god of the sea, swore revenge.", "gap": 0.35},
+ {"who": "narr", "text": "Storms. Monsters. Sirens singing sailors onto the rocks.", "gap": 0.3},
+ {"who": "odys", "text": "Tie me to the mast. Whatever I say, don't let me go!", "gap": 0.35},
+ {"who": "narr", "text": "Ten years later, he finally walks into his own palace, disguised as an old beggar.", "gap": 0.3},
+ {"who": "narr", "text": "Strangers want to marry his wife, Penelope. So she sets a test. String Odysseus's old bow.", "gap": 0.3},
+ {"who": "narr", "text": "Nobody can even bend it. Then the beggar picks it up, and sends one arrow through twelve axe heads.", "gap": 0.4},
+ {"who": "odys", "text": "Penelope. I'm home.", "gap": 0.35},
+ {"who": "narr", "text": "Which movie should we animate next? Comment below, and follow for more.", "gap": 0.2}
+]}

@@ -4,8 +4,8 @@ import json, re, sys
 GIFT_P = 21.85
 
 name = sys.argv[1]
-tl = json.load(open(f"/home/claude/vo/{ {'bears': 'kbears2', 'castle': 'kcastle', 'riddle': 'kriddle_v2', 'boxes': 'kboxes', 'bears3': 'kbears3', 'bears4': 'kbears4', 'apples': 'kapples', 'daughters': 'kdaughters', 'polar': 'kpolar', 'rooster': 'krooster', 'gift': 'kgift', 'bears5': 'kbears5', 'race': 'krace', 'months': 'kmonths', 'fruit1': 'kfruit1', 'tiny1': 'ktiny1'}[name] }/timeline.json"))
-COL = {"peach": "&H008FB0FF", "banana": "&H0040E0FF", "lemon": "&H0060F0E0", "blue": "&H00FFC090", "mayor": "&H00FFB070", "nana": "&H00F0A8D8", "bo": "&H0060E090", "narr": "&H00FFFFFF", "traveler": "&H0058D8FF", "guard": "&H008F8FFF", "general": "&H006FB0FF", "puppy": "&H00F0C8A8"}
+tl = json.load(open(f"/home/claude/vo/{ {'bears': 'kbears2', 'castle': 'kcastle', 'riddle': 'kriddle_v2', 'boxes': 'kboxes', 'bears3': 'kbears3', 'bears4': 'kbears4', 'apples': 'kapples', 'daughters': 'kdaughters', 'polar': 'kpolar', 'rooster': 'krooster', 'gift': 'kgift', 'bears5': 'kbears5', 'race': 'krace', 'months': 'kmonths', 'fruit1': 'kfruit1', 'tiny1': 'ktiny1', 'odyssey': 'kodyssey', 'hole': 'khole'}[name] }/timeline.json"))
+COL = {"odys": "&H0058D8FF", "cyclops": "&H0090F0A0", "peach": "&H008FB0FF", "banana": "&H0040E0FF", "lemon": "&H0060F0E0", "blue": "&H00FFC090", "mayor": "&H00FFB070", "nana": "&H00F0A8D8", "bo": "&H0060E090", "narr": "&H00FFFFFF", "traveler": "&H0058D8FF", "guard": "&H008F8FFF", "general": "&H006FB0FF", "puppy": "&H00F0C8A8"}
 
 def ts(t):
     h = int(t // 3600); m = int(t % 3600 // 60); s = t % 60
@@ -130,5 +130,24 @@ if name == "tiny1":
     out.append(f"Dialogue: 1,{ts(0.05)},{ts(Lt[1] + 1.0)},Top,,0,0,0,,{{\\fad(100,150)}}TINY TOWN EP 1\n")
     out.append(f"Dialogue: 1,{ts(Lt[6])},{ts(Lt[7] + 1.8)},Top,,0,0,0,,{{\\fad(150,150)}}WOULD YOU HAVE TRIED YARN?\\NCOMMENT \n")
     out.append(f"Dialogue: 1,{ts(Lt[11] + 2.6)},{ts(tl['total'] - 0.1)},Top,,0,0,0,,{{\\fad(150,150)}}WHAT SHOULD MOCHI DO NEXT?\\NCOMMENT  FOLLOW\n")
+if name == "odyssey":
+    Lt = [l["start"] for l in tl["lines"]]
+    out.append(f"Dialogue: 1,{ts(0.05)},{ts(Lt[1] - 0.1)},Top,,0,0,0,,{{\\fad(100,150)}}THE ODYSSEY\\NIN 60 SECONDS\n")
+    out.append(f"Dialogue: 1,{ts(Lt[4])},{ts(Lt[5] + 1.2)},Top,,0,0,0,,{{\\fscx120\\fscy120\\t(0,200,\\fscx100\\fscy100)}}\"NOBODY\"\n")
+    out.append(f"Dialogue: 1,{ts(Lt[8])},{ts(Lt[8] + 3.3)},Top,,0,0,0,,{{\\fad(150,150)}}WOULD YOU LISTEN?\\NCOMMENT \n")
+    out.append(f"Dialogue: 1,{ts(Lt[11] + 4.0)},{ts(Lt[12] - 0.2)},Top,,0,0,0,,{{\\fscx130\\fscy130\\t(0,200,\\fscx100\\fscy100)\\c&H0058FF7F&}}12 AXES. 1 ARROW.\n")
+    out.append(f"Dialogue: 1,{ts(Lt[13])},{ts(tl['total'] - 0.1)},Top,,0,0,0,,{{\\fad(150,150)}}WHICH MOVIE NEXT?\\NCOMMENT  FOLLOW\n")
+if name == "hole":
+    Lt = [l["start"] for l in tl["lines"]]
+    P = "{\\an5\\pos(540,1430)\\fad(120,100)}"
+    out.append(f"Dialogue: 1,{ts(0.05)},{ts(Lt[1] - 0.1)},Top,,0,0,0,,{{\\fad(100,150)}}WHAT IF YOU JUMPED\\NTHROUGH THE EARTH?\n")
+    out.append(f"Dialogue: 1,{ts(Lt[1] + 3.6)},{ts(Lt[2] - 0.1)},Top,,0,0,0,,{P}DEEPEST HOLE EVER: 12 KM\n")
+    out.append(f"Dialogue: 1,{ts(Lt[4] + 0.5)},{ts(Lt[5] - 0.1)},Top,,0,0,0,,{P}DEPTH: 2,900 KM  MANTLE\n")
+    out.append(f"Dialogue: 1,{ts(Lt[5] + 0.2)},{ts(Lt[5] + 3.2)},Top,,0,0,0,,{P}SPEED: ~28,000 KM/H\n")
+    out.append(f"Dialogue: 1,{ts(Lt[5] + 3.3)},{ts(Lt[6] - 0.1)},Top,,0,0,0,,{P}CORE: ~5,200\u00b0C\n")
+    out.append(f"Dialogue: 1,{ts(Lt[6] + 1.5)},{ts(Lt[7] - 0.1)},Top,,0,0,0,,{P}GRAVITY: 0\n")
+    out.append(f"Dialogue: 1,{ts(Lt[7] + 0.3)},{ts(Lt[8] - 0.1)},Top,,0,0,0,,{P}TIME: ~40 MINUTES\n")
+    out.append(f"Dialogue: 1,{ts(Lt[6])},{ts(Lt[6] + 1.4)},Top,,0,0,0,,{{\\fad(150,150)}}WOULD YOU JUMP? COMMENT\n")
+    out.append(f"Dialogue: 1,{ts(Lt[10])},{ts(tl['total'] - 0.1)},Top,,0,0,0,,{{\\fad(150,150)}}WOULD YOU JUMP?\\NCOMMENT  SEND  FOLLOW\n")
 open(f"/home/claude/aud/{name}/subs.ass", "w").write("".join(out))
 print(name, len(out) - 1, "captions")

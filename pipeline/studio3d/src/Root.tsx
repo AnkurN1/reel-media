@@ -16,6 +16,8 @@ import { RACE, RACE_FRAMES } from "./videos/toon/films/race";
 import { MONTHS, MONTHS_FRAMES } from "./videos/toon/films/months";
 import { FRUIT1, FRUIT1_FRAMES } from "./videos/toon/films/fruit1";
 import { TINY1, TINY1_FRAMES } from "./videos/toon/films/tiny1";
+import { ODYSSEY, ODYSSEY_FRAMES } from "./videos/toon/films/odyssey";
+import { HOLEFILM, HOLE_FRAMES } from "./videos/toon/films/hole";
 import { BEARS5, BEARS5_FRAMES } from "./videos/toon/films/bears5";
 
 const Riddle = makeToon(RIDDLE);
@@ -33,6 +35,8 @@ const Race = makeToon(RACE);
 const Months = makeToon(MONTHS);
 const Fruit1 = makeToon(FRUIT1);
 const Tiny1 = makeToon(TINY1);
+const Odyssey = makeToon(ODYSSEY);
+const Hole = makeToon(HOLEFILM);
 const Bears5 = makeToon(BEARS5);
 
 export const RemotionRoot: React.FC = () => (
@@ -48,6 +52,8 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Months" component={Months} durationInFrames={MONTHS_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Fruit1" component={Fruit1} durationInFrames={FRUIT1_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Tiny1" component={Tiny1} durationInFrames={TINY1_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="Odyssey" component={Odyssey} durationInFrames={ODYSSEY_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="Hole" component={Hole} durationInFrames={HOLE_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Rooster" component={Rooster} durationInFrames={ROOSTER_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Polar" component={Polar} durationInFrames={POLAR_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Daughters" component={Daughters} durationInFrames={DAUGHTERS_FRAMES} fps={30} width={1080} height={1920} />
