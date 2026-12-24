@@ -247,7 +247,7 @@
    "date": "2026-12-24",
    "slot": "08:00",
    "buffer_post": "6b2c7495b187c1e57c8e0743",
-   "ig": null,
+   "ig": "https://www.instagram.com/reel/DhUIkXazAAe/",
    "fx": [
     "#1 emissive festoon bulbs + bloom",
     "#2 alpha-masked grass tufts",
@@ -259,7 +259,8 @@
    "qa": {
     "result": "PASS (round 1)",
     "checks": "hook 'ONLY 1 IN 10 GET THIS RIGHT' text+VO with race-track board on frame 0; 13 shots, cuts every 2-4s; overtake animation 7.7s with whoosh+burst; '?' bib pulse; 1ST! bubble + red X 13.7s; check rows PASSED 2ND / PASSED 1ST? with X stamp; mid-reel 'COMMENT YOUR ANSWER BEFORE THE TIMER ENDS' 18.6s; 5s countdown 21.1-26.1 with ticks+heartbeat; Time's up 26.2; board flips to answer 29.0 (YOU=2ND green, them=3RD, leader glow) + god rays + sparkle; spoken+on-screen CTA (like/send/follow) on golden end; 44.2s; 1080x1920 h264/aac 30fps; -14.0 LUFS TP -2.6 (+1.6 dB after finish); no silence >2s; glitch scan 0/1325; 10 check stills + 12 final frames viewed; captions readable, countdown digit at hair edge only; locked cast narr af_heart / traveler am_michael / guard am_fenrir, no pitch shift; lines checked against the voice timeline; answer verified: overtaking the 2nd-place runner puts you in their position (2nd); the leader was never passed"
-   }
+   },
+   "posted": "2026-12-24 08:01 IST"
   },
   {
    "name": "Trick question: some months have 31 days, some 30 - how many have 28 days? (answer all 12)",
