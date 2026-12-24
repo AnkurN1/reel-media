@@ -1,0 +1,4 @@
+export const ENV = {};
+export const L = [0.15, 3.207, 4.948, 6.505, 8.225, 16.809];
+export const TOTAL = 22.507;
+export const CAPS = [[0.15, "Only one in"], [0.83, "ten people get"], [1.69, "this right"], [2.36, "Can you?", 3.06], [3.21, "A farmer has"], [3.82, "seventeen sheep", 4.85], [4.95, "All but nine"], [5.64, "run away", 6.36], [6.5, "How many sheep"], [7.19, "are left?", 7.83], [8.22, "Comment your answer"], [9.37, "now"], [9.61, "The first three"], [10.51, "correct answers"], [11.41, "get featured in"], [12.31, "tonight's answer"], [13.27, "reel at nine"], [14.05, "Let's see who"], [14.83, "gets it first"], [15.67, "and correctly!", 16.71], [16.81, "Send this to"], [17.41, "the friend who'll"], [18.26, "say eight"], [18.76, "and follow so"], [19.41, "you see the"], [19.96, "answer tonight", 20.91]];

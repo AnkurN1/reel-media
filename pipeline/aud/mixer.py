@@ -409,7 +409,17 @@ def cues_ans():
     c += [(L[9], chord(0.12, 2.0, 349.2)), (L[9] + 5.0, bell(0.22, 1175))]
     return c
 
+def cues_qsheep():
+    import json as _j
+    L = [l["start"] for l in _j.load(open("/home/claude/vo/kqsheep/timeline.json"))["lines"]]
+    c = [(0.1, pop(0.25)), (L[1] - 0.1, whoosh(0.15, 0.5)), (L[2] + 0.2, whoosh(0.3, 1.2)), (L[2] + 0.3, thump(0.4)), (L[3] - 0.1, whoosh(0.15, 0.4)), (L[3] + 0.1, impact(0.4)),
+         (L[3] + 0.2, shimmer(0.12, 1.0)), (L[4] - 0.1, whoosh(0.2, 0.6))]
+    for k, d in enumerate((3.4, 3.8, 4.2)): c += [(L[4] + d + 0.45, thump(0.35)), (L[4] + d + 0.5, bell(0.16, 880 + 110 * k))]
+    c += [(L[5], chord(0.12, 2.0, 392.0)), (L[5] + 3.6, bell(0.22, 1175))]
+    return c
+
 CONF = {
+    "qsheep": ("/home/claude/vo/kqsheep/vo.wav", "qsheep", cues_qsheep, 0.28),
     "ans": ("/home/claude/vo/kans/vo.wav", "ans", cues_ans, 0.28),
     "odyssey1": ("/home/claude/vo/kodyssey1/vo.wav", "odyssey", cues_odyssey1, 0.3),
     "odyssey": ("/home/claude/vo/kodyssey/vo.wav", "odyssey", cues_odyssey, 0.3),

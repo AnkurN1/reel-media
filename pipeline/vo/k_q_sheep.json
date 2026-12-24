@@ -1,0 +1,8 @@
+{"lead": 0.15, "tail": 1.8, "lines": [
+ {"who": "narr", "text": "Only one in ten people get this right. Can you?", "gap": 0.35},
+ {"who": "narr", "text": "A farmer has seventeen sheep.", "gap": 0.3},
+ {"who": "narr", "text": "All but nine run away.", "gap": 0.35},
+ {"who": "narr", "text": "How many sheep are left?", "gap": 0.6},
+ {"who": "narr", "text": "Comment your answer now. The first three correct answers get featured in tonight's answer reel at nine. Let's see who gets it first, and correctly!", "gap": 0.3},
+ {"who": "narr", "text": "Send this to the friend who'll say eight, and follow so you see the answer tonight.", "gap": 0.2}
+]}
