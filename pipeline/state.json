@@ -260,6 +260,26 @@
     "result": "PASS (round 1)",
     "checks": "hook 'ONLY 1 IN 10 GET THIS RIGHT' text+VO with race-track board on frame 0; 13 shots, cuts every 2-4s; overtake animation 7.7s with whoosh+burst; '?' bib pulse; 1ST! bubble + red X 13.7s; check rows PASSED 2ND / PASSED 1ST? with X stamp; mid-reel 'COMMENT YOUR ANSWER BEFORE THE TIMER ENDS' 18.6s; 5s countdown 21.1-26.1 with ticks+heartbeat; Time's up 26.2; board flips to answer 29.0 (YOU=2ND green, them=3RD, leader glow) + god rays + sparkle; spoken+on-screen CTA (like/send/follow) on golden end; 44.2s; 1080x1920 h264/aac 30fps; -14.0 LUFS TP -2.6 (+1.6 dB after finish); no silence >2s; glitch scan 0/1325; 10 check stills + 12 final frames viewed; captions readable, countdown digit at hair edge only; locked cast narr af_heart / traveler am_michael / guard am_fenrir, no pitch shift; lines checked against the voice timeline; answer verified: overtaking the 2nd-place runner puts you in their position (2nd); the leader was never passed"
    }
+  },
+  {
+   "name": "Trick question: some months have 31 days, some 30 - how many have 28 days? (answer all 12)",
+   "film": "months.ts",
+   "date": "2026-12-24",
+   "slot": "19:00",
+   "buffer_post": "6b2c81c23bd26f9f1312d44c",
+   "ig": null,
+   "fx": [
+    "#1 emissive festoon bulbs + bloom",
+    "#2 alpha-masked grass tufts",
+    "#3 procedural textures",
+    "#9 curl-flow particles (dust + reveal sparkle)",
+    "#10 god-ray cards on the reveal + golden end"
+   ],
+   "render_min": 56,
+   "qa": {
+    "result": "PASS (round 1)",
+    "checks": "hook 'ONLY 1 IN 10 GET THIS RIGHT' text+VO with 12-month calendar board on frame 0; 13 shots, cuts every 2-4s; 31/30 tiles light up with pops; FEB tile pulse; JUST 1! bubble + red X 13.2s; check rows (ONLY 28 DAYS? = 1 / HE ASKED 'HAVE 28') with X; mid-reel 'COMMENT YOUR ANSWER BEFORE THE TIMER ENDS' 17.3s; 5s countdown 19.9-24.9 with ticks+heartbeat; Time's up 24.9; flip to answer 27.6, all 12 months tick '28' one by one with pops, ALL 12 MONTHS title 33.4 + god rays + sparkle; spoken+on-screen CTA on golden end; 44.8s; 1080x1920 h264/aac 30fps; -13.9 LUFS TP -2.4 (+1.6 dB after finish); no silence >2s; glitch scan 0/1345; 3 check stills + 14 final frames viewed; captions readable (title briefly under the 0.7 s reveal burst only); locked cast narr af_heart / traveler am_michael / guard am_fenrir, no pitch shift; lines checked against the voice timeline; answer verified: every month has at least 28 days (Feb 28/29, others 30/31), so all 12 have a 28th day"
+   }
   }
  ],
  "log": [
@@ -319,6 +339,13 @@
    "slot": "08:00",
    "post": "6b2c7495b187c1e57c8e0743",
    "note": "scheduled (customScheduled 08:00 IST) at ~06:56 IST"
+  },
+  {
+   "date": "2026-12-24",
+   "account": "viral_ai_clash",
+   "slot": "19:00",
+   "post": "6b2c81c23bd26f9f1312d44c",
+   "note": "scheduled (customScheduled 19:00 IST) at ~07:52 IST"
   }
  ],
  "trends": [

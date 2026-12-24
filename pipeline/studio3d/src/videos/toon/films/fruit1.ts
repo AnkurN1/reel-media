@@ -29,7 +29,7 @@ type FruitK = "peach" | "banana" | "lemon" | "blue";
 const POS: Record<FruitK, [number, number, number, number]> = {
   banana: [0.95, 2.15, 0.62, 1.2], peach: [0.25, 1.85, 0.86, 1.0], lemon: [-0.55, 2.05, 0.8, 1.15], blue: [-1.15, 1.75, 0.5, 0.6],
 };
-const FACE_Y: Record<FruitK, number> = { banana: 0.86, peach: 0.58, lemon: 0.56, blue: 0.3 };   // face height above ground
+const FACE_Y: Record<FruitK, number> = { banana: 0.72, peach: 0.44, lemon: 0.42, blue: 0.23 };   // face height above ground
 
 const SHOTS: ShotDef[] = [
   { id: 1, a: 0, b: 62, light: "day" }, { id: 2, a: 62, b: 125, light: "day" }, { id: 3, a: 125, b: 222, light: "day" },
@@ -79,7 +79,7 @@ const face = (p: Pen, cx: number, cy: number, s: number, ex: Expr, m: Mouth, bli
   } else {
     const c = ex === "angry" || ex === "panic" || ex === "sheepish" ? -1 : ex === "deadpan" ? 0 : 1;
     const pts: P2[] = [];
-    for (let i = 0; i <= 10; i++) { const u = i / 10 - 0.5; pts.push([cx + u * 34 * s, my - c * (1 - 4 * u * u) * 8 * s]); }
+    for (let i = 0; i <= 10; i++) { const u = i / 10 - 0.5; pts.push([cx + u * 34 * s, my + c * (1 - 4 * u * u) * 8 * s]); }
     p.stroke(pts, 5 * s, INK);
   }
   if (ex === "shy" || ex === "sheepish" || ex === "angry") { g.globalAlpha = 0.35; for (const sd of [-1, 1]) p.ell(cx + sd * 44 * s, cy + 24 * s, 12 * s, 7 * s, "#ff5a6a", 0); g.globalAlpha = 1; }
@@ -125,12 +125,12 @@ const drawBanana = (p: Pen, o: FO) => {
   limbs(p, 210, 120, 420, 62, o.pose, o.ph);
   const L1: P2[] = [], R1: P2[] = [];
   for (let i = 0; i <= 16; i++) {
-    const u = i / 16, y = 40 + u * 400, bend = Math.sin(u * Math.PI) * 50, wdt = 14 + Math.sin(u * Math.PI) * 62;
+    const u = i / 16, y = 40 + u * 400, bend = Math.sin(u * Math.PI) * 95, wdt = 14 + Math.sin(u * Math.PI) * 55;
     L1.push([200 - bend - wdt + 20, y]); R1.push([200 - bend + wdt + 20, y]);
   }
   p.poly([...L1, ...R1.reverse()], "#ffd93a", 6);
   p.poly([[166, 40], [196, 40], [192, 14], [172, 14]], "#6b4a2a", 4);
-  p.stroke([[220, 90], [205, 250], [214, 400]], 4, "#e0b020");
+  { const rp: P2[] = []; for (let i = 2; i <= 14; i++) { const u = i / 16; rp.push([232 - Math.sin(u * Math.PI) * 95, 40 + u * 400]); } p.stroke(rp, 4, "#e0b020"); }
   face(p, 172, 200, 0.95, o.ex, o.m, o.blink, o.look, "#ffd93a");
   p.ell(172, 228, 16, 15, "#e0303a", 4);                                  // clown nose
   if (o.pose === "juggle") {
@@ -164,7 +164,7 @@ const fxBurst = (p: Pen, u: number) => {
 // ---------------- set + VISUAL_FX ----------------
 type FxSet = { pollen: Flow; burst: Flow; rays: GodRays; tufts: Tufts; lights: Festoon };
 const SETS: FxSet[] = [];
-const CROWN_P = V(POS.lemon[0], D0 + 1.05, POS.lemon[1] - 0.05);
+const CROWN_P = V(POS.lemon[0], D0 + 0.75, POS.lemon[1] - 0.05);
 const build = (root: THREE.Group) => {
   const blanket = lam("picnicBlanket", () => ({ map: ctex("picnicT", 256, 256, (g) => {
     g.fillStyle = "#fff4ec"; g.fillRect(0, 0, 256, 256);
@@ -209,20 +209,21 @@ const pose = (id: number, t: number) => {
 // ---------------- cameras ----------------
 const eye = (k: FruitK, dy = 0): V3 => [POS[k][0], D0 + FACE_Y[k] + dy, POS[k][1]];
 const CU = (k: FruitK, f: number, f0: number, punch = 0, dy = 0, dx = 0) => { const e = eye(k, dy); return dolly([e[0] + dx, e[1] + 0.05, e[2] - 1.5], e, pushK(f, f0, 0.0022, punch, 18), { fov: 36 }); };
+const LCU = (f: number, f0: number, punch = 0) => { const e = eye("lemon", -0.06); return dolly([e[0], e[1] + 0.02, e[2] - 1.2], e, pushK(f, f0, 0.0015, punch, 18), { fov: 24 }); };
 const WIDE = (f: number, f0: number) => dolly([0.1, 1.45, -3.6], [-0.05, D0 + 0.55, 2.0], pushK(f, f0, 0.0016), { fov: 50 });
 const TILT = (f: number): ReturnType<typeof dolly> => {   // lemon CU tilting up to the crown on "look up"
-  const u = clamp01((T(f) - REVEAL) / 0.6), e = eye("lemon", 0.22 * (u * u * (3 - 2 * u)));
-  return dolly([e[0], e[1] + 0.05 - 0.1 * u, e[2] - 1.75 - 0.25 * u], e, 1, { fov: 38 });
+  const u = clamp01((T(f) - REVEAL) / 0.6), e = eye("lemon", -0.06 + 0.32 * (u * u * (3 - 2 * u)));
+  return dolly([e[0], e[1] + 0.02 - 0.15 * u, e[2] - 1.2 - 0.6 * u], e, 1, { fov: 24 + 12 * u });
 };
 const END = (f: number, f0: number) => { const u = clamp01((f - f0 - 120) / 90), e = eye("peach"); const w: V3 = [-0.05, D0 + 0.55, 2.0];
   const look: V3 = [w[0] + (e[0] - w[0]) * u * 0.6, w[1] + (e[1] - w[1]) * u * 0.6, w[2]];
   return dolly([0.1, 1.5, -3.9], look, 1 - 0.35 * (u * u * (3 - 2 * u)) - 0.0004 * (f - f0), { fov: 52 }); };
 const CAMS: Record<number, Key[]> = {
-  1: [{ f: 0, s: (f) => CU("peach", f, 0, 0.008) }], 2: [{ f: 62, s: (f) => WIDE(f, 62) }], 3: [{ f: 125, s: (f) => CU("lemon", f, 125, 0, -0.04) }],
+  1: [{ f: 0, s: (f) => CU("peach", f, 0, 0.008) }], 2: [{ f: 62, s: (f) => WIDE(f, 62) }], 3: [{ f: 125, s: (f) => LCU(f, 125) }],
   4: [{ f: 222, s: (f) => dolly([POS.banana[0] - 0.05, D0 + 0.95, POS.banana[1] - 2.0], eye("banana", 0.05), pushK(f, 222, 0.0018), { fov: 40 }) }],
-  5: [{ f: 310, s: (f) => CU("lemon", f, 310, 0.01, -0.04) }], 6: [{ f: 357, s: (f) => CU("peach", f, 357) }],
+  5: [{ f: 310, s: (f) => LCU(f, 310, 0.01) }], 6: [{ f: 357, s: (f) => CU("peach", f, 357) }],
   7: [{ f: 427, s: (f) => CU("blue", f, 427, 0, 0.02) }], 8: [{ f: 495, s: TILT }], 9: [{ f: 543, s: (f) => CU("peach", f, 543, 0.03) }],
-  10: [{ f: 565, s: (f) => dolly([0.25, D0 + 0.95, 0.0], [0.2, D0 + 0.75, 2.1], pushK(f, 565, 0.0015), { fov: 42 }) }],
+  10: [{ f: 565, s: (f) => dolly([POS.banana[0] - 0.15, D0 + 0.85, POS.banana[1] - 1.9], eye("banana", 0.0), pushK(f, 565, 0.0018, 0.01, 16), { fov: 40 }) }],
   11: [{ f: 650, s: (f) => CU("peach", f, 650, 0, 0, 0.12) }], 12: [{ f: 754, s: (f) => END(f, 754) }],
 };
 const KICKS: [number, number][] = [[L[0] + 0.5, 0.35], [REVEAL, 0.45], [L[8], 0.6], [L[10] + 1.6, 0.3]];
@@ -230,7 +231,7 @@ const camAt = (id: number, f: number) => applyKick(runKeys(CAMS[id], f), kickAt(
 const DOF: Dof[] = [
   { f: 0, cInf: 13, focus: () => eye("peach") }, { f: 62, cInf: 0 }, { f: 125, cInf: 13, focus: () => eye("lemon") },
   { f: 222, cInf: 11, focus: () => eye("banana") }, { f: 310, cInf: 13, focus: () => eye("lemon") }, { f: 357, cInf: 13, focus: () => eye("peach") },
-  { f: 427, cInf: 13, focus: () => eye("blue") }, { f: 495, cInf: 12, focus: () => eye("lemon", 0.2) }, { f: 543, cInf: 13, focus: () => eye("peach") },
+  { f: 427, cInf: 13, focus: () => eye("blue") }, { f: 495, cInf: 12, focus: () => eye("lemon", 0.1) }, { f: 543, cInf: 13, focus: () => eye("peach") },
   { f: 565, cInf: 9, focus: () => eye("banana") }, { f: 650, cInf: 13, focus: () => eye("peach") }, { f: 754, cInf: 0 },
 ];
 
