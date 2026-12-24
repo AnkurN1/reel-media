@@ -347,7 +347,8 @@
    "slot": "19:00",
    "post": "6b2c81c23bd26f9f1312d44c",
    "note": "scheduled (customScheduled 19:00 IST) at ~07:52 IST"
-  }
+  },
+  "2026-12-24: snip_farming: no post (bears stopped by owner 12-23; snip_plan.approved=false). Built Fruit EP1 + Tiny Town EP1 samples, not scheduled, owner asked for approval."
  ],
  "trends": [
   {
@@ -393,6 +394,44 @@
    }
   ],
   "approved": false,
-  "approval_note": "First Tiny Town + Fruit reels are SAMPLES for owner review. Until approved=true, make them but do NOT schedule/post; message owner."
+  "approval_note": "First Tiny Town + Fruit reels are SAMPLES for owner review. Until approved=true, make them but do NOT schedule/post; message owner.",
+  "samples_2026-12-24": [
+   {
+    "series": "Fruit drama",
+    "ep": 1,
+    "name": "Orchard Heights EP1: The Missing Crown (Peaches lost her crown, Lemon blames Banana Bob, shy Blue: 'Lemon? Look up' - it was on Lemon's head; tomorrow's vote)",
+    "film": "fruit1.ts",
+    "file": "samples/snip_sample_fruit_ep1.mp4",
+    "len_s": 32.2,
+    "qa": "PASS as sample: 0/966 glitches, -14.0 LUFS TP -2.9, 1080x1920 h264/aac 30fps, 14 frames viewed, crown visible in opening wide (rewatch egg), CTA comment a fruit + follow; voices: peach af_bella, banana am_michael, lemon am_fenrir, blue af_heart (same voice as narrator), narr af_heart",
+    "fx": [
+     "#1 festoon + crown glints bloom",
+     "#2 grass tufts",
+     "#3 procedural blanket/sign",
+     "#9 pollen + crown sparkle",
+     "#10 god rays on reveal + end"
+    ],
+    "render_min": 40,
+    "scheduled": false
+   },
+   {
+    "series": "Tiny Town",
+    "ep": 1,
+    "name": "Mochi sat on the town hall: Bo rolls yarn, Mochi pounces off; twist: yarn was Nana's scarf, Mochi now sits on the bakery",
+    "film": "tiny1.ts",
+    "file": "samples/snip_sample_tinytown_ep1.mp4",
+    "len_s": 32.7,
+    "qa": "PASS as sample: 0/981 glitches, -14.1 LUFS TP -2.3, 1080x1920 h264/aac 30fps, 17 frames viewed, giant kitten vs tiny town on frame 0; voices: mayor am_michael, nana af_heart, bo af_bella, narr af_heart",
+    "fx": [
+     "#1 festoon + glowing windows bloom",
+     "#2 grass tufts",
+     "#3 procedural stone/pink walls/signs",
+     "#9 pollen + landing dust",
+     "#10 god rays on golden end"
+    ],
+    "render_min": 40,
+    "scheduled": false
+   }
+  ]
  }
 }
