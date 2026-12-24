@@ -380,6 +380,10 @@
   {
    "date": "2026-12-24",
    "note": "made 25 Dec 08:00 viral puzzle question (sheep) early; scheduled + story 08:20. Triggers: morning run prompt updated to the 4-reel plan; new answer run trig_019eHQFACde9e42udkYaimJ2 at 20:03 IST; old 16:43 clash trigger disabled; old 16:31 snip trigger could not be disabled (auto mode) - owner asked to turn it off."
+  },
+  {
+   "date": "2026-12-24",
+   "note": "25 Dec 08:00 slots both pre-made and scheduled (puzzle question viral, curiosity snip) + stories 08:20. Morning run on 25 Dec should only make Tiny Town EP2 (19:00) and Odyssey Part 2 (19:00), plus 26 Dec reels if time."
   }
  ],
  "trends": [
@@ -502,5 +506,38 @@
    "post": "6b2ccd1ea67e7d5caa7afde1"
   }
  },
- "buffer_limit_note": "Buffer plan allows 10 scheduled posts at once: morning run schedules at most 4 reels + 4 stories."
+ "buffer_limit_note": "Buffer plan allows 10 scheduled posts at once: morning run schedules at most 4 reels + 4 stories.",
+ "curiosity_done": [
+  {
+   "name": "What if you jumped into a hole through the Earth?",
+   "date": "2026-12-25",
+   "slot": "08:00 snip_farming",
+   "film": "pipeline/zach/hole1",
+   "buffer_post": "6b2cd1f5a67e7d5caa7c5b23",
+   "story": "6b2cd1f6f4651c6202e2db3b"
+  }
+ ],
+ "tinytown": [
+  {
+   "ep": 1,
+   "name": "Mochi sat on the town hall -> yarn -> bakery",
+   "date": "2026-12-24",
+   "slot": "19:00 snip_farming",
+   "buffer_post": "6b2cab3efbf01ead73f0498c",
+   "film": "pipeline/zach/tiny1"
+  }
+ ],
+ "recap": {
+  "series": "THE ODYSSEY",
+  "parts": [
+   {
+    "part": 1,
+    "date": "2026-12-24",
+    "slot": "19:00 viral_ai_clash",
+    "buffer_post": "6b2c81c23bd26f9f1312d44c",
+    "film": "pipeline/zach/ody1",
+    "covers": "storm hook, Trojan horse, Cyclops 'Nobody', escape, real name shouted, Poseidon rises, tentacles cliffhanger"
+   }
+  ]
+ }
 }
