@@ -1,3 +1,41 @@
+# >>> CURRENT PLAN (owner, 2026-12-24) - SUPERSEDES ANYTHING BELOW THAT DISAGREES <<<
+
+## Daily schedule (Asia/Kolkata) - 5 reels/day, all in the 3D engine (pipeline/zach, see "3D engine" section)
+| account | 08:00 | 19:00 | 21:00 |
+|---|---|---|---|
+| snip_farming (6b2534cdb77058c0400f9823) | CURIOSITY "what if / facts" reel | TINY TOWN episode | - |
+| viral_ai_clash (6b268b21b77058c0402400b3) | PUZZLE QUESTION only | MOVIE RECAP Part N | PUZZLE ANSWER + leaderboard |
+Plus an Instagram STORY 20 min after every reel (pipeline/stories/mkstory.py, hook frame, never the answer).
+
+## Runs
+1. MORNING RUN (trigger fires ~05:47 IST, right after the usage limit resets): make the day's 4 reels, in this order, scheduling each
+   as soon as it passes QA: (a) puzzle question 08:00, (b) curiosity 08:00, (c) Tiny Town 19:00, (d) recap part 19:00. If an 08:00
+   reel cannot be ready by 08:00, post it with shareNow as soon as it passes (never skip it). Reels for a slot that already has a post
+   in Buffer are skipped (check list_posts first; some may have been made the day before).
+2. ANSWER RUN (trigger ~20:03 IST): make the 21:00 answer reel for that morning's puzzle.
+   Comment data: the owner emails himself a screenshot of the puzzle's comments with subject "PUZZLE COMMENTS" (Gmail, ankurnarwade1@gmail.com)
+   around 20:00. Search Gmail for it (today), download the image attachment(s), READ them, and extract: the first 3 commenters whose answer is
+   correct (in comment order, oldest first; use Instagram's relative times shown), their @username, their answer, the relative time, and crop
+   each profile picture from the screenshot for the podium medal (avatarTex -> use the crop instead of initials). Count all correct answers;
+   "+N more got it right" = correct total minus 3. Also note the most common WRONG answer for the "Most people said X" beat.
+   If there is no email / no correct answers: make the answer-only version (skip the podium beats; say "Winners get featured from tomorrow,
+   comment fast!"). Never invent commenters in a real post.
+   Template: pipeline/zach/ans1 (answer) and pipeline/zach/q1 (question); fill DATA + VO (vo/k_ans_*.json) and re-render.
+3. Both runs: QA_GATE.md (adapted: no countdown needed in the question reel - it ends with "comment your answer, first 3 correct get featured
+   tonight at 9"), commit state.json after each reel, message the owner at the end (SendUserMessage + PushNotification summary).
+
+## Series state
+- Movie recap: THE ODYSSEY (Homer, public domain; own 3D designs, not the Nolan film's look). Part 1 posted 24 Dec 19:00 (viral_ai_clash).
+  Part 2 = bag of winds (Aeolus), Circe turns the crew into pigs, the sirens (tied to the mast) + Scylla/Charybdis; ends on shipwreck cliffhanger.
+  Part 3 = Calypso's island, home to Ithaca as a beggar, the dog Argos, Penelope's bow test, arrow through 12 axes, reunion (kid-safe: suitors
+  flee, no killing). Then pick the next public-domain adventure (Treasure Island, Journey to the Centre of the Earth, Around the World in 80 Days,
+  Sinbad...). Each part 40-60 s, ends "Follow so you don't miss Part N+1". Engine project: pipeline/zach/ody1 (copy and extend).
+- Tiny Town (snip 19:00): EP1 posted 24 Dec (Mochi sat on the town hall -> yarn -> bakery). Next EPs: new giant-thing crisis each day
+  (Mochi sneezes, a giant ice-cream drip, a bouncing ball...), same cast Mayor Pip / Nana Dot / kid Bo / Mochi. Project: pipeline/zach/tiny1.
+- Curiosity (snip 08:00): "what if" / surprising facts explained in 3D, 30-50 s, hook question on frame 0, verified facts only, CTA
+  "would you...? comment / send / follow". First one planned: "What if you jumped into a hole through the Earth?" (script vo/k_hole.json).
+- Puzzle: question 08:00 + answer 21:00 the same day. Never reuse a puzzle in state.json viral_puzzles_done.
+
 # Daily reel runbook (snip_farming + viral_ai_clash)
 
 Owner's standing instructions (Ankur, Asia/Kolkata):
