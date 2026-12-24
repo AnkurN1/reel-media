@@ -348,7 +348,14 @@
    "post": "6b2c81c23bd26f9f1312d44c",
    "note": "scheduled (customScheduled 19:00 IST) at ~07:52 IST"
   },
-  "2026-12-24: snip_farming: no post (bears stopped by owner 12-23; snip_plan.approved=false). Built Fruit EP1 + Tiny Town EP1 samples, not scheduled, owner asked for approval."
+  "2026-12-24: snip_farming: no post (bears stopped by owner 12-23; snip_plan.approved=false). Built Fruit EP1 + Tiny Town EP1 samples, not scheduled, owner asked for approval.",
+  {
+   "date": "2026-12-24",
+   "account": "snip_farming",
+   "slot": "19:00",
+   "post": "6b2cab3efbf01ead73f0498c",
+   "note": "Tiny Town EP1 scheduled 19:00 IST after owner approval"
+  }
  ],
  "trends": [
   {
@@ -432,6 +439,9 @@
     "render_min": 40,
     "scheduled": false
    }
-  ]
+  ],
+  "approved_tinytown": true,
+  "fruit_rejected": "2026-12-24 owner: fruit drama 'not at all good' - dropped. Replace with animated movie-summary/recap reels (owner request); first one = sample for review.",
+  "owner_feedback_2026-12-24": "Tiny Town approved (post it). Fruit rejected. New: animate the summary of a viral adventure movie with good, realistic voice-over; show one sample first."
  }
 }
