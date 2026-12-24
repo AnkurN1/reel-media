@@ -19,6 +19,14 @@ CAST = {
     "puppy":    ("af_bella",  1.05, 1.0),  # small bright puppy (light lift only)
     "traveler": ("am_michael", 1.0, 1.0),   # hero: the locked male voice
     "guard":    ("am_fenrir", 0.95, 1.0),   # guard: deeper natural male, distinct from the hero
+    # snip_farming 2026-12-24 series (same locked voices, new roles)
+    "peach":    ("af_bella",  1.0, 1.0),    # Fruit: Peaches (queen bee)
+    "banana":   ("am_michael", 1.05, 1.0),  # Fruit: Banana Bob (clown)
+    "lemon":    ("am_fenrir", 0.95, 1.0),   # Fruit: Lemon (brutal truths)
+    "blue":     ("af_heart",  0.92, 1.0),   # Fruit: Blue (shy blueberry, soft)
+    "mayor":    ("am_michael", 1.0, 1.0),   # Tiny Town: Mayor Pip
+    "nana":     ("af_heart",  0.9, 1.0),    # Tiny Town: Nana Dot
+    "bo":       ("af_bella",  1.08, 1.0),   # Tiny Town: kid Bo
 }
 K = Kokoro("/home/claude/kokoro/kokoro-v1.0.onnx", "/home/claude/kokoro/voices-v1.0.bin")
 

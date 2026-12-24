@@ -1,0 +1,14 @@
+{"lead": 0.15, "tail": 1.6, "lines": [
+ {"who": "narr", "text": "Mochi just sat on the town hall. Again.", "gap": 0.35},
+ {"who": "mayor", "text": "Mochi! That's my office!", "gap": 0.35},
+ {"who": "nana", "text": "Shh. She's falling asleep. Nobody can move a sleeping kitten.", "gap": 0.3},
+ {"who": "mayor", "text": "Then the whole town is stuck!", "gap": 0.35},
+ {"who": "bo", "text": "Not if I roll THIS!", "gap": 0.3},
+ {"who": "narr", "text": "One tiny ball of yarn...", "gap": 0.9},
+ {"who": "mayor", "text": "Her eyes! It's working!", "gap": 0.3},
+ {"who": "narr", "text": "And Mochi pounces off the town hall!", "gap": 0.6},
+ {"who": "nana", "text": "Wait. Bo... where did you get that yarn?", "gap": 0.3},
+ {"who": "bo", "text": "From your knitting basket, Nana!", "gap": 0.3},
+ {"who": "nana", "text": "My scarf!", "gap": 0.5},
+ {"who": "narr", "text": "And now Mochi is sitting on the bakery. Comment what Mochi should do next, and follow for the next Tiny Town crisis!", "gap": 0.2}
+]}

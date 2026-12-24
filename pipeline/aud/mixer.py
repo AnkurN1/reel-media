@@ -312,7 +312,59 @@ def cues_rooster():
           (31.4, chord(0.14, 1.4, 440.0)), (33.9, impact(0.35)), (33.9, pop(0.25)), (36.0, chord(0.14, 1.4, 349.2)), (42.6, bell(0.22, 1175))]
     return c
 
+def cues_race():
+    # board up, overtake whoosh, ? pulse, wrong guess, check rows, countdown, flip, relabels, CTA
+    c = [(0.3, whoosh(0.2)), (4.1, whoosh(0.12, 0.3)), (7.7, whoosh(0.22, 0.8)), (8.5, pop(0.26)), (9.92, pop(0.15)), (12.21, pop(0.18)),
+         (13.68, impact(0.4)), (13.68, pop(0.18)), (15.0, pop(0.22)), (16.9, impact(0.35)), (16.9, trombone(0.1))]
+    P = 20.6
+    for k in range(5):
+        c += [(P + 0.5 + k, tick(0.34, True)), (P + 0.5 + k, heartbeat(0.3 + 0.04 * k)), (P + 1.0 + k, tick(0.22, False))]
+    c += [(P + 5.55, bell(0.25, 1320)), (P + 5.6, whoosh(0.2, 0.5)), (27.17, pop(0.2)), (29.0, whoosh(0.18, 0.3)), (29.15, pop(0.3)), (29.15, shimmer(0.16, 1.0)),
+          (29.5, pop(0.28)), (31.3, pop(0.25)), (32.9, bell(0.18, 988)), (34.0, bell(0.2, 1175)), (34.0, chord(0.14, 1.6, 440.0)), (35.75, chord(0.12, 1.4, 349.2)), (42.2, bell(0.22, 1175))]
+    return c
+
+def cues_months():
+    # board up, 31/30 rows, ? pulse, wrong guess, check rows, countdown, flip, months tick through, CTA
+    c = [(0.3, whoosh(0.2)), (4.26, pop(0.24)), (6.29, pop(0.24)), (8.09, pop(0.15)), (11.13, pop(0.18)),
+         (13.22, impact(0.4)), (13.22, pop(0.18)), (14.5, pop(0.22)), (15.9, impact(0.3)), (15.9, trombone(0.1))]
+    P = 19.39
+    for k in range(5):
+        c += [(P + 0.5 + k, tick(0.34, True)), (P + 0.5 + k, heartbeat(0.3 + 0.04 * k)), (P + 1.0 + k, tick(0.22, False))]
+    c += [(P + 5.55, bell(0.25, 1320)), (P + 5.6, whoosh(0.2, 0.5)), (25.95, pop(0.2)), (27.6, whoosh(0.18, 0.3)), (27.75, pop(0.3)), (27.75, shimmer(0.16, 1.0))]
+    for k in range(12): c.append((28.2 + k * 0.42, pop(0.12 + 0.01 * k)))
+    c += [(33.4, bell(0.2, 1175)), (33.4, chord(0.14, 1.6, 440.0)), (36.3, chord(0.12, 1.4, 349.2)), (42.8, bell(0.22, 1175))]
+    return c
+
+def cues_fruit1():
+    import json as _j
+    L = [l["start"] for l in _j.load(open("/home/claude/vo/kfruit1/timeline.json"))["lines"]]
+    R = L[6] + 1.75
+    c = [(0.05, impact(0.35)), (0.1, pop(0.25)), (L[1] - 0.15, whoosh(0.22, 0.6)), (L[1] + 0.2, chord(0.12, 1.4, 293.7)), (L[2] - 0.1, whoosh(0.1, 0.3)),
+         (L[3] - 0.15, whoosh(0.1, 0.3))]
+    for k in range(6): c.append((L[3] + k * 0.38, pop(0.1)))
+    c += [(L[4] - 0.1, whoosh(0.1, 0.3)), (L[4] + 0.5, trombone(0.08)), (L[5] - 0.1, whoosh(0.1, 0.3)), (L[6] - 0.1, whoosh(0.1, 0.3)),
+          (R - 0.3, whoosh(0.16, 0.5)), (R, impact(0.45)), (R, shimmer(0.18, 1.2)), (R + 0.1, chord(0.14, 1.6, 440.0)), (L[7] + 0.2, trombone(0.1)),
+          (L[8], impact(0.5)), (L[8], pop(0.25)), (L[9] + 0.3, pop(0.18)), (L[10] - 0.1, impact(0.3)), (L[10] + 0.2, chord(0.12, 2.0, 293.7)),
+          (L[11] - 0.1, whoosh(0.18, 0.5)), (L[11] + 0.3, pop(0.22)), (L[11] + 1.4, pop(0.22)), (L[11] + 2.6, pop(0.22)), (L[11] + 4.6, bell(0.22, 1175))]
+    return c
+
+def cues_tiny1():
+    import json as _j
+    L = [l["start"] for l in _j.load(open("/home/claude/vo/ktiny1/timeline.json"))["lines"]]
+    c = [(0.0, impact(1.0)), (0.02, thump(0.8)), (L[1] - 0.1, whoosh(0.12, 0.3)), (L[2] - 0.1, whoosh(0.1, 0.3)), (L[3] - 0.1, whoosh(0.1, 0.3)),
+         (L[4] - 0.2, pop(0.28)), (L[5] - 0.1, whoosh(0.14, 0.4))]
+    t = L[5] - 0.1
+    while t < L[5] + 3.6: c.append((t, step(0.18))); t += 0.22
+    c += [(L[6] - 0.4, pop(0.3)), (L[6] - 0.4, shimmer(0.14, 0.8)), (L[7] + 0.2, whoosh(0.3, 0.9)), (L[7] + 1.2, thump(0.5)), (L[7] + 1.3, chord(0.14, 1.6, 523.3)),
+          (L[8] - 0.1, whoosh(0.1, 0.3)), (L[9] - 0.1, pop(0.2)), (L[10], impact(0.35)), (L[10], trombone(0.12)),
+          (L[11] - 0.4, whoosh(0.3, 0.6)), (L[11] - 0.1, impact(1.0)), (L[11] - 0.08, thump(0.8)), (L[11] + 1.5, chord(0.12, 2.0, 392.0)), (L[11] + 6.6, bell(0.22, 1175))]
+    return c
+
 CONF = {
+    "fruit1": ("/home/claude/vo/kfruit1/vo.wav", "fruit1", cues_fruit1, 0.3),
+    "tiny1": ("/home/claude/vo/ktiny1/vo.wav", "tiny1", cues_tiny1, 0.3),
+    "race": ("/home/claude/vo/krace/vo.wav", "race", cues_race, 0.28),
+    "months": ("/home/claude/vo/kmonths/vo.wav", "months", cues_months, 0.28),
     "rooster": ("/home/claude/vo/krooster/vo.wav", "rooster", cues_rooster, 0.28),
     "gift": ("/home/claude/vo/kgift/vo.wav", "gift", cues_gift, 0.28),
     "bears5": ("/home/claude/vo/kbears5/vo.wav", "bears5", cues_bears5, 0.3),

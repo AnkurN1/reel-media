@@ -1,0 +1,66 @@
+{
+ "lead": 0.15,
+ "tail": 1.6,
+ "lines": [
+  {
+   "who": "peach",
+   "text": "Okay. WHO took my crown?!",
+   "gap": 0.35
+  },
+  {
+   "who": "narr",
+   "text": "Orchard Heights. Episode one.",
+   "gap": 0.35
+  },
+  {
+   "who": "lemon",
+   "text": "Brutal truth? Banana Bob was juggling it this morning.",
+   "gap": 0.3
+  },
+  {
+   "who": "banana",
+   "text": "Juggling, not stealing! It just... flew away!",
+   "gap": 0.3
+  },
+  {
+   "who": "lemon",
+   "text": "Flew away. Sure, Bob.",
+   "gap": 0.3
+  },
+  {
+   "who": "peach",
+   "text": "Flew away? So where did it land?",
+   "gap": 0.6
+  },
+  {
+   "who": "blue",
+   "text": "Um... Lemon? Look up.",
+   "gap": 0.9
+  },
+  {
+   "who": "lemon",
+   "text": "Okay. That's awkward.",
+   "gap": 0.3
+  },
+  {
+   "who": "peach",
+   "text": "LEMON?!",
+   "gap": 0.4
+  },
+  {
+   "who": "banana",
+   "text": "Ha! Mister Brutal Truth had it the whole time!",
+   "gap": 0.35
+  },
+  {
+   "who": "peach",
+   "text": "Tomorrow, we vote. One fruit leaves Orchard Heights.",
+   "gap": 0.4
+  },
+  {
+   "who": "narr",
+   "text": "Who should get kicked out? Comment a fruit, send this to your drama friend, and follow for episode two.",
+   "gap": 0.2
+  }
+ ]
+}

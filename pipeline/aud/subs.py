@@ -4,8 +4,8 @@ import json, re, sys
 GIFT_P = 21.85
 
 name = sys.argv[1]
-tl = json.load(open(f"/home/claude/vo/{ {'bears': 'kbears2', 'castle': 'kcastle', 'riddle': 'kriddle_v2', 'boxes': 'kboxes', 'bears3': 'kbears3', 'bears4': 'kbears4', 'apples': 'kapples', 'daughters': 'kdaughters', 'polar': 'kpolar', 'rooster': 'krooster', 'gift': 'kgift', 'bears5': 'kbears5'}[name] }/timeline.json"))
-COL = {"narr": "&H00FFFFFF", "traveler": "&H0058D8FF", "guard": "&H008F8FFF", "general": "&H006FB0FF", "puppy": "&H00F0C8A8"}
+tl = json.load(open(f"/home/claude/vo/{ {'bears': 'kbears2', 'castle': 'kcastle', 'riddle': 'kriddle_v2', 'boxes': 'kboxes', 'bears3': 'kbears3', 'bears4': 'kbears4', 'apples': 'kapples', 'daughters': 'kdaughters', 'polar': 'kpolar', 'rooster': 'krooster', 'gift': 'kgift', 'bears5': 'kbears5', 'race': 'krace', 'months': 'kmonths', 'fruit1': 'kfruit1', 'tiny1': 'ktiny1'}[name] }/timeline.json"))
+COL = {"peach": "&H008FB0FF", "banana": "&H0040E0FF", "lemon": "&H0060F0E0", "blue": "&H00FFC090", "mayor": "&H00FFB070", "nana": "&H00F0A8D8", "bo": "&H0060E090", "narr": "&H00FFFFFF", "traveler": "&H0058D8FF", "guard": "&H008F8FFF", "general": "&H006FB0FF", "puppy": "&H00F0C8A8"}
 
 def ts(t):
     h = int(t // 3600); m = int(t % 3600 // 60); s = t % 60
@@ -58,8 +58,8 @@ if name in ("bears4",):
     out.append(f"Dialogue: 1,{ts(11.65)},{ts(13.3)},Top,,0,0,0,,{P}0 SHARES = NO JET\n")
     out.append(f"Dialogue: 1,{ts(26.4)},{ts(28.3)},Top,,0,0,0,,{P}LIKE = +1 PUPPY\n")
     out.append(f"Dialogue: 1,{ts(37.0)},{ts(43.3)},Top,,0,0,0,,{P}LIKE  COMMENT  SHARE\\NPART 5 IS COMING\n")
-if name in ("riddle", "boxes", "apples", "daughters", "polar", "rooster", "gift"):
-    P, D = tl["think"] if name == "riddle" else (15.7, 6.1) if name == "boxes" else (23.1, 5.9) if name == "daughters" else (22.0, 5.9) if name == "polar" else (22.45, 5.9) if name == "rooster" else (GIFT_P, 5.9) if name == "gift" else (20.9, 5.9)
+if name in ("riddle", "boxes", "apples", "daughters", "polar", "rooster", "gift", "race", "months"):
+    P, D = (20.6, 5.9) if name == "race" else (19.39, 5.9) if name == "months" else tl["think"] if name == "riddle" else (15.7, 6.1) if name == "boxes" else (23.1, 5.9) if name == "daughters" else (22.0, 5.9) if name == "polar" else (22.45, 5.9) if name == "rooster" else (GIFT_P, 5.9) if name == "gift" else (20.9, 5.9)
     out.append(f"Dialogue: 1,{ts(P + 0.1)},{ts(P + D - 0.4)},Top,,0,0,0,,{{\\fad(150,150)}}PAUSE AND THINK\n")
     for k in range(5):
         t0 = P + 0.5 + k
@@ -105,5 +105,30 @@ if name == "rooster":
     out.append(f"Dialogue: 1,{ts(29.0)},{ts(31.0)},Top,,0,0,0,,{{\\fscx130\\fscy130\\t(0,200,\\fscx100\\fscy100)\\c&H0058FF7F&}}ROOSTERS DON'T\\NLAY EGGS!\n")
     out.append(f"Dialogue: 1,{ts(36.0)},{ts(37.5)},Top,,0,0,0,,{{\\fscx130\\fscy130\\t(0,200,\\fscx100\\fscy100)\\c&H0058FF7F&}}NO EGG AT ALL!\n")
     out.append(f"Dialogue: 1,{ts(37.6)},{ts(44.8)},Top,,0,0,0,,{{\\fad(150,150)}}LIKE IF YOU GOT IT\\NSEND TO A FRIEND  FOLLOW\n")
+if name == "race":
+    out.append(f"Dialogue: 1,{ts(0.05)},{ts(3.9)},Top,,0,0,0,,{{\\fad(100,150)}}ONLY 1 IN 10\\NGET THIS RIGHT\n")
+    out.append(f"Dialogue: 1,{ts(9.92)},{ts(12.1)},Top,,0,0,0,,{{\\fad(100,150)}}WHAT PLACE ARE YOU IN?\n")
+    out.append(f"Dialogue: 1,{ts(18.56)},{ts(20.5)},Top,,0,0,0,,{{\\fad(150,150)}}COMMENT YOUR ANSWER\\NBEFORE THE TIMER ENDS\n")
+    out.append(f"Dialogue: 1,{ts(27.17)},{ts(28.9)},Top,,0,0,0,,{{\\fscx130\\fscy130\\t(0,200,\\fscx100\\fscy100)\\c&H0058FF7F&}}2ND PLACE!\n")
+    out.append(f"Dialogue: 1,{ts(31.3)},{ts(34.4)},Top,,0,0,0,,{{\\fscx130\\fscy130\\t(0,200,\\fscx100\\fscy100)\\c&H0058FF7F&}}THEY DROP TO 3RD\n")
+    out.append(f"Dialogue: 1,{ts(36.05)},{ts(44.0)},Top,,0,0,0,,{{\\fad(150,150)}}SAID 1ST? LIKE IF YOU GOT IT\\NSEND TO A FRIEND  FOLLOW\n")
+if name == "months":
+    out.append(f"Dialogue: 1,{ts(0.05)},{ts(4.0)},Top,,0,0,0,,{{\\fad(100,150)}}ONLY 1 IN 10\\NGET THIS RIGHT\n")
+    out.append(f"Dialogue: 1,{ts(8.09)},{ts(11.0)},Top,,0,0,0,,{{\\fad(100,150)}}HOW MANY MONTHS\\NHAVE 28 DAYS?\n")
+    out.append(f"Dialogue: 1,{ts(17.34)},{ts(19.3)},Top,,0,0,0,,{{\\fad(150,150)}}COMMENT YOUR ANSWER\\NBEFORE THE TIMER ENDS\n")
+    out.append(f"Dialogue: 1,{ts(25.95)},{ts(28.6)},Top,,0,0,0,,{{\\fscx130\\fscy130\\t(0,200,\\fscx100\\fscy100)\\c&H0058FF7F&}}ALL 12!\n")
+    out.append(f"Dialogue: 1,{ts(33.4)},{ts(36.4)},Top,,0,0,0,,{{\\fscx130\\fscy130\\t(0,200,\\fscx100\\fscy100)\\c&H0058FF7F&}}EVERY MONTH HAS A DAY 28\n")
+    out.append(f"Dialogue: 1,{ts(36.5)},{ts(44.7)},Top,,0,0,0,,{{\\fad(150,150)}}SAID ONE? LIKE IF YOU GOT IT\\NSEND TO A FRIEND  FOLLOW\n")
+if name == "fruit1":
+    Lt = [l["start"] for l in tl["lines"]]
+    out.append(f"Dialogue: 1,{ts(0.05)},{ts(Lt[1])},Top,,0,0,0,,{{\\fad(100,150)}}EP 1: THE MISSING CROWN\n")
+    out.append(f"Dialogue: 1,{ts(Lt[1])},{ts(Lt[2] - 0.1)},Top,,0,0,0,,{{\\fad(150,150)}}ORCHARD HEIGHTS\n")
+    out.append(f"Dialogue: 1,{ts(Lt[9])},{ts(Lt[10] - 0.1)},Top,,0,0,0,,{{\\fad(150,150)}}WHO'S GUILTY? COMMENT \U0001F447\n".replace("\U0001F447", ""))
+    out.append(f"Dialogue: 1,{ts(Lt[11])},{ts(tl['total'] - 0.1)},Top,,0,0,0,,{{\\fad(150,150)}}WHO SHOULD LEAVE?\\NCOMMENT A FRUIT  FOLLOW FOR EP 2\n")
+if name == "tiny1":
+    Lt = [l["start"] for l in tl["lines"]]
+    out.append(f"Dialogue: 1,{ts(0.05)},{ts(Lt[1] + 1.0)},Top,,0,0,0,,{{\\fad(100,150)}}TINY TOWN EP 1\n")
+    out.append(f"Dialogue: 1,{ts(Lt[6])},{ts(Lt[7] + 1.8)},Top,,0,0,0,,{{\\fad(150,150)}}WOULD YOU HAVE TRIED YARN?\\NCOMMENT \n")
+    out.append(f"Dialogue: 1,{ts(Lt[11] + 2.6)},{ts(tl['total'] - 0.1)},Top,,0,0,0,,{{\\fad(150,150)}}WHAT SHOULD MOCHI DO NEXT?\\NCOMMENT  FOLLOW\n")
 open(f"/home/claude/aud/{name}/subs.ass", "w").write("".join(out))
 print(name, len(out) - 1, "captions")

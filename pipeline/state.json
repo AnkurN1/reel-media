@@ -240,6 +240,26 @@
     "result": "PASS (round 2: moved 'BOW = 5c!' from the board bottom to its title so the bottom caption no longer covers it; 54 frames re-rendered)",
     "checks": "hook '9 OUT OF 10 GET THIS WRONG' text+VO, board with present+bow on frame 0; 13 shots, cuts every 2-4s, row pops; 10c! bubble + red X; 10c check with TOO MUCH stamp + $1.20 X; mid-reel 'COMMENT YOUR ANSWER BEFORE THE TIMER ENDS' 19.8s; 5s countdown 22.35-27.35 with ticks+heartbeat; Time's up 27.4; flip to answer card 30.85 + god rays + sparkle; answer rows with ticks; spoken+on-screen CTA on golden end; 46.2s; 1080x1920 h264/aac 30fps; -13.9 LUFS TP -1.8; glitch scan 0/1387 (+0/54 re-render); 13 final frames viewed; locked cast narr af_heart / traveler am_michael / guard am_fenrir; lines checked against the voice timeline; answer verified: b + (b + 1.00) = 1.10 -> b = 0.05, present 1.05, difference 1.00, total 1.10"
    }
+  },
+  {
+   "name": "Trick question: you overtake the runner in 2nd place - what place are you in? (answer 2nd)",
+   "film": "race.ts",
+   "date": "2026-12-24",
+   "slot": "08:00",
+   "buffer_post": "6b2c7495b187c1e57c8e0743",
+   "ig": null,
+   "fx": [
+    "#1 emissive festoon bulbs + bloom",
+    "#2 alpha-masked grass tufts",
+    "#3 procedural textures",
+    "#9 curl-flow particles (dust + reveal sparkle)",
+    "#10 god-ray cards on the reveal + golden end"
+   ],
+   "render_min": 56,
+   "qa": {
+    "result": "PASS (round 1)",
+    "checks": "hook 'ONLY 1 IN 10 GET THIS RIGHT' text+VO with race-track board on frame 0; 13 shots, cuts every 2-4s; overtake animation 7.7s with whoosh+burst; '?' bib pulse; 1ST! bubble + red X 13.7s; check rows PASSED 2ND / PASSED 1ST? with X stamp; mid-reel 'COMMENT YOUR ANSWER BEFORE THE TIMER ENDS' 18.6s; 5s countdown 21.1-26.1 with ticks+heartbeat; Time's up 26.2; board flips to answer 29.0 (YOU=2ND green, them=3RD, leader glow) + god rays + sparkle; spoken+on-screen CTA (like/send/follow) on golden end; 44.2s; 1080x1920 h264/aac 30fps; -14.0 LUFS TP -2.6 (+1.6 dB after finish); no silence >2s; glitch scan 0/1325; 10 check stills + 12 final frames viewed; captions readable, countdown digit at hair edge only; locked cast narr af_heart / traveler am_michael / guard am_fenrir, no pitch shift; lines checked against the voice timeline; answer verified: overtaking the 2nd-place runner puts you in their position (2nd); the leader was never passed"
+   }
   }
  ],
  "log": [
@@ -292,6 +312,13 @@
    "slot": "19:00",
    "post": "6b2b9f52d2c51bc3825909ec",
    "note": "Part 5 scheduled (customScheduled 19:00 IST) at 15:46 IST after waiting for Part 4 metrics (appeared ~14:24 IST)"
+  },
+  {
+   "date": "2026-12-24",
+   "account": "viral_ai_clash",
+   "slot": "08:00",
+   "post": "6b2c7495b187c1e57c8e0743",
+   "note": "scheduled (customScheduled 08:00 IST) at ~06:56 IST"
   }
  ],
  "trends": [

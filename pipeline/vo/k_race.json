@@ -1,0 +1,19 @@
+{
+ "lead": 0.3,
+ "tail": 1.6,
+ "lines": [
+  {"who": "narr", "text": "Only one in ten people get this race question right. Ready?", "gap": 0.3},
+  {"who": "guard", "text": "You're running a race against all your friends.", "gap": 0.35},
+  {"who": "guard", "text": "Near the finish, you overtake the runner in second place.", "gap": 0.35},
+  {"who": "guard", "text": "So tell me. What place are you in now?", "gap": 0.35},
+  {"who": "traveler", "text": "Easy! First place!", "gap": 0.3},
+  {"who": "guard", "text": "Wrong!", "gap": 0.35},
+  {"who": "narr", "text": "Careful. You passed the runner in second. Nobody said you passed the leader!", "gap": 0.3},
+  {"who": "narr", "text": "Five seconds. Comment your answer first.", "gap": 5.3},
+  {"who": "narr", "text": "Time's up!", "gap": 0.4},
+  {"who": "traveler", "text": "Second! I'm in second place!", "gap": 0.3},
+  {"who": "narr", "text": "You took second place's spot. So you're second, they drop to third, and the leader is still ahead.", "gap": 0.3},
+  {"who": "guard", "text": "Second place. Correct!", "gap": 0.35},
+  {"who": "narr", "text": "Did you say first? Like if you got it, send this to the friend who'll say first, and follow for a new puzzle every day.", "gap": 0.2}
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "lead": 0.3,
+ "tail": 1.6,
+ "lines": [
+  {"who": "narr", "text": "Only one in ten people get this calendar question right. Ready?", "gap": 0.3},
+  {"who": "guard", "text": "Some months have thirty one days.", "gap": 0.35},
+  {"who": "guard", "text": "Some months have thirty days.", "gap": 0.35},
+  {"who": "guard", "text": "So tell me. How many months have twenty eight days?", "gap": 0.35},
+  {"who": "traveler", "text": "Easy! Just one! February!", "gap": 0.3},
+  {"who": "guard", "text": "Wrong!", "gap": 0.35},
+  {"who": "narr", "text": "Careful. He didn't ask which months have only twenty eight days.", "gap": 0.3},
+  {"who": "narr", "text": "Five seconds. Comment your answer first.", "gap": 5.3},
+  {"who": "narr", "text": "Time's up!", "gap": 0.4},
+  {"who": "traveler", "text": "All twelve! Every month has twenty eight days!", "gap": 0.3},
+  {"who": "narr", "text": "January has thirty one days, so it has twenty eight too. Every single month gets past day twenty eight.", "gap": 0.3},
+  {"who": "guard", "text": "All twelve. Correct!", "gap": 0.35},
+  {"who": "narr", "text": "Did you say one? Like if you got it, send this to the friend who'll say February, and follow for a new puzzle every day.", "gap": 0.2}
+ ]
+}
