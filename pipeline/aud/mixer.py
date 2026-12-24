@@ -396,7 +396,21 @@ def cues_odyssey1():
           (L[7] + 5.8, chord(0.16, 2.4, 146.8)), (L[7] + 7.0, bell(0.22, 1175))]
     return c
 
+def cues_ans():
+    import json as _j
+    L = [l["start"] for l in _j.load(open("/home/claude/vo/kans/timeline.json"))["lines"]]
+    W3, W2, W1, MO = L[5] + 0.6, L[6] + 0.6, L[7] + 2.3, L[8] + 0.1
+    c = [(0.1, pop(0.25)), (L[1] - 0.1, whoosh(0.15, 0.5)), (L[2] + 0.1, pop(0.3)), (L[2] + 1.15, impact(0.45)), (L[2] + 1.2, trombone(0.1)),
+         (L[3] + 0.3, whoosh(0.25, 1.0)), (L[3] + 2.4, pop(0.35)), (L[3] + 2.4, shimmer(0.18, 1.4)), (L[3] + 2.5, chord(0.15, 2.0, 440.0)),
+         (L[4] - 0.1, whoosh(0.2, 0.7))]
+    for t0 in (W3, W2): c += [(t0, whoosh(0.15, 0.4)), (t0 + 0.5, thump(0.4)), (t0 + 0.55, bell(0.18, 988))]
+    c += [(W1 - 0.6, whoosh(0.25, 0.6)), (W1 + 0.5, thump(0.5)), (W1 + 0.55, chord(0.18, 2.4, 523.3)), (W1 + 0.6, shimmer(0.2, 1.6)), (MO, pop(0.3))]
+    for k in range(8): c.append((MO + 0.2 + k * 0.18, tick(0.12, True)))
+    c += [(L[9], chord(0.12, 2.0, 349.2)), (L[9] + 5.0, bell(0.22, 1175))]
+    return c
+
 CONF = {
+    "ans": ("/home/claude/vo/kans/vo.wav", "ans", cues_ans, 0.28),
     "odyssey1": ("/home/claude/vo/kodyssey1/vo.wav", "odyssey", cues_odyssey1, 0.3),
     "odyssey": ("/home/claude/vo/kodyssey/vo.wav", "odyssey", cues_odyssey, 0.3),
     "hole": ("/home/claude/vo/khole/vo.wav", "hole", cues_hole, 0.28),

@@ -362,6 +362,10 @@
    "slot": "19:00",
    "post": "6b2cab3efbf01ead73f0498c",
    "note": "owner approved 3D look: post switched from 2D Tiny Town to THE ODYSSEY Part 1 (3D); story 6b2cb176f4651c6202d8fdee at 19:20 switched to the Odyssey story. Tiny Town EP1 remade in 3D for 25 Dec 08:00."
+  },
+  {
+   "date": "2026-12-24",
+   "note": "tonight: snip 19:00 = Tiny Town EP1 3D (post 6b2cab3efbf01ead73f0498c), story 19:20; viral 19:00 = Odyssey Part 1 3D (post 6b2c81c23bd26f9f1312d44c, replaced months puzzle), story 19:20. Answer-reel sample made (samples/answer_reel_sample.mp4)."
   }
  ],
  "trends": [
@@ -454,5 +458,23 @@
    "08:00": "Tiny Town (3D, zach engine, pipeline/zach/tiny1)",
    "19:00": "Movie recap series in parts (3D, pipeline/zach/ody1); The Odyssey Part 1 posted 24 Dec 19:00, Part 2 next"
   }
+ },
+ "plan_2026-12-24_owner": {
+  "snip_farming": {
+   "08:00": "curiosity facts / what-if (3D)",
+   "19:00": "Tiny Town (3D)"
+  },
+  "viral_ai_clash": {
+   "08:00": "puzzle QUESTION only (comment your answer; first correct get featured)",
+   "18:00": "ANSWER reel: answer + 1st/2nd/3rd fastest correct commenters (username+pfp+time) + N more correct (late)  [needs comment data, see open questions]",
+   "19:00": "movie recap Part N (3D)"
+  },
+  "stories": "story 20 min after every reel",
+  "engine": "3D zach-d-films engine for everything (pipeline/zach)",
+  "open_questions": [
+   "how to get comment data (screenshot from owner / connector)",
+   "answer reel time 18:00 ok?",
+   "show commenters' public username + pfp ok?"
+  ]
  }
 }
