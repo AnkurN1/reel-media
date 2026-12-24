@@ -281,6 +281,16 @@
     "result": "PASS (round 1)",
     "checks": "hook 'ONLY 1 IN 10 GET THIS RIGHT' text+VO with 12-month calendar board on frame 0; 13 shots, cuts every 2-4s; 31/30 tiles light up with pops; FEB tile pulse; JUST 1! bubble + red X 13.2s; check rows (ONLY 28 DAYS? = 1 / HE ASKED 'HAVE 28') with X; mid-reel 'COMMENT YOUR ANSWER BEFORE THE TIMER ENDS' 17.3s; 5s countdown 19.9-24.9 with ticks+heartbeat; Time's up 24.9; flip to answer 27.6, all 12 months tick '28' one by one with pops, ALL 12 MONTHS title 33.4 + god rays + sparkle; spoken+on-screen CTA on golden end; 44.8s; 1080x1920 h264/aac 30fps; -13.9 LUFS TP -2.4 (+1.6 dB after finish); no silence >2s; glitch scan 0/1345; 3 check stills + 14 final frames viewed; captions readable (title briefly under the 0.7 s reveal burst only); locked cast narr af_heart / traveler am_michael / guard am_fenrir, no pitch shift; lines checked against the voice timeline; answer verified: every month has at least 28 days (Feb 28/29, others 30/31), so all 12 have a 28th day"
    }
+  },
+  {
+   "name": "Trick question: a farmer has 17 sheep, all but 9 run away - how many are left? (answer 9)",
+   "date": "2026-12-25",
+   "slot": "08:00 question (3D, pipeline/zach/q1)",
+   "answer": "9",
+   "common_wrong": "8",
+   "buffer_post": "6b2ccd1ea67e7d5caa7afde1",
+   "story": "6b2ccd1ef3f624c49fc79b6e",
+   "answer_reel": "21:00 by the answer run (template pipeline/zach/ans1 already set up for this exact puzzle - only fill DATA winners/more/wrong from the comments)"
   }
  ],
  "log": [
@@ -366,6 +376,10 @@
   {
    "date": "2026-12-24",
    "note": "tonight: snip 19:00 = Tiny Town EP1 3D (post 6b2cab3efbf01ead73f0498c), story 19:20; viral 19:00 = Odyssey Part 1 3D (post 6b2c81c23bd26f9f1312d44c, replaced months puzzle), story 19:20. Answer-reel sample made (samples/answer_reel_sample.mp4)."
+  },
+  {
+   "date": "2026-12-24",
+   "note": "made 25 Dec 08:00 viral puzzle question (sheep) early; scheduled + story 08:20. Triggers: morning run prompt updated to the 4-reel plan; new answer run trig_019eHQFACde9e42udkYaimJ2 at 20:03 IST; old 16:43 clash trigger disabled; old 16:31 snip trigger could not be disabled (auto mode) - owner asked to turn it off."
   }
  ],
  "trends": [
@@ -476,5 +490,17 @@
    "answer reel time 18:00 ok?",
    "show commenters' public username + pfp ok?"
   ]
- }
+ },
+ "puzzle_of_day": {
+  "2026-12-25": {
+   "question": [
+    "A farmer has 17 sheep.",
+    "All but 9 run away.",
+    "How many are left?"
+   ],
+   "answer": "9",
+   "post": "6b2ccd1ea67e7d5caa7afde1"
+  }
+ },
+ "buffer_limit_note": "Buffer plan allows 10 scheduled posts at once: morning run schedules at most 4 reels + 4 stories."
 }
