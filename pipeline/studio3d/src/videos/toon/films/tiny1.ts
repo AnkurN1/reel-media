@@ -168,12 +168,12 @@ const pose = (id: number, t: number) => {
 };
 
 // ---------------- cameras ----------------
-const mEye: V3 = [P_MAYOR[0], 1.62, P_MAYOR[2]], nEye: V3 = [P_NANA[0], 1.55, P_NANA[2]], bEye: V3 = [P_BO[0], 1.12, P_BO[2]];
+const mEye: V3 = [P_MAYOR[0], 1.36, P_MAYOR[2]], nEye: V3 = [P_NANA[0], 1.55, P_NANA[2]], bEye: V3 = [P_BO[0], 1.12, P_BO[2]];
 const mochiHead = (): V3 => [HALL.x, ROOF_Y + 0.25 + MH * 0.62, HALL.z];
 const LOWWIDE = (f: number, f0: number) => dolly([0.1, 0.9, -4.6], [0, 3.6, 6.0], pushK(f, f0, 0.0012), { fov: 64 });
 const CU = (e: V3, f: number, f0: number, punch = 0, dx = 0) => dolly([e[0] + dx, e[1] + 0.02, e[2] - 1.55], e, pushK(f, f0, 0.0022, punch, 18), { fov: 36 });
 const MOCHI_CU = (f: number, f0: number) => { const h = mochiHead(); return dolly([h[0], h[1] - 0.6, h[2] - 6.5], h, pushK(f, f0, 0.0016), { fov: 38 }); };
-const YARN_CAM = (f: number) => { const u = clamp01((T(f) - ROLL_A) / (ROLL_B - ROLL_A)); const x = -1.2 + 4.0 * u; return dolly([x - 0.6, 0.45, 0.6], [x + 0.4, 0.3, 2.6], 1, { fov: 44 }); };
+const YARN_CAM = (f: number) => { const u = clamp01((T(f) - ROLL_A) / (ROLL_B - ROLL_A)); const x = -1.3 + 4.2 * u; return dolly([x * 0.55, 0.4, -0.9], [x * 0.8, 0.3, 1.8], 1, { fov: 46 }); };
 const POUNCE_CAM = (f: number, f0: number) => dolly([0.4, 1.2, -6.2], [0.6, 3.6, 6.0], pushK(f, f0, 0.0008), { fov: 66 });
 const ENDCAM = (f: number, f0: number) => {
   const u = clamp01((f - f0) / 40), e = u * u * (3 - 2 * u);
@@ -182,7 +182,7 @@ const ENDCAM = (f: number, f0: number) => {
 };
 const CAMS: Record<number, Key[]> = {
   1: [{ f: 0, s: (f) => LOWWIDE(f, 0) }], 2: [{ f: 80, s: (f) => CU(mEye, f, 80, 0.01) }], 3: [{ f: 140, s: (f) => CU(nEye, f, 140) }],
-  4: [{ f: 200, s: (f) => MOCHI_CU(f, 200) }], 5: [{ f: 272, s: (f) => CU(mEye, f, 272, 0.01) }], 6: [{ f: 322, s: (f) => CU(bEye, f, 322, 0, -0.1) }],
+  4: [{ f: 200, s: (f) => MOCHI_CU(f, 200) }], 5: [{ f: 272, s: (f) => CU(mEye, f, 272, 0.01) }], 6: [{ f: 322, s: (f) => dolly([bEye[0] - 0.18, bEye[1] + 0.1, bEye[2] - 1.8], [bEye[0] - 0.13, bEye[1] + 0.08, bEye[2]], pushK(f, 322, 0.002), { fov: 36 }) }],
   7: [{ f: 362, s: YARN_CAM }], 8: [{ f: 428, s: (f) => MOCHI_CU(f, 428) }], 9: [{ f: 475, s: (f) => POUNCE_CAM(f, 475) }],
   10: [{ f: 548, s: (f) => CU(nEye, f, 548) }], 11: [{ f: 628, s: (f) => CU(bEye, f, 628) }], 12: [{ f: 678, s: (f) => CU(nEye, f, 678, 0.03) }],
   13: [{ f: 715, s: (f) => ENDCAM(f, 715) }],
@@ -191,7 +191,7 @@ const KICKS: [number, number][] = [[0.05, 0.8], [ALERT, 0.4], [POUNCE_A, 0.4], [
 const camAt = (id: number, f: number) => applyKick(runKeys(CAMS[id], f), kickAt(T(f), KICKS));
 const DOF: Dof[] = [
   { f: 0, cInf: 0 }, { f: 80, cInf: 13, focus: () => mEye }, { f: 140, cInf: 13, focus: () => nEye }, { f: 200, cInf: 8, focus: mochiHead },
-  { f: 272, cInf: 13, focus: () => mEye }, { f: 322, cInf: 13, focus: () => bEye }, { f: 362, cInf: 10, focus: () => [0.8, 0.3, 2.6] as V3 },
+  { f: 272, cInf: 13, focus: () => mEye }, { f: 322, cInf: 13, focus: () => bEye }, { f: 362, cInf: 9, focus: () => [0.6, 0.2, 1.75] as V3 },
   { f: 428, cInf: 8, focus: mochiHead }, { f: 475, cInf: 0 }, { f: 548, cInf: 13, focus: () => nEye }, { f: 628, cInf: 13, focus: () => bEye },
   { f: 678, cInf: 13, focus: () => nEye }, { f: 715, cInf: 0 },
 ];
@@ -224,11 +224,11 @@ const stage = (_id: number, t: number, _f: number, cam: CamInfo): Stage => {
       wave: holding || freed ? q(0.9, 20) : undefined }, {}));
   blob(out, P_BO[0], P_BO[1], P_BO[2], 0.8);
   // yarn: in Bo's raised hand, then rolling across the plaza toward screen left
-  if (holding) out.fx.push({ key: "yarn0", cw: 200, ch: 200, draw: (p) => fxYarn(p, 0), x: P_BO[0] - 0.4, y: 1.45, z: P_BO[2] - 0.05, w: 0.16, h: 0.16 });
+  if (holding) out.fx.push({ key: "yarn0", cw: 200, ch: 200, draw: (p) => fxYarn(p, 0), x: P_BO[0] - 0.31, y: 1.23, z: P_BO[2] - 0.05, w: 0.16, h: 0.16 });
   else if (bt(t, ROLL_A, ROLL_B + 2.0)) {
-    const u = clamp01((t - ROLL_A) / (ROLL_B - ROLL_A)), x = -1.2 + 4.0 * u + (t > ROLL_B ? (t - ROLL_B) * 0.8 : 0);
+    const u = clamp01((t - ROLL_A) / (ROLL_B - ROLL_A)), x = -1.3 + 4.2 * u + (t > ROLL_B ? (t - ROLL_B) * 0.8 : 0);
     const sp = q(t * 8, 4);
-    out.fx.push({ key: `yarn${sp}`, cw: 200, ch: 200, draw: (p) => fxYarn(p, sp), x, y: D0 + 0.09, z: 2.6 + 0.8 * u, w: 0.18, h: 0.18 });
+    out.fx.push({ key: `yarn${sp}`, cw: 200, ch: 200, draw: (p) => fxYarn(p, sp), x, y: D0 + 0.13, z: 1.75 - 0.05 * u, w: 0.26, h: 0.26 });
   }
   // Mochi
   const tail = q(Math.sin(t * 1.3) * 0.8, 6);
