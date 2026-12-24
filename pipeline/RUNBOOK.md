@@ -71,3 +71,14 @@ Read `pipeline/VISUAL_FX.md` before building any film; implement missing effects
 The bear/puppy series is STOPPED (do not make Part 6). snip_farming now posts 2/day: 08:00 Tiny Town (pipeline/SERIES_TINYTOWN.md) and
 19:00 Fruit drama (pipeline/SERIES_FRUIT.md). viral_ai_clash is unchanged (puzzles 08:00 + 19:00). While state.json snip_plan.approved is false,
 build the snip reels but do not schedule them; message the owner for approval.
+
+## CHANGE 2026-12-24 (owner, live): new formats + stories
+- snip_farming: Fruit drama DROPPED. Tiny Town APPROVED (EP1 posted 24 Dec 19:00). Testing two new tracks as samples (owner reviews before posting):
+  1. **Movie recap series**: animated recap of an adventure story, split into PARTS (Part 1, 2, 3... by story beats), each ends
+     "follow so you don't miss Part N+1". Use public-domain stories only (Homer's Odyssey first, riding Nolan's film); never copy a
+     film's characters/look. Film: films/odyssey.ts (Part 1 = shots up to Poseidon's revenge).
+  2. **Curiosity facts / "what if"** (owner reference: @spoonradioo, IG blocks our tools, ask owner for top reel links). Film: films/hole.ts.
+- **Instagram STORIES after every reel**: 20 min after each reel slot, schedule a story (Buffer create_post, metadata.instagram
+  {type:"story", shouldShareToFeed:false}, schedulingType automatic) with a 1080x1920 image from `pipeline/stories/mkstory.py
+  <frame.png> <out.png> "NEW PART!" "<title>" "WATCH ON OUR PAGE"`. Use a frame from the HOOK, never the answer/reveal.
+  Host the png like the reels (commit-pinned raw URL -> upload_asset -> git rm).
