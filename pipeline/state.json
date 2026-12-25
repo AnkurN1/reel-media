@@ -391,6 +391,13 @@
    "slot": "19:00",
    "post": "6b2dbbea2b0a8710749d381a",
    "note": "Tiny Town EP2 scheduled at ~06:12 IST (customScheduled 19:00 IST) + story 19:20"
+  },
+  {
+   "date": "2026-12-25",
+   "account": "viral_ai_clash",
+   "slot": "19:00",
+   "post": "6b2dc2221444d0e1aa186895",
+   "note": "Odyssey Part 2 scheduled at ~06:40 IST (customScheduled 19:00 IST) + story 19:20"
   }
  ],
  "trends": [
@@ -564,6 +571,21 @@
     "buffer_post": "6b2c81c23bd26f9f1312d44c",
     "film": "pipeline/zach/ody1",
     "covers": "storm hook, Trojan horse, Cyclops 'Nobody', escape, real name shouted, Poseidon rises, tentacles cliffhanger"
+   },
+   {
+    "part": 2,
+    "date": "2026-12-25",
+    "slot": "19:00 viral_ai_clash",
+    "buffer_post": "6b2dc2221444d0e1aa186895",
+    "story": "6b2dc2223b7750b7ea5b7231",
+    "film": "pipeline/zach/ody2",
+    "len_s": 55.6,
+    "covers": "home in sight, bag of winds (Aeolus) opened by the crew -> blown back; Circe turns crew into pigs, magic herb, men restored; Sirens (wax in crew's ears, Odysseus tied to mast, 'Untie me!'); Scylla & Charybdis; crew eat the sun god's cattle -> Zeus's lightning; only Odysseus survives, clinging to the wreck. Ends 'Follow so you don't miss part three'",
+    "facts_checked": "Homer Od. 10 (Aeolus bag opened in sight of Ithaca, thought to be treasure; Circe, pigs, Hermes' herb moly), 12 (Sirens: beeswax, tied to mast, begs to be untied; Scylla six heads, Charybdis whirlpool; Helios' cattle eaten, Zeus's thunderbolt, Odysseus sole survivor on mast/keel). Kid-safe: no deaths shown.",
+    "qa": {
+     "result": "PASS",
+     "checks": "hook: ship + home island on horizon + 'Part two... so close to home' caption by 0.2 s; 21 shots, cut every 1-4 s; payoffs: burst 13.4 s, pigs 21 s, strike 46 s, cliffhanger end; 55.6 s (series spec 40-60 s); 1080x1920 h264/aac 30 fps, 9.2 Mbps (re-encoded under 100 MB); -14.0 LUFS, TP -2.8; glitch scan 0/1668; ~35 check stills + 21 final frames viewed, captions clear of faces; locked cast narr af_heart / odys am_michael / crew am_fenrir, no pitch shift; captions from the script with proportional word timing (no ASR available). Weakest: Scylla heads only partly in frame, Circe partly hidden in the wide."
+    }
    }
   ]
  }
