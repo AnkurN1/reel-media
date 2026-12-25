@@ -1,0 +1,56 @@
+{
+ "lead": 0.15,
+ "tail": 1.6,
+ "lines": [
+  {
+   "who": "narr",
+   "text": "This morning's puzzle. Did you get it right?",
+   "gap": 0.35
+  },
+  {
+   "who": "narr",
+   "text": "A farmer has seventeen sheep. All but nine run away. How many are left?",
+   "gap": 0.4
+  },
+  {
+   "who": "narr",
+   "text": "Some of you said eight. Wrong!",
+   "gap": 0.35
+  },
+  {
+   "who": "narr",
+   "text": "All but nine run away, means nine stay. The answer is nine!",
+   "gap": 0.5
+  },
+  {
+   "who": "narr",
+   "text": "Now, the fastest correct answers.",
+   "gap": 0.35
+  },
+  {
+   "who": "narr",
+   "text": "Third place... The Goat Callie!",
+   "gap": 0.4
+  },
+  {
+   "who": "narr",
+   "text": "Second place... Vinn Vicky!",
+   "gap": 0.4
+  },
+  {
+   "who": "narr",
+   "text": "And first place, in the first half hour after we posted... Alex I D K!",
+   "gap": 0.45
+  },
+  {
+   "who": "narr",
+   "text": "Twelve more of you got it right, just a little later.",
+   "gap": 0.35
+  },
+  {
+   "who": "narr",
+   "text": "New puzzle tomorrow at eight. Comment first, and you could be up here. Follow so you don't miss it.",
+   "gap": 0.2
+  }
+ ]
+}

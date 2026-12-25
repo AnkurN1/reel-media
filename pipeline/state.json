@@ -291,6 +291,12 @@
    "buffer_post": "6b2ccd1ea67e7d5caa7afde1",
    "story": "6b2ccd1ef3f624c49fc79b6e",
    "answer_reel": "21:00 by the answer run (template pipeline/zach/ans1 already set up for this exact puzzle - only fill DATA winners/more/wrong from the comments)"
+  },
+  {
+   "name": "Trick question: 17 sheep, all but 9 run away (answer 9) - question 08:00 + answer reel 21:00",
+   "date": "2026-12-25",
+   "question_post": "6b2ccd1ea67e7d5caa7afde1",
+   "answer_post": "6b2e508d20526577bb4f9c1f"
   }
  ],
  "log": [
@@ -398,6 +404,10 @@
    "slot": "19:00",
    "post": "6b2dc2221444d0e1aa186895",
    "note": "Odyssey Part 2 scheduled at ~06:40 IST (customScheduled 19:00 IST) + story 19:20"
+  },
+  {
+   "date": "2026-12-25",
+   "note": "21:00 answer reel (sheep) scheduled 6b2e508d20526577bb4f9c1f + story 21:20 6b2e508d2b0a871074c80318; winners from owner's screen recordings (sent in chat, not Gmail)."
   }
  ],
  "trends": [
@@ -433,7 +443,8 @@
   "2026-12-23: own numbers (Buffer, as of 22 Dec ~18:00 IST): puzzles avg watch 14-17 s (daughters 146 views/2 likes/1 comment/16.9 s; doors 165 views/16.3 s; apples 138 views/2 comments/14.3 s); series avg watch ~8 s (Part 2 8.2 s, Part 3 7.9 s) and likes falling 5 -> 2; 0 shares and 0 saves on every reel. Doubling down: puzzles keep the 'most people get it wrong' hook + visual on screen from frame 0; series shows the new threat on frame 0 (Grandma Bear) and on-screen numbers; every caption gets a sharper 'send this to the friend who...' line. Part 4 metrics not yet available at 06:00 IST.",
   "2026-12-23: Part 4 (as of 14:24 IST next day): 10 views, 1 like, 0 comments/shares, avg watch 6.5 s - series reach is collapsing (153 -> 71 -> 10 views); puzzles hold ~140 views. Consider a series recap/standalone hook or a puzzle-style twist in Part 6. Buffer metrics for a 19:00 post only appeared ~19 h later.",
   "2026-12-24: own numbers (Buffer, 24 Dec ~06:00 IST): rooster trick question = best reel so far (168 views, 7 likes, 1 comment, avg watch 18.4 s); polar 127 views/16.0 s; daughters 149/16.7 s; apples 138/14.3 s; gift (maths) metrics not in yet. Bears Part 5: 43 views, 1 like, 5.5 s watch (series stopped by owner). Still 0 shares/0 saves everywhere. Doubling down on pure trick questions with a 'most people say X' wrong guess on screen; keep 'send this to the friend who'll say X' in caption + end card.",
-  "2026-12-25: own numbers (Buffer, 24 Dec ~18:00 IST): maths trap 'present + bow = $1.10' (23 Dec 19:00) BROKE OUT: 1216 views, 29 likes, 2 comments, 3 saves (first saves ever), 17.4 s avg watch. Race question (24 Dec 08:00) 137 views/13.8 s. Odyssey P1 + Tiny Town EP1 metrics not in yet. Doubling down on maths-trap puzzles for the next puzzle slots."
+  "2026-12-25: own numbers (Buffer, 24 Dec ~18:00 IST): maths trap 'present + bow = $1.10' (23 Dec 19:00) BROKE OUT: 1216 views, 29 likes, 2 comments, 3 saves (first saves ever), 17.4 s avg watch. Race question (24 Dec 08:00) 137 views/13.8 s. Odyssey P1 + Tiny Town EP1 metrics not in yet. Doubling down on maths-trap puzzles for the next puzzle slots.",
+  "2026-12-25: IG comment list is sorted by relevance, not time, and only shows hour-level times; the owner's activity-feed recording gives the true order. Ask for the activity feed (or both) when the comment data arrives."
  ],
  "snip_plan": {
   "from": "2026-12-24",
@@ -523,7 +534,46 @@
     "How many are left?"
    ],
    "answer": "9",
-   "post": "6b2ccd1ea67e7d5caa7afde1"
+   "post": "6b2ccd1ea67e7d5caa7afde1",
+   "answer_reel": {
+    "post": "6b2e508d20526577bb4f9c1f",
+    "story": "6b2e508d2b0a871074c80318",
+    "slot": "21:00",
+    "story_slot": "21:20",
+    "project": "pipeline/zach/ans1225 (local /home/claude/zach/ans1225), vo k_ans1225.json",
+    "comment_source": "owner screen recordings 16:25 IST (comment list) + 16:30 IST (activity feed, exact order)",
+    "winners": [
+     {
+      "place": 1,
+      "user": "@alexidk291",
+      "answer": "9",
+      "when": "8h (within 30 min)"
+     },
+     {
+      "place": 2,
+      "user": "@vinn.vickiy",
+      "answer": "9..?",
+      "when": "8h"
+     },
+     {
+      "place": 3,
+      "user": "@thegoat_calii",
+      "answer": "9 lol",
+      "when": "8h"
+     }
+    ],
+    "correct_total": 15,
+    "more": 12,
+    "wrong": {
+     "17": 1,
+     "8": 1,
+     "0": 1
+    },
+    "qa": {
+     "result": "PASS (round 1)",
+     "checks": "hook board+caption frame 0; cuts every 2-4 s; '8?' + red X, sheep run, big 9 + burst, podium 3rd/2nd/1st with real cropped pfps + handles, +12 counter, CTA; 33.0 s; 1080x1920 h264/aac 30fps; -14.0 LUFS TP -3.0; no silence >1.5 s; glitch scan 0/990; 12 check stills + 12 final frames viewed; captions never cover the avatars (podium cameras re-aimed); narrator af_heart only; answer verified (all but 9 run away -> 9 left); 'some of you said 8' used because wrong answers were 17/8/0 once each; no countdown needed (answer reel)"
+    }
+   }
   }
  },
  "buffer_limit_note": "Buffer plan allows 10 scheduled posts at once: morning run schedules at most 4 reels + 4 stories.",
