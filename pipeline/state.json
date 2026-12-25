@@ -384,6 +384,13 @@
   {
    "date": "2026-12-24",
    "note": "25 Dec 08:00 slots both pre-made and scheduled (puzzle question viral, curiosity snip) + stories 08:20. Morning run on 25 Dec should only make Tiny Town EP2 (19:00) and Odyssey Part 2 (19:00), plus 26 Dec reels if time."
+  },
+  {
+   "date": "2026-12-25",
+   "account": "snip_farming",
+   "slot": "19:00",
+   "post": "6b2dbbea2b0a8710749d381a",
+   "note": "Tiny Town EP2 scheduled at ~06:12 IST (customScheduled 19:00 IST) + story 19:20"
   }
  ],
  "trends": [
@@ -531,6 +538,20 @@
    "slot": "19:00 snip_farming",
    "buffer_post": "6b2cab3efbf01ead73f0498c",
    "film": "pipeline/zach/tiny1"
+  },
+  {
+   "ep": 2,
+   "name": "Mochi (still on the bakery) gets flour up her nose; town braces for a giant sneeze; tiniest sneeze ever blows the Mayor's top hat onto Mochi's head; CTA 'Should Mochi be the new mayor? comment yes or no'",
+   "date": "2026-12-25",
+   "slot": "19:00 snip_farming",
+   "buffer_post": "6b2dbbea2b0a8710749d381a",
+   "story": "6b2dbbeab153ef714df66e0c",
+   "film": "pipeline/zach/tiny2",
+   "len_s": 29.6,
+   "qa": {
+    "result": "PASS",
+    "checks": "hook: giant Mochi + flour on nose + caption at 0.15s, scale contrast with tiny townsfolk in frame 0; 13 shots, cut every 1-4 s; twist (hat lands on Mochi) at 17.7 s, CTA end; last shot = frame-0 composition (loop); 29.6 s; 1080x1920 h264/aac 30fps; -14.0 LUFS, TP -3.4; glitch scan 0/887; 13 check stills + 12 final frames viewed, captions clear of faces; locked cast narr af_heart / mayor am_michael / nana af_heart / bo af_bella / mochi sneeze af_bella, no pitch shift; captions from the script with proportional word timing (no ASR available)"
+   }
   }
  ],
  "recap": {

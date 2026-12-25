@@ -1,0 +1,13 @@
+{"lead": 0.15, "tail": 1.8, "lines": [
+ {"who": "narr", "text": "Part two. Odysseus is so close to home he can see it... and his crew is about to ruin everything.", "gap": 0.35},
+ {"who": "narr", "text": "The king of the winds gave him a leather bag, with every storm in the world tied up inside.", "gap": 0.3},
+ {"who": "crew", "text": "It must be full of gold! Open it!", "gap": 0.3},
+ {"who": "narr", "text": "Every wind blew out at once, and blew them all the way back.", "gap": 0.4},
+ {"who": "narr", "text": "On the next island, a witch named Circe invited the crew to dinner... and turned them into pigs.", "gap": 0.25},
+ {"who": "crew", "text": "Oink?!", "gap": 0.4},
+ {"who": "narr", "text": "A magic herb protected Odysseus from her spell, so she turned his men back.", "gap": 0.35},
+ {"who": "narr", "text": "Next, the Sirens, whose song lures sailors onto the rocks. The crew plugged their ears with wax, and tied Odysseus to the mast.", "gap": 0.25},
+ {"who": "odys", "text": "Untie me! I have to get closer!", "gap": 0.35},
+ {"who": "narr", "text": "They rowed between a six headed monster and a giant whirlpool. Then the crew ate the sun god's sacred cattle, and Zeus struck the ship with lightning.", "gap": 0.4},
+ {"who": "narr", "text": "Only Odysseus survived. Alone, clinging to the wreck, in the middle of the sea. Follow, so you don't miss part three.", "gap": 0.2}
+]}

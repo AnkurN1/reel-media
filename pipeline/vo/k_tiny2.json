@@ -1,0 +1,13 @@
+{"lead": 0.15, "tail": 1.6, "lines": [
+ {"who": "narr", "text": "Mochi is still sitting on the bakery. And the flour is tickling her nose.", "gap": 0.35},
+ {"who": "mayor", "text": "Oh no. Is she going to sneeze?", "gap": 0.3},
+ {"who": "nana", "text": "A giant kitten sneeze could blow the whole town away!", "gap": 0.3},
+ {"who": "mayor", "text": "Everybody, hold on to something!", "gap": 0.3},
+ {"who": "bo", "text": "Hold on to your hats!", "gap": 0.4},
+ {"who": "mochi", "text": "Ah... ah...", "gap": 0.5},
+ {"who": "narr", "text": "Here it comes...", "gap": 0.5},
+ {"who": "mochi", "text": "Choo!", "gap": 0.8},
+ {"who": "narr", "text": "The tiniest sneeze in history.", "gap": 0.3},
+ {"who": "mayor", "text": "Hey! My hat!", "gap": 0.6},
+ {"who": "narr", "text": "And now Mochi has a brand new hat. Should Mochi be the new mayor? Comment yes or no, and follow for the next Tiny Town crisis!", "gap": 0.2}
+]}

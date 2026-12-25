@@ -26,9 +26,11 @@ CAST = {
     "blue":     ("af_heart",  0.92, 1.0),   # Fruit: Blue (shy blueberry, soft)
     "odys":     ("am_michael", 0.95, 1.0),  # Odyssey recap: Odysseus
     "cyclops":  ("am_fenrir", 0.82, 1.0),   # Odyssey recap: the Cyclops (slow, deep)
+    "crew":     ("am_fenrir", 1.02, 1.0),   # Odyssey recap: a crewman
     "mayor":    ("am_michael", 1.0, 1.0),   # Tiny Town: Mayor Pip
     "nana":     ("af_heart",  0.9, 1.0),    # Tiny Town: Nana Dot
     "bo":       ("af_bella",  1.08, 1.0),   # Tiny Town: kid Bo
+    "mochi":    ("af_bella",  1.2, 1.0),    # Tiny Town: Mochi's tiny sneeze (locked voice, no pitch shift)
 }
 K = Kokoro("/home/claude/kokoro/kokoro-v1.0.onnx", "/home/claude/kokoro/voices-v1.0.bin")
 
