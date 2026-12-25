@@ -430,7 +430,23 @@ def cues_tiny2():
          (L[10] + 0.25, shimmer(0.18, 1.4)), (L[10] + 0.3, chord(0.14, 2.0, 523.3)), (L[10] + 6.6, whoosh(0.12, 0.4)), (L[10] + 7.6, bell(0.22, 1175))]
     return c
 
+def cues_odyssey2():
+    import json as _j
+    L = [l["start"] for l in _j.load(open("/home/claude/vo/kodyssey2/timeline.json"))["lines"]]
+    OPEN = L[3] + 0.2; PIGS = L[4] + 4.4; UNPIG = L[6] + 2.4; STRIKE = L[9] + 7.6
+    T0 = [0, 2.9, 6.0, 8.6, 11.15, 13.1, 14.6, 16.5, 19.4, 22.2, 23.1, 25.4, 27.6, 30.6, 33.0, 35.55, 38.0, 41.6, 44.6, 47.0, 51.0]
+    c = [(0.05, chord(0.12, 2.0, 293.7)), (0.1, whoosh(0.2, 0.9))]
+    c += [(t - 0.12, whoosh(0.1, 0.35)) for t in T0[1:]]
+    c += [(L[1] + 1.0, creak(0.15, 0.6)), (OPEN - 0.05, pop(0.4)), (OPEN, impact(0.8)), (OPEN, whoosh(0.5, 1.6)), (OPEN + 0.8, whoosh(0.4, 1.6)), (T0[6] + 0.3, impact(0.5)),
+          (PIGS - 1.0, shimmer(0.14, 1.0)), (PIGS, pop(0.45)), (PIGS + 0.05, bell(0.16, 1568)), (L[5], trombone(0.1)), (L[6] + 0.3, shimmer(0.12, 1.4)),
+          (UNPIG, pop(0.4)), (UNPIG + 0.05, chord(0.14, 1.6, 523.3)), (L[7] + 0.1, shimmer(0.12, 2.0)), (L[7] + 2.5, bell(0.12, 1319)), (L[7] + 4.5, creak(0.18, 0.7)),
+          (L[8] - 0.05, impact(0.3)), (T0[16] + 0.4, impact(0.6)), (T0[16] + 0.4, chord(0.12, 2.2, 146.8)), (T0[16] + 1.2, whoosh(0.3, 1.6)),
+          (T0[17] + 0.3, shimmer(0.12, 1.4)), (STRIKE - 0.05, impact(1.0)), (STRIKE, thump(0.9)), (STRIKE + 0.1, whoosh(0.4, 1.0)),
+          (T0[19] + 0.3, chord(0.12, 2.6, 220.0)), (T0[20] + 1.0, shimmer(0.14, 1.8)), (L[10] + 4.6, bell(0.22, 1175))]
+    return c
+
 CONF = {
+    "odyssey2": ("/home/claude/vo/kodyssey2/vo.wav", "odyssey2", cues_odyssey2, 0.3),
     "tiny2": ("/home/claude/vo/ktiny2/vo.wav", "tiny2", cues_tiny2, 0.3),
     "qsheep": ("/home/claude/vo/kqsheep/vo.wav", "qsheep", cues_qsheep, 0.28),
     "ans": ("/home/claude/vo/kans/vo.wav", "ans", cues_ans, 0.28),

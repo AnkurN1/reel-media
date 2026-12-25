@@ -36,6 +36,23 @@ Plus an Instagram STORY 20 min after every reel (pipeline/stories/mkstory.py, ho
   "would you...? comment / send / follow". First one planned: "What if you jumped into a hole through the Earth?" (script vo/k_hole.json).
 - Puzzle: question 08:00 + answer 21:00 the same day. Never reuse a puzzle in state.json viral_puzzles_done.
 
+## 3D engine (zach-d-films, pipeline/zach) - how a reel is built (written by the 25 Dec morning run)
+1. `mkdir -p /home/claude/zach && cd /home/claude/zach && npm init -y && npm i three @fontsource/montserrat`, then link the
+   PRE-INSTALLED playwright (never npm-install playwright): `ln -s $(npm root -g)/playwright node_modules/playwright`.
+2. Copy the closest template: `cp -r <repo>/pipeline/zach/<tpl> /home/claude/zach/<name>; ln -s /home/claude/zach/node_modules <name>/node_modules`.
+   Film = `src/shots.js` (SHOTS with start/end/build, each build returns {scene, camera, update(t,T)}). Humans face +z; use a
+   front-of-face camera helper (frontCam in ody2, shotCU in tiny2) - otherwise you film the backs of heads.
+3. VO: write `/home/claude/vo/k_<name>.json`, `python3 kvo.py k_<name>.json k<name>`, then
+   `python3 <repo>/pipeline/zach/tools/mkvoenv.py /home/claude/vo/k<name> /home/claude/zach/<name>/src/voenv.js` (ENV mouth envelopes, L line starts,
+   TOTAL, CAPS captions; captions are drawn by the page itself).
+4. Check stills: `node render.mjs stills 1.5,4.5,... /tmp/x` (~1.4 s/frame), contact-sheet, LOOK, fix cameras.
+5. Render in 2 workers: `nohup node render.mjs video out/a.mp4 30 0 <mid> &` and `... out/b.mp4 30 <mid> &` (~1.3-2 s/frame each), concat
+   (ffmpeg concat demuxer). Kill workers by PID only (a pkill pattern like "out/a.mp4" also kills other films' workers).
+6. Audio: music `uv run $BEATS <name> --synth --mode .. --tonic .. --flavor lofi` in /home/claude/aud (needs <name>/film.json with duration),
+   SFX cues `cues_<name>()` + CONF entry in aud/mixer.py, `python3 mixer.py <name>`.
+7. Final: `pipeline/zach/tools/finish.sh v.mp4 /home/claude/aud/<name>/mix.wav final.mp4` (upscales 720x1280 -> 1080x1920, -14 LUFS),
+   glitch scan with /home/claude/studio3d/glitch_scan2.py on 54x96 frames, then QA gate, host, schedule.
+
 # Daily reel runbook (snip_farming + viral_ai_clash)
 
 Owner's standing instructions (Ankur, Asia/Kolkata):
