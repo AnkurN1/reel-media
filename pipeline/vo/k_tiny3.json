@@ -1,0 +1,13 @@
+{"lead": 0.15, "tail": 1.6, "lines": [
+ {"who": "narr", "text": "Mochi is still wearing the Mayor's hat. And now she's getting very, very sleepy.", "gap": 0.35},
+ {"who": "mayor", "text": "Uh oh. If she dozes off up there, she'll roll right off the bakery!", "gap": 0.3},
+ {"who": "nana", "text": "We need her down here. Gently!", "gap": 0.3},
+ {"who": "bo", "text": "I know! No kitten can resist yarn!", "gap": 0.35},
+ {"who": "narr", "text": "Bo holds up the tiniest ball of yarn in town.", "gap": 0.3},
+ {"who": "bo", "text": "Here, Mochi, Mochi!", "gap": 0.4},
+ {"who": "narr", "text": "Mochi's eyes go wide... she leaps...", "gap": 0.9},
+ {"who": "narr", "text": "and lands as softly as a feather, right on the town lawn.", "gap": 0.35},
+ {"who": "narr", "text": "She curls up, closes her eyes... and the hat slides off.", "gap": 0.6},
+ {"who": "mayor", "text": "My hat! It came back!", "gap": 0.5},
+ {"who": "narr", "text": "What giant trouble should Mochi cause next? Comment below, and follow for the next Tiny Town crisis!", "gap": 0.2}
+]}

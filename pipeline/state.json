@@ -422,6 +422,13 @@
    "slot": "08:00",
    "post": "6b2f0b3b3b7750b7eac547b6",
    "note": "puzzle question (hens) scheduled ~06:03 IST + story 08:20 6b2f0b4073b72b98a4e61ae1"
+  },
+  {
+   "date": "2026-12-26",
+   "account": "snip_farming",
+   "slot": "08:00",
+   "post": "6b2f0e9d73b72b98a4e7182d",
+   "note": "curiosity (Earth stops spinning) scheduled ~06:17 IST + story 08:20 6b2f0e9d20526577bb91c9d8"
   }
  ],
  "trends": [
@@ -619,6 +626,19 @@
    "film": "pipeline/zach/hole1",
    "buffer_post": "6b2cd1f5a67e7d5caa7c5b23",
    "story": "6b2cd1f6f4651c6202e2db3b"
+  },
+  {
+   "name": "What if the Earth suddenly stopped spinning?",
+   "date": "2026-12-26",
+   "slot": "08:00 snip_farming",
+   "film": "pipeline/zach/spin1",
+   "buffer_post": "6b2f0e9d73b72b98a4e7182d",
+   "story": "6b2f0e9d20526577bb91c9d8",
+   "qa": "PASS all: hook globe spinning + title card at 0 s then slam-stop at 1.55 s; cuts every 2-7 s (globe/plaza/CU/fly-east/ocean morph/day-night/slowdown/CTA); 47.1 s; 1080x1920 h264/aac 30fps; -14.0 LUFS TP -2.7; no silence >1.5 s; glitch scan 0/1412; ~25 check stills + 14 final frames viewed; labels in the top third (out of IG UI), captions clear of faces; narr af_heart / traveler am_michael; facts verified 26 Dec: equator ~1,670 km/h; inertia -> people/air keep moving east; ESRI (Fraczek 2010) oceans to poles + equatorial continent; no rotation -> 1 solar day = 1 year; day lengthens ~2 ms/century (CORDIS). Weakest: CTA is one 8.6 s shot.",
+   "sources": [
+    "https://www.esri.com/news/arcuser/0610/nospin.html",
+    "https://cordis.europa.eu/article/id/120604-trending-science-earths-days-are-getting-longer-by-two-milliseconds-a-century"
+   ]
   }
  ],
  "tinytown": [

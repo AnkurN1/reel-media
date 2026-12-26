@@ -433,6 +433,29 @@ def cues_qhens():
     c += [(L[5], chord(0.12, 2.0, 349.2)), (L[5] + 3.6, bell(0.22, 1175))]
     return c
 
+def cues_spin():
+    import json as _j
+    L = [l["start"] for l in _j.load(open("/home/claude/vo/kspin/timeline.json"))["lines"]]
+    c = [(0.05, whoosh(0.25, 1.4)), (0.1, chord(0.1, 1.6, 293.7)), (1.55, impact(0.9)), (1.6, thump(0.7))]
+    c += [(L[1] - 0.1, whoosh(0.15, 0.5)), (L[1] + 3.1, whoosh(0.15, 0.5)), (L[1] + 3.6, pop(0.25)), (L[2] - 0.1, pop(0.2))]
+    c += [(L[3] - 0.1, whoosh(0.12, 0.4)), (L[3] + 2.3, whoosh(0.5, 2.5)), (L[3] + 2.4, impact(0.5)), (L[3] + 3.4, whoosh(0.35, 2.0))]
+    c += [(L[4] - 0.1, whoosh(0.15, 0.5)), (L[4] + 1.5, shimmer(0.12, 3.0)), (L[4] + 3.6, pop(0.25))]
+    c += [(L[5] - 0.1, whoosh(0.15, 0.5)), (L[5] + 0.3, pop(0.25)), (L[5] + 0.4, bell(0.14, 988))]
+    c += [(L[6] - 0.1, whoosh(0.15, 0.5)), (L[6] + 2.2, pop(0.25)), (L[7] - 0.1, chord(0.12, 2.0, 293.7)), (L[7] + 4.0, bell(0.2, 1175))]
+    return c
+
+def cues_tiny3():
+    import json as _j
+    L = [l["start"] for l in _j.load(open("/home/claude/vo/ktiny3/timeline.json"))["lines"]]
+    LEAP, LAND, CURL, HATS, HATE = L[6] + 1.5, L[7] + 0.25, L[8] + 0.2, L[8] + 2.3, L[9] - 0.05
+    c = [(0.0, pop(0.3)), (0.05, chord(0.1, 1.6, 349.2)), (2.3, whoosh(0.12, 0.4)), (2.7, trombone(0.06)),
+         (L[1] - 0.1, whoosh(0.1, 0.3)), (L[2] - 0.1, whoosh(0.1, 0.3)), (L[3] - 0.1, whoosh(0.12, 0.4)), (L[4] - 0.05, pop(0.25)), (L[4] + 0.1, bell(0.14, 1319)),
+         (L[5] - 0.1, whoosh(0.1, 0.3)), (L[6] - 0.1, whoosh(0.12, 0.4)), (L[6] + 0.1, shimmer(0.12, 1.2)), (LEAP - 0.4, heartbeat(0.3)),
+         (LEAP, whoosh(0.4, 1.4)), (LAND, thump(0.35)), (LAND + 0.05, pop(0.2)), (L[8] - 0.1, whoosh(0.1, 0.3)), (CURL + 1.8, snore(0.1, 1.2)),
+         (HATS, whoosh(0.25, 1.0)), (HATE, pop(0.4)), (HATE + 0.02, bell(0.2, 1175)), (L[9] + 0.1, chord(0.14, 2.0, 523.3)), (L[9] + 0.15, shimmer(0.16, 1.4)),
+         (L[10] - 0.1, whoosh(0.15, 0.5)), (L[10] + 5.6, bell(0.22, 1175))]
+    return c
+
 def cues_tiny2():
     import json as _j
     L = [l["start"] for l in _j.load(open("/home/claude/vo/ktiny2/timeline.json"))["lines"]]
@@ -461,6 +484,8 @@ def cues_odyssey2():
     return c
 
 CONF = {
+    "tiny3": ("/home/claude/vo/ktiny3/vo.wav", "tiny3", cues_tiny3, 0.3),
+    "spin": ("/home/claude/vo/kspin/vo.wav", "spin", cues_spin, 0.28),
     "qhens": ("/home/claude/vo/kqhens/vo.wav", "qhens", cues_qhens, 0.28),
     "ans1225": ("/home/claude/vo/kans1225/vo.wav", "ans1225", cues_ans1225, 0.28),
     "odyssey2": ("/home/claude/vo/kodyssey2/vo.wav", "odyssey2", cues_odyssey2, 0.3),
