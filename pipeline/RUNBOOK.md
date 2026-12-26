@@ -10,20 +10,35 @@ takes ~30 min on 2 workers, so start the earliest slot first.
 - toonkit/toon.js: CAST = per character (keyed by cloth colour: hat, hair, dress, default face). BEATS = face changes by time, keyed by
   the project folder name. Add entries for each new film so faces react to every line; no character may keep one face all film.
 - Check stills for every shot: heads inside frame, hook frame shows a face, signs/boards readable.
-Script shape: Tiny Town 45-60 s (problem -> bigger -> snap -> funny fix -> callback); What-if 55-65 s ("If X, you'd..." -> 3 bigger
+Script shape: In This Town 45-60 s (section below); What-if 55-65 s ("If X, you'd..." -> 3 bigger
 consequences -> "You see," + everyday comparison -> twist); Puzzle 25-30 s; Adventure recap 55-65 s (danger first -> 4 beats -> cliffhanger).
 Keep captions and the comment/follow ending. Fast steady narration.
+
+## >>> snip_farming 19:00 = "IN THIS TOWN" (owner, 26 Dec 2026) - REPLACES TINY TOWN from 27 Dec <<<
+Owner asked for "in this town / in this world" rule-story reels instead of Tiny Town. Do NOT make new Tiny Town episodes.
+Each reel is a standalone story in a new town (or world) with one impossible rule. 45-60 s, our own rules and characters only
+(never copy another creator's story, characters or game look). Cartoon toonkit look.
+Shape: (1) line 1 = "In this town, <rule>." with the rule visible on screen at 0 s; line 2/3 = "... except me." (kid narrator);
+(2) show the rule working on two townsfolk, one small joke each; (3) the town's life under the rule (status, habits);
+(4) the biggest person pushes the rule too far; (5) crisis; the narrator's "weakness" is what solves it; (6) promise + funny
+twist that breaks it again; (7) "What would you ...? Tell me below, and follow for the next town."
+Template: pipeline/zach/town1 (EP1 "Balloon Town": brag -> balloon grows; 27 Dec), VO pipeline/vo/k_town1.json
+(voice "milo" in vo/kvo.py), sound cues_town1 in aud/mixer.py. Fonts/captions as the other reels.
+Story (19:20): hook frame, "NEW TOWN!" / "IN THIS TOWN..." / "WATCH ON OUR PAGE".
+Rule ideas (use each once; record in state.json in_this_town.done): every lie grows your nose a flower; you can only speak in
+questions; yawns freeze time; your shadow does the opposite of you; kindness makes you glow and the power runs on it; whatever you
+draw comes true at noon; everyone gets one rewind a day; the more you complain the smaller you get.
 
 ## Daily schedule (Asia/Kolkata) - 5 reels/day, all in the 3D engine (pipeline/zach, see "3D engine" section)
 | account | 08:00 | 19:00 | 21:00 |
 |---|---|---|---|
-| snip_farming (6b2534cdb77058c0400f9823) | CURIOSITY "what if / facts" reel | TINY TOWN episode | - |
+| snip_farming (6b2534cdb77058c0400f9823) | CURIOSITY "what if / facts" reel | IN THIS TOWN story | - |
 | viral_ai_clash (6b268b21b77058c0402400b3) | PUZZLE QUESTION only | MOVIE RECAP Part N | PUZZLE ANSWER + leaderboard |
 Plus an Instagram STORY 20 min after every reel (pipeline/stories/mkstory.py, hook frame, never the answer).
 
 ## Runs
 1. MORNING RUN (trigger fires ~05:47 IST, right after the usage limit resets): make the day's 4 reels, in this order, scheduling each
-   as soon as it passes QA: (a) puzzle question 08:00, (b) curiosity 08:00, (c) Tiny Town 19:00, (d) recap part 19:00. If an 08:00
+   as soon as it passes QA: (a) puzzle question 08:00, (b) curiosity 08:00, (c) In This Town 19:00, (d) recap part 19:00. If an 08:00
    reel cannot be ready by 08:00, post it with shareNow as soon as it passes (never skip it). Reels for a slot that already has a post
    in Buffer are skipped (check list_posts first; some may have been made the day before).
 2. ANSWER RUN (trigger ~20:03 IST): make the 21:00 answer reel for that morning's puzzle.
@@ -44,8 +59,8 @@ Plus an Instagram STORY 20 min after every reel (pipeline/stories/mkstory.py, ho
   Part 3 = Calypso's island, home to Ithaca as a beggar, the dog Argos, Penelope's bow test, arrow through 12 axes, reunion (kid-safe: suitors
   flee, no killing). Then pick the next public-domain adventure (Treasure Island, Journey to the Centre of the Earth, Around the World in 80 Days,
   Sinbad...). Each part 40-60 s, ends "Follow so you don't miss Part N+1". Engine project: pipeline/zach/ody1 (copy and extend).
-- Tiny Town (snip 19:00): EP1 posted 24 Dec (Mochi sat on the town hall -> yarn -> bakery); EP2 25 Dec (sneeze -> Mayor's hat lands on Mochi; project pipeline/zach/tiny2); EP3 26 Dec (sleepy Mochi lured down with yarn, hat slides back to the Mayor; pipeline/zach/tiny3 = latest template). Next EPs: new giant-thing crisis each day
-  (Mochi sneezes, a giant ice-cream drip, a bouncing ball...), same cast Mayor Pip / Nana Dot / kid Bo / Mochi. Project: pipeline/zach/tiny1.
+- Tiny Town (RETIRED after EP3, 26 Dec; replaced by In This Town): EP1 posted 24 Dec (Mochi sat on the town hall -> yarn -> bakery); EP2 25 Dec (sneeze -> Mayor's hat lands on Mochi; project pipeline/zach/tiny2); EP3 26 Dec (sleepy Mochi lured down with yarn, hat slides back to the Mayor; pipeline/zach/tiny3 = latest template). 
+- In This Town (snip 19:00): EP1 Balloon Town 27 Dec. Next: a new town and rule each day.
 - Curiosity (snip 08:00): "what if" / surprising facts explained in 3D, 30-50 s, hook question on frame 0, verified facts only, CTA
   "would you...? comment / send / follow". Done: hole through the Earth (25 Dec, zach/hole1), Earth stops spinning (26 Dec, zach/spin1 = globe + plaza template).
 - Puzzle: question 08:00 + answer 21:00 the same day. Never reuse a puzzle in state.json viral_puzzles_done.

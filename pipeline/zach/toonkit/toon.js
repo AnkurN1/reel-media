@@ -50,7 +50,8 @@ function face(g, R, st, turn) {
   }
   stroke(g, () => { g.moveTo(fx + turn * R * 0.1, ey + R * 0.14); g.quadraticCurveTo(fx + turn * R * 0.1 + R * 0.1 * (turn < 0 ? -1 : 1), ey + R * 0.27, fx + turn * R * 0.1 - R * 0.02, ey + R * 0.29); }, 6);
   const my = R * 0.5;
-  if (e === 'wow') oval(g, fx, my + R * 0.04, R * 0.14, R * 0.18, '#7a2338', 7);
+  if (st.talk > 0.1) oval(g, fx, my + R * 0.05, R * (0.17 + st.talk * 0.04), R * (0.05 + st.talk * 0.18), '#7a2338', 7);
+  else if (e === 'wow') oval(g, fx, my + R * 0.04, R * 0.14, R * 0.18, '#7a2338', 7);
   else if (e === 'stern') stroke(g, () => { g.moveTo(fx - R * 0.18, my + R * 0.04); g.quadraticCurveTo(fx, my - R * 0.06, fx + R * 0.18, my + R * 0.04); }, 8);
   else if (e === 'sad') stroke(g, () => { g.moveTo(fx - R * 0.14, my + R * 0.08); g.quadraticCurveTo(fx, my - R * 0.06, fx + R * 0.14, my + R * 0.08); }, 8);
   else {
@@ -74,6 +75,7 @@ function head(g, x, y, R, st, turn, back, tilt) {
     shape(g, () => { g.moveTo(-R * 1.01, -R * 0.18); g.bezierCurveTo(-R * 1.08, -R * 1.02, -R * 0.45, -R * 1.2, turn * R * 0.2, -R * 1.14); g.bezierCurveTo(R * 0.75, -R * 1.2, R * 1.1, -R * 0.85, R * 1.01, -R * 0.18); g.bezierCurveTo(R * 0.8, -R * 0.55, R * 0.55, -R * 0.66, R * 0.2 + turn * R * 0.3, -R * 0.52); g.bezierCurveTo(-R * 0.05, -R * 0.82, -R * 0.55, -R * 0.56, -R * 1.01, -R * 0.18); }, hair);
   }
   if (st.hat === 'top') { shape(g, () => g.roundRect(-R * 0.55, -R * 2.02, R * 1.1, R * 1.05, 14), '#2b2b34'); g.fillStyle = '#e0b040'; g.fillRect(-R * 0.54, -R * 1.22, R * 1.08, R * 0.16); oval(g, 0, -R * 0.99, R * 0.9, R * 0.15, '#2b2b34'); }
+  if (st.hat === 'chef') { for (const [x, y, r] of [[-0.45, -1.5, 0.42], [0.45, -1.5, 0.42], [0, -1.72, 0.52]]) oval(g, x * R, y * R, r * R, r * R, '#ffffff'); shape(g, () => g.roundRect(-R * 0.62, -R * 1.42, R * 1.24, R * 0.55, 10), '#ffffff'); }
   if (st.hat === 'cap') { shape(g, () => { g.arc(0, -R * 0.68, R * 0.88, Math.PI, 0); }, st.capColor); oval(g, turn * R * 0.9 + R * 0.25, -R * 0.66, R * 0.68, R * 0.14, st.capColor); }
   if (st.hat === 'straw') { shape(g, () => g.arc(0, -R * 0.78, R * 0.7, Math.PI, 0), '#f0c85a'); oval(g, 0, -R * 0.74, R * 1.42, R * 0.23, '#f0c85a'); g.fillStyle = '#b5452f'; g.fillRect(-R * 0.69, -R * 1.02, R * 1.38, R * 0.15); }
   if (st.hat === 'crown') shape(g, () => { const y0 = -R * 0.88; g.moveTo(-R * 0.62, y0); g.lineTo(-R * 0.68, y0 - R * 0.55); g.lineTo(-R * 0.3, y0 - R * 0.25); g.lineTo(0, y0 - R * 0.66); g.lineTo(R * 0.3, y0 - R * 0.25); g.lineTo(R * 0.68, y0 - R * 0.55); g.lineTo(R * 0.62, y0); }, '#f4c430');
@@ -132,6 +134,9 @@ export const CAST = {
   '6a2a8a': { expr: 'stern' },
   '2a6a9a': { long: true, hat: 'crown', dress: true, expr: 'happy' },      // Penelope
   '7a6a58': { expr: 'stern' },                                             // beggar
+  '2f9fd0': { hat: 'cap', capColor: '#f0a020', expr: 'happy' },           // Milo (In This Town)
+  'f0ede4': { hat: 'chef', expr: 'happy' },                                // baker
+  'c4558a': { long: true, dress: true, expr: 'happy' },
   '3aa08a': { long: true, dress: true, expr: 'happy' },                    // Calypso
 };
 
@@ -145,7 +150,11 @@ export function styleFor(opts, extra = {}) {
 const M = '2f4f8a', N = '8a5fc0', B = '2fae6a', O = 'a8322a', CA = '3aa08a', P = '2a6a9a', BG = '7a6a58', S1 = '3f6f9a', S2 = '4f7f5a', S3 = 'c9a040';
 const all = (keys, e) => Object.fromEntries(keys.map(k => [k, e]));
 const TOWN = [M, N, B], SUIT = [S1, S2, S3];
+const MI = '2f9fd0', BK = 'f0ede4', EX = ['3f6f9a', '4f7f5a', 'c9a040', 'c4558a'], FOLK = [BK, N, ...EX];
 export const BEATS = {
+  town1: [[0, { [MI]: 'happy', [M]: 'happy', ...all(FOLK, 'joy') }], [3.1, { [MI]: 'sad' }], [9.8, { [MI]: 'wow', [BK]: 'joy' }], [13.4, { [MI]: 'happy', [N]: 'joy' }],
+    [16.3, all(FOLK, 'joy')], [19.5, { [MI]: 'sad' }], [23.2, { [MI]: 'wow', [M]: 'joy' }], [28.6, { [M]: 'wow', ...all(FOLK, 'wow') }], [33.5, { [MI]: 'stern' }],
+    [37, { [MI]: 'joy', [M]: 'joy', ...all(FOLK, 'joy') }], [39.3, { [M]: 'sad', [MI]: 'happy' }], [43.3, { [M]: 'joy' }], [45.4, { [MI]: 'stern', [M]: 'wow', ...all(FOLK, 'wow') }], [47.2, { [MI]: 'joy' }]],
   tiny3: [[0, { [M]: 'wow', [N]: 'happy', [B]: 'happy' }], [5, all(TOWN, 'wow')], [9.4, { [N]: 'sad' }], [11.6, { [B]: 'joy', [N]: 'happy' }],
     [13.9, { [B]: 'happy', [M]: 'happy' }], [16.7, { [B]: 'joy' }], [18.4, all(TOWN, 'wow')], [23.4, all(TOWN, 'joy')], [26.8, { [M]: 'wow' }],
     [28.7, { [M]: 'joy' }], [30.5, all(TOWN, 'happy')], [33, all(TOWN, 'joy')]],
@@ -191,6 +200,7 @@ export function applyToon(scene, camera, t, proj) {
     if (!vis) continue;
     const key = hex(opts.cloth, '').slice(1), st = styleFor(opts, CAST[key]);
     st.expr = exprAt(proj, key, t) || st.expr;
+    st.talk = h.mouthV || 0;
     st.lid = lidAt(parseInt(key || '1', 16), t);
     draw(c, h, st, camera);
   }

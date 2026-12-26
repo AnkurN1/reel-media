@@ -12,7 +12,7 @@ def sub(path, old, new):
     s = open(path).read(); assert old in s, (path, old[:60]); open(path, 'w').write(s.replace(old, new, 1))
 
 sub(f'{out}/src/human.js', "  H.setMouth(0);\n  return human;",
-    "  H.setMouth(0);\n  root.traverse(o => { if (o.isMesh) o.userData.body = true; });\n  (globalThis.__humans ||= []).push({ h: human, opts });\n  return human;")
+    "  H.setMouth(0);\n  human.setMouth = v => { human.mouthV = v; };\n  root.traverse(o => { if (o.isMesh) o.userData.body = true; });\n  (globalThis.__humans ||= []).push({ h: human, opts });\n  return human;")
 m = f'{out}/src/main.js'
 sub(m, "import { SHOTS,", "import { applyToon, addClouds, neededBack, dolly } from './toon.js';\nimport { SHOTS,")
 sub(m, "composer.addPass(renderPass);\ncomposer.addPass(bokeh);", open(f'{kit}/post.js').read())

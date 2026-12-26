@@ -729,5 +729,17 @@
    }
   ],
   "status": "THE ODYSSEY complete (3 parts). Next: a new public-domain adventure Part 1 (pick from Treasure Island / Journey to the Centre of the Earth / Around the World in 80 Days / Sinbad; check Part 3 comments for votes)."
+ },
+ "in_this_town": {
+  "from": "2026-12-27",
+  "replaces": "tinytown",
+  "done": [
+   {
+    "ep": 1,
+    "date": "2026-12-27",
+    "rule": "bragging inflates your balloon",
+    "project": "pipeline/zach/town1"
+   }
+  ]
  }
 }

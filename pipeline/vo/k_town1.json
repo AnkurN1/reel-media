@@ -1,0 +1,23 @@
+{"lead": 0.1, "tail": 1.4, "lines": [
+ {"who": "milo", "text": "In this town, every time you brag, your balloon gets bigger.", "gap": 0.2},
+ {"who": "milo", "text": "Everybody floats. Except me.", "gap": 0.3},
+ {"who": "milo", "text": "My name is Milo, and my balloon has never even left the ground.", "gap": 0.3},
+ {"who": "milo", "text": "On Monday, the baker yelled,", "gap": 0.1},
+ {"who": "guard", "text": "My bread is the best on Earth!", "gap": 0.2},
+ {"who": "milo", "text": "Up he went.", "gap": 0.35},
+ {"who": "milo", "text": "Then Nana Dot said,", "gap": 0.1},
+ {"who": "nana", "text": "I knit faster than anyone alive!", "gap": 0.2},
+ {"who": "milo", "text": "Up she went.", "gap": 0.35},
+ {"who": "milo", "text": "Here, the higher you float, the more important you are. So they all laughed at the only kid still walking.", "gap": 0.3},
+ {"who": "milo", "text": "Then the mayor marched out and shouted,", "gap": 0.1},
+ {"who": "mayor", "text": "I am the greatest mayor in the history of mayors!", "gap": 0.2},
+ {"who": "milo", "text": "His balloon grew bigger than the town hall.", "gap": 0.45},
+ {"who": "milo", "text": "And that is when the wind came.", "gap": 0.35},
+ {"who": "milo", "text": "Everyone started blowing away, and nobody up there could reach the ground.", "gap": 0.3},
+ {"who": "milo", "text": "But I was already on it.", "gap": 0.3},
+ {"who": "milo", "text": "I caught their strings, tied them to the big lamp post, and pulled them home, one by one.", "gap": 0.45},
+ {"who": "mayor", "text": "Milo, you saved us. I promise I will never brag again.", "gap": 0.3},
+ {"who": "mayor", "text": "In fact, I am the most humble mayor ever!", "gap": 0.5},
+ {"who": "milo", "text": "Oh no.", "gap": 0.6},
+ {"who": "milo", "text": "What would make your balloon explode? Tell me below, and follow for the next town.", "gap": 0.2}
+]}

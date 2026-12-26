@@ -470,6 +470,19 @@ def cues_odyssey3():
           (L[11] - 0.1, chord(0.14, 2.6, 293.7)), (L[11] + 0.1, bell(0.2, 1175))]
     return c
 
+def cues_town1():
+    import json as _j
+    L = [l["start"] for l in _j.load(open("/home/claude/vo/ktown1/timeline.json"))["lines"]]
+    c = [(0.0, pop(0.3)), (0.05, chord(0.1, 1.6, 392.0)), (L[1] - 0.1, whoosh(0.14, 0.6)), (L[2] - 0.1, whoosh(0.08, 0.3)), (L[2] + 2.6, trombone(0.06)),
+         (L[4] - 0.1, whoosh(0.08, 0.3)), (L[4] + 0.2, shimmer(0.14, 0.8)), (L[4] + 0.25, pop(0.3)), (L[5] - 0.05, whoosh(0.3, 1.2)),
+         (L[7] + 0.2, shimmer(0.14, 0.8)), (L[7] + 0.25, pop(0.3)), (L[8] - 0.05, whoosh(0.3, 1.2)), (L[9] - 0.1, whoosh(0.1, 0.4)), (L[9] + 3.4, trombone(0.07)),
+         (L[10] - 0.1, whoosh(0.1, 0.3)), (L[11] + 0.3, pop(0.35)), (L[12] + 0.2, pop(0.5)), (L[12] + 0.25, chord(0.14, 1.6, 261.6)), (L[12] + 0.5, whoosh(0.35, 1.6)),
+         (L[13] + 0.6, whoosh(0.5, 2.0)), (L[14] + 0.3, whoosh(0.3, 1.6)), (L[14] + 2.0, whoosh(0.25, 1.4)), (L[15], heartbeat(0.3)), (L[16] - 0.1, whoosh(0.2, 0.6))]
+    c += [(L[16] + 2.3 + i * 0.35, pop(0.18)) for i in range(7)]
+    c += [(L[17] - 1.0, chord(0.14, 2.2, 523.3)), (L[17] - 0.9, shimmer(0.14, 1.4)), (L[18] + 1.2, shimmer(0.14, 0.8)), (L[18] + 1.25, pop(0.45)),
+          (L[19] - 0.1, whoosh(0.35, 1.8)), (L[19] + 0.1, trombone(0.12)), (L[20] - 0.1, whoosh(0.1, 0.4)), (L[20] + 3.4, bell(0.2, 1175))]
+    return c
+
 def cues_tiny2():
     import json as _j
     L = [l["start"] for l in _j.load(open("/home/claude/vo/ktiny2/timeline.json"))["lines"]]
@@ -498,6 +511,7 @@ def cues_odyssey2():
     return c
 
 CONF = {
+    "town1": ("/home/claude/vo/ktown1/vo.wav", "town1", cues_town1, 0.3),
     "odyssey3": ("/home/claude/vo/kodyssey3/vo.wav", "odyssey3", cues_odyssey3, 0.3),
     "tiny3": ("/home/claude/vo/ktiny3/vo.wav", "tiny3", cues_tiny3, 0.3),
     "spin": ("/home/claude/vo/kspin/vo.wav", "spin", cues_spin, 0.28),

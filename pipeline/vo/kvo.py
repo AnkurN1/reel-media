@@ -14,6 +14,7 @@ from kokoro_onnx import Kokoro
 SR, FPS = 48000, 30
 # the locked cast: voice, kokoro speed, pitch shift (1 = none)
 CAST = {
+    "milo":     ("am_puck",    1.12, 1.0),  # In This Town: the kid narrator
     "narr":     ("af_heart",  1.0, 1.0),   # warm storyteller (Kokoro's top-graded voice)
     "general":  ("am_michael", 0.95, 1.0),  # bear general: natural male voice, warmed with EQ (no pitch shift)
     "puppy":    ("af_bella",  1.05, 1.0),  # small bright puppy (light lift only)
