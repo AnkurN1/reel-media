@@ -46,7 +46,7 @@ function prepass(scene, cam, focus) {
   renderer.setRenderTarget(null); renderer.toneMapping = tm;
   for (const [o, m, v] of saved) { o.material = m; o.visible = v; }
   let f = focus;
-  if (!f) { const ds = (globalThis.__humans || []).map(({ h }) => { let p = h.root; while (p && p !== scene) p = p.parent; if (!p) return null; const v = h.j.head.getWorldPosition(new THREE.Vector3()).project(cam); return (Math.abs(v.x) < 1 && Math.abs(v.y) < 1 && v.z < 1) ? h.j.head.getWorldPosition(new THREE.Vector3()).distanceTo(cam.position) : null; }).filter(x => x != null).sort((a, b) => a - b); f = ds.length ? ds[0] : 9; }
+  if (!f) { const ds = (globalThis.__humans || []).map(({ h }) => { let p = h.root; while (p && p !== scene) p = p.parent; if (!p) return null; const v = h.j.head.getWorldPosition(new THREE.Vector3()).project(cam); return (Math.abs(v.x) < 1 && Math.abs(v.y) < 1 && v.z < 1) ? h.j.head.getWorldPosition(new THREE.Vector3()).distanceTo(cam.position) : null; }).filter(x => x != null).sort((a, b) => a - b); f = ds.length ? ds[0] : 9; lens.enabled = ds.length > 0; } else lens.enabled = true;
   for (const p of [ink, lens]) { p.uniforms.tD.value = nrt.depthTexture; p.uniforms.near.value = cam.near; p.uniforms.far.value = cam.far; }
   ink.uniforms.tN.value = nrt.texture; lens.uniforms.focus.value = f;
 }

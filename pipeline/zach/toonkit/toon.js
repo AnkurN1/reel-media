@@ -1,14 +1,14 @@
 // toonkit: flat 2D cartoon characters (our own design) drawn on camera-facing cards, driven by the
 // existing 3D skeleton, plus painted clouds. Style study: mromidev/claude-animated-shorts (MIT).
 import * as THREE from 'three';
-const INK = '#2a1a2e', PX = 300, X0 = -1.2, X1 = 1.2, Y0 = -0.15, Y1 = 2.75;
+const INK = '#2a1a2e', PX = 300, TS = 0.8, X0 = -2.2, X1 = 2.2, Y0 = -1.0, Y1 = 3.2;   // joints in PX units, texture at PX*TS
 const hex = (c, d) => c == null ? d : '#' + new THREE.Color(c).getHexString();
 const dim = (c, k) => '#' + new THREE.Color(c).multiplyScalar(k).getHexString();
 const cards = new Map();
 const tmp = new THREE.Vector3();
 
 function makeCard(scene) {
-  const cv = document.createElement('canvas'); cv.width = (X1 - X0) * PX; cv.height = (Y1 - Y0) * PX;
+  const cv = document.createElement('canvas'); cv.width = (X1 - X0) * PX * TS; cv.height = (Y1 - Y0) * PX * TS;
   const tex = new THREE.CanvasTexture(cv); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 4;
   const geo = new THREE.PlaneGeometry(X1 - X0, Y1 - Y0); geo.translate((X0 + X1) / 2, (Y0 + Y1) / 2, 0);
   // brightened so it survives the ACES tone map of the output pass
@@ -35,11 +35,15 @@ function face(g, R, st, turn) {
   const fx = turn * R * 0.42, ex = R * 0.36, ey = -R * 0.02, e = st.expr || 'happy';
   for (const s of [-1, 1]) {
     const x = fx + s * ex * (1 - Math.abs(turn) * 0.18), big = e === 'wow' ? 1.18 : 1;
-    if (e === 'joy') stroke(g, () => g.arc(x, ey + R * 0.06, R * 0.15, Math.PI * 1.12, Math.PI * 1.88), 11);
+    if (e === 'shut') stroke(g, () => g.arc(x, ey - R * 0.04, R * 0.15, Math.PI * 0.12, Math.PI * 0.88), 11);
+    else if (st.lid > 0.85 && e !== 'joy') stroke(g, () => { g.moveTo(x - R * 0.16, ey + R * 0.04); g.lineTo(x + R * 0.16, ey + R * 0.04); }, 11);
+    else if (e === 'joy') stroke(g, () => g.arc(x, ey + R * 0.06, R * 0.15, Math.PI * 1.12, Math.PI * 1.88), 11);
     else {
+      g.save(); g.translate(x, ey); g.scale(1, 1 - (st.lid || 0)); g.translate(-x, -ey);
       oval(g, x, ey, R * 0.19 * big, R * 0.23 * big, '#ffffff', 6);
       g.beginPath(); g.arc(x + turn * R * 0.07, ey + R * 0.02, R * (e === 'wow' ? 0.075 : 0.105), 0, 7); g.fillStyle = INK; g.fill();
       g.beginPath(); g.arc(x + turn * R * 0.07 - R * 0.035, ey - R * 0.03, R * 0.033, 0, 7); g.fillStyle = '#fff'; g.fill();
+      g.restore();
     }
     const lift = e === 'wow' ? 0.14 : 0, slant = e === 'stern' ? s * -0.09 : e === 'sad' ? s * 0.09 : 0;
     stroke(g, () => { g.moveTo(x - R * 0.16, ey - R * (0.34 + lift - slant)); g.quadraticCurveTo(x, ey - R * (0.42 + lift), x + R * 0.16, ey - R * (0.34 + lift + slant)); }, 11, st.brow || INK);
@@ -58,7 +62,7 @@ function face(g, R, st, turn) {
 function head(g, x, y, R, st, turn, back, tilt) {
   g.save(); g.translate(x, y); g.rotate(tilt);
   const hair = st.hair, skin = st.skin;
-  if (st.long) shape(g, () => { g.moveTo(-R * 1.05, -R * 0.3); g.quadraticCurveTo(-R * 1.35, R * 1.5, -R * 0.6, R * 1.6); g.lineTo(R * 0.6, R * 1.6); g.quadraticCurveTo(R * 1.35, R * 1.5, R * 1.05, -R * 0.3); g.arc(0, -R * 0.3, R * 1.05, 0, Math.PI, true); }, hair);
+  if (st.long) for (const s of [-1, 1]) shape(g, () => { g.moveTo(s * R * 0.7, -R * 0.7); g.bezierCurveTo(s * R * 1.35, -R * 0.4, s * R * 1.15, R * 0.8, s * R * 1.45, R * 1.45); g.bezierCurveTo(s * R * 1.05, R * 1.65, s * R * 0.75, R * 1.35, s * R * 0.72, R * 0.4); }, hair);
   if (st.bun) oval(g, -turn * R * 0.4, -R * 1.12, R * 0.38, R * 0.34, hair);
   for (const s of [-1, 1]) oval(g, s * R * 0.98 - turn * R * 0.15, R * 0.06, R * 0.17, R * 0.22, skin, 7);
   // head: soft rounded square, a little wider at the cheeks
@@ -84,15 +88,20 @@ function draw(c, h, st, cam) {
   const fwd = new THREE.Vector3(0, 0, 1).applyQuaternion(root.getWorldQuaternion(new THREE.Quaternion())); fwd.y = 0; fwd.normalize();
   const turn = THREE.MathUtils.clamp(fwd.dot(right), -1, 1) * 0.7, back = fwd.dot(toCam) < -0.25;
   const J = (n, dy = 0) => { const p = h.j[n].getWorldPosition(new THREE.Vector3()).sub(base).divideScalar(S); return [(p.dot(right) - X0) * PX, (Y1 - p.y - dy) * PX]; };
-  g.clearRect(0, 0, c.cv.width, c.cv.height);
-  const hipL = J('lHip'), hipR = J('rHip'), shL = J('lSh'), shR = J('rSh'), nk = J('neck');
+  g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, c.cv.width, c.cv.height); g.setTransform(TS, 0, 0, TS, 0, 0);
+  const mid = (a, b) => [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
+  const O = mid(J('lHip'), J('rHip')), T = mid(J('lSh'), J('rSh'));
+  const th = Math.atan2(T[0] - O[0], O[1] - T[1]), co = Math.cos(-th), si = Math.sin(-th);
+  g.translate(O[0], O[1]); g.rotate(th); g.translate(-O[0], -O[1]);
+  const Ju = (n) => { const p = J(n), x = p[0] - O[0], y = p[1] - O[1]; return [O[0] + x * co - y * si, O[1] + x * si + y * co]; };
+  const hipL = Ju('lHip'), hipR = Ju('rHip'), shL = Ju('lSh'), shR = Ju('rSh'), nk = Ju('neck');
   const spread = (a, b, m) => { const mx = (a[0] + b[0]) / 2; const half = Math.max(m, Math.abs(a[0] - b[0]) / 2); const s = a[0] < b[0] ? -1 : 1; return [[mx + s * half, a[1]], [mx - s * half, b[1]]]; };
   const [sl, sr] = spread(shL, shR, 46), [hl, hr] = spread(hipL, hipR, 34);
-  const legs = [[hl, J('lKn'), J('lAn')], [hr, J('rKn'), J('rAn')]];
+  const legs = [[hl, Ju('lKn'), Ju('lAn')], [hr, Ju('rKn'), Ju('rAn')]];
   for (const L of legs) { limb(g, L, 40, st.pants); oval(g, L[2][0] + turn * 34, L[2][1] + 14, 44, 25, st.shoe, 8); }
   const armCol = st.sleeve || st.skin;
   const arm = (a, el, wr) => { limb(g, [a, el, wr], 34, armCol); limb(g, [a, [(a[0] * 1.4 + el[0] * 0.6) / 2, (a[1] * 1.4 + el[1] * 0.6) / 2]], 44, st.cloth); oval(g, wr[0], wr[1], 25, 25, st.skin, 7); };
-  const L = [sl, J('lEl'), J('lWr')], R2 = [sr, J('rEl'), J('rWr')];
+  const L = [sl, Ju('lEl'), Ju('lWr')], R2 = [sr, Ju('rEl'), Ju('rWr')];
   const behind = turn > 0.25 ? L : turn < -0.25 ? R2 : null;
   if (behind) arm(...behind);
   const hy = (hl[1] + hr[1]) / 2, sy = (sl[1] + sr[1]) / 2, w = a => a[0];
@@ -100,14 +109,15 @@ function draw(c, h, st, cam) {
   const hem = hy + (st.dress ? 190 : 62);
   const torso = () => { g.moveTo(a[0] - 4, sy + 6); g.quadraticCurveTo((a[0] + b[0]) / 2, sy - 62, b[0] + 4, sy + 6); g.quadraticCurveTo(b[0] + 8, hy - 60, e[0] + (st.dress ? 78 : 40), hem); g.quadraticCurveTo((d[0] + e[0]) / 2, hem + 30, d[0] - (st.dress ? 78 : 40), hem); g.quadraticCurveTo(a[0] - 8, hy - 60, a[0] - 4, sy + 6); };
   shape(g, torso, st.cloth, 9);
-  g.save(); g.beginPath(); torso(); g.clip(); g.fillStyle = 'rgba(30,10,70,0.22)'; g.fillRect((a[0] + b[0]) / 2 + 30 - turn * 40, 0, 400, c.cv.height); g.restore();
+  g.save(); g.beginPath(); torso(); g.clip(); g.fillStyle = 'rgba(30,10,70,0.22)'; g.fillRect((a[0] + b[0]) / 2 + 30 - turn * 40, sy - 200, 400, 700); g.restore();
   limb(g, [[d[0] - 14, hy - 8], [e[0] + 14, hy - 8]], 20, st.belt);
   for (const A of [L, R2]) if (A !== behind) arm(...A);
-  const R = 72, hj = J('head');
+  const R = 72, hj = Ju('head');
   const tilt = Math.atan2(hj[0] - nk[0], Math.max(20, nk[1] - hj[1])) * 0.6;
   head(g, hj[0], nk[1] - R * 0.82, R, st, turn, back, tilt);
   c.tex.needsUpdate = true;
-  c.mesh.position.copy(base); c.mesh.rotation.y = Math.atan2(toCam.x, toCam.z); c.mesh.scale.setScalar(S);
+  c.mesh.position.copy(base); c.mesh.position.y += 0.34 * S * Math.abs(Math.sin(th));   // lying figures sit on the ground, not in it
+  c.mesh.position.addScaledVector(toCam, 0.05 * Math.abs(Math.sin(th))); c.mesh.rotation.y = Math.atan2(toCam.x, toCam.z); c.mesh.scale.setScalar(S);
   c.blob.position.set(base.x, base.y + 0.015, base.z); c.blob.scale.set(S, S * 0.55, 1);
 }
 
@@ -122,6 +132,7 @@ export const CAST = {
   '6a2a8a': { expr: 'stern' },
   '2a6a9a': { long: true, hat: 'crown', dress: true, expr: 'happy' },      // Penelope
   '7a6a58': { expr: 'stern' },                                             // beggar
+  '3aa08a': { long: true, dress: true, expr: 'happy' },                    // Calypso
 };
 
 export function styleFor(opts, extra = {}) {
@@ -130,26 +141,46 @@ export function styleFor(opts, extra = {}) {
     sleeve: opts.limbSkin === false ? cloth : null, pants: opts.limbSkin === false ? dim(cloth, 0.55) : skin, shoe: '#6b4530', ...extra };
 }
 
-// close-ups were framed for small mannequin heads: dolly back so a cartoon head stays under ~30 % of the height
-function reframe(scene, camera) {
-  camera.updateMatrixWorld(true);
+// who feels what, and from when (seconds); keyed by project then cloth colour
+const M = '2f4f8a', N = '8a5fc0', B = '2fae6a', O = 'a8322a', CA = '3aa08a', P = '2a6a9a', BG = '7a6a58', S1 = '3f6f9a', S2 = '4f7f5a', S3 = 'c9a040';
+const all = (keys, e) => Object.fromEntries(keys.map(k => [k, e]));
+const TOWN = [M, N, B], SUIT = [S1, S2, S3];
+export const BEATS = {
+  tiny3: [[0, { [M]: 'wow', [N]: 'happy', [B]: 'happy' }], [5, all(TOWN, 'wow')], [9.4, { [N]: 'sad' }], [11.6, { [B]: 'joy', [N]: 'happy' }],
+    [13.9, { [B]: 'happy', [M]: 'happy' }], [16.7, { [B]: 'joy' }], [18.4, all(TOWN, 'wow')], [23.4, all(TOWN, 'joy')], [26.8, { [M]: 'wow' }],
+    [28.7, { [M]: 'joy' }], [30.5, all(TOWN, 'happy')], [33, all(TOWN, 'joy')]],
+  ody3: [[0, { [O]: 'shut', [CA]: 'happy', [P]: 'sad', [BG]: 'stern', ...all(SUIT, 'stern') }], [3, { [O]: 'sad' }], [8.4, { [CA]: 'sad' }], [11.6, { [O]: 'joy', [CA]: 'happy' }],
+    [15, { [O]: 'happy' }], [18.8, all(SUIT, 'joy')], [23.7, { [O]: 'wow' }], [30.4, all(SUIT, 'happy')], [36.7, all(SUIT, 'wow')], [38, all(SUIT, 'sad')],
+    [39.5, { [BG]: 'happy', [O]: 'stern' }], [42.4, all(SUIT, 'wow')], [43.6, { [O]: 'joy', [P]: 'wow' }], [45.1, { [P]: 'joy' }], [50, { [O]: 'joy', [P]: 'joy' }]],
+};
+function exprAt(proj, key, t) { let e; for (const [at, map] of BEATS[proj] || []) if (at <= t && map[key]) e = map[key]; return e; }
+function lidAt(seed, t) { const P = 2.1 + (seed % 17) / 17 * 1.4, u = (t + (seed % 101) / 37) % P; return u < 0.17 ? Math.sin(u / 0.17 * Math.PI) : 0; }
+
+// how far a camera must move back so no cartoon head is taller than ~27 % of the frame (close-ups were framed for mannequins)
+export function neededBack(scene, camera) {
+  scene.updateMatrixWorld(true); camera.updateMatrixWorld(true);
   let back = 0;
   const k = 2 * Math.tan(THREE.MathUtils.degToRad(camera.fov) / 2);
   for (const { h } of (globalThis.__humans || [])) {
-    let p = h.root; while (p && p !== scene) p = p.parent;
-    if (!p) continue;
+    let p = h.root, vis = true; while (p && p !== scene) { vis = vis && p.visible; p = p.parent; }
+    if (!p || !vis) continue;
     const w = h.j.head.getWorldPosition(new THREE.Vector3()), v = w.clone().project(camera);
-    if (Math.abs(v.x) > 0.9 || Math.abs(v.y) > 0.9 || v.z > 1) continue;
-    const d = -w.clone().applyMatrix4(camera.matrixWorldInverse).z, size = 0.5 * h.root.scale.x;
-    back = Math.max(back, size / (0.27 * k) - d);
+    if (Math.abs(v.x) > 0.75 || Math.abs(v.y) > 1.02 || v.z > 1) continue;
+    const d = -w.clone().applyMatrix4(camera.matrixWorldInverse).z;
+    back = Math.max(back, 0.5 * h.root.scale.x / (0.27 * k) - d);
   }
-  if (back > 0) camera.position.addScaledVector(camera.getWorldDirection(new THREE.Vector3()), -back);
+  return back;
+}
+// dolly: fixed pull-back for the shot plus a slow push-in over its length
+export function dolly(camera, back, p, focus) {
+  const q = Math.min(1, Math.max(0, p)), push = Math.min(focus || 6, 9) * 0.055 * q * q * (3 - 2 * q);
+  camera.position.addScaledVector(camera.getWorldDirection(new THREE.Vector3()), push - back);
   camera.updateMatrixWorld(true);
 }
 
-export function applyToon(scene, camera) {
+export function applyToon(scene, camera, t, proj) {
   scene.updateMatrixWorld(true);
-  reframe(scene, camera);
+  paintGround(scene);
   for (const { h, opts } of (globalThis.__humans || [])) {
     let p = h.root; while (p && p !== scene) p = p.parent;
     if (!p) continue;
@@ -157,8 +188,30 @@ export function applyToon(scene, camera) {
     if (!c) { c = makeCard(scene); cards.set(h, c); h.root.traverse(o => { if (o.isMesh && o.userData.body) o.visible = false; }); h.j.head.traverse(o => { if (o.isMesh) o.visible = false; }); }
     let vis = true; for (let q = h.root; q; q = q.parent) vis = vis && q.visible;
     c.mesh.visible = c.blob.visible = vis;
-    if (vis) draw(c, h, styleFor(opts, CAST[hex(opts.cloth, '').slice(1)]), camera);
+    if (!vis) continue;
+    const key = hex(opts.cloth, '').slice(1), st = styleFor(opts, CAST[key]);
+    st.expr = exprAt(proj, key, t) || st.expr;
+    st.lid = lidAt(parseInt(key || '1', 16), t);
+    draw(c, h, st, camera);
   }
+}
+
+// brush mottling so big ground planes are not flat colour
+let mottle;
+function paintGround(scene) {
+  if (scene.userData.painted) return; scene.userData.painted = true;
+  if (!mottle) {
+    const cv = document.createElement('canvas'); cv.width = cv.height = 512; const g = cv.getContext('2d');
+    g.fillStyle = '#fff'; g.fillRect(0, 0, 512, 512);
+    let s = 7; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+    for (let i = 0; i < 700; i++) { const x = r() * 512, y = r() * 512, v = 205 + Math.floor(r() * 45); g.fillStyle = `rgba(${v},${v},${v - 6},0.55)`; for (const [ox, oy] of [[0, 0], [512, 0], [-512, 0], [0, 512], [0, -512]]) { g.beginPath(); g.ellipse(x + ox, y + oy, 6 + r() * 20, 3 + r() * 9, r() * 3, 0, 7); g.fill(); } }
+    mottle = new THREE.CanvasTexture(cv); mottle.colorSpace = THREE.SRGBColorSpace; mottle.wrapS = mottle.wrapT = THREE.RepeatWrapping; mottle.repeat.set(4, 4); mottle.anisotropy = 4;
+  }
+  scene.traverse(o => {
+    const m = o.material, q = o.geometry && o.geometry.parameters;
+    if (!o.isMesh || !q || !m || m.map || !m.isMeshStandardMaterial) return;
+    if ((q.radius >= 3 && o.geometry.type === 'CircleGeometry') || (q.width >= 6 && q.height >= 6 && o.geometry.type === 'PlaneGeometry')) { m.map = mottle; m.needsUpdate = true; }
+  });
 }
 
 // flat painted clouds on the sky (never inked)
@@ -169,9 +222,9 @@ export function addClouds(scene, camera) {
   const puff = (dy, col) => { g.fillStyle = col; g.beginPath(); for (const [x, y, r] of [[130, 160, 62], [215, 118, 88], [318, 132, 76], [392, 170, 52], [255, 175, 70]]) { g.moveTo(x + r, y + dy); g.arc(x, y + dy, r, 0, 7); } g.fill(); };
   puff(10, '#c9ddf6'); puff(-6, '#ffffff');
   const tex = new THREE.CanvasTexture(cv); tex.colorSpace = THREE.SRGBColorSpace;
-  const mat = new THREE.SpriteMaterial({ map: tex, transparent: true, depthWrite: false, color: new THREE.Color(1.3, 1.3, 1.3) });
+  const mat = new THREE.SpriteMaterial({ map: tex, alphaTest: 0.5, depthWrite: false, color: new THREE.Color(1.3, 1.3, 1.3) });
   const dir = camera.getWorldDirection(new THREE.Vector3()); const yaw = Math.atan2(dir.x, dir.z);
-  for (const [a, el, s] of [[-0.3, 0.27, 20], [0.24, 0.4, 14], [0.05, 0.14, 11], [1.3, 0.2, 18], [-1.4, 0.3, 16], [3.1, 0.25, 18]]) {
-    const sp = new THREE.Sprite(mat); sp.position.set(Math.sin(yaw + a) * 70, Math.sin(el) * 70, Math.cos(yaw + a) * 70); sp.scale.set(s, s / 2, 1); sp.userData.noink = true; scene.userData.sky.add(sp);
+  for (const [a, el, s] of [[-0.3, 0.27, 20], [0.24, 0.4, 14], [1.3, 0.2, 18], [-1.4, 0.3, 16], [3.1, 0.25, 18]]) {
+    const sp = new THREE.Sprite(mat); sp.position.set(Math.sin(yaw + a) * 70, Math.sin(el) * 70, Math.cos(yaw + a) * 70); sp.scale.set(s, s / 2, 1); sp.userData.noink = true; sp.renderOrder = -5; scene.userData.sky.add(sp);
   }
 }

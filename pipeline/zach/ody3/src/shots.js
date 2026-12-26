@@ -654,7 +654,7 @@ function palaceSet(makeStage) {
 // ================================================================= SHOTS
 function sWash({ makeStage }) {   // hook: washed up on a magical island
   const B = beachSet(makeStage), c = cam(46);
-  return { scene: B.scene, camera: c, update(t, T) { B.update(T); place(c, [2.4 - t * 0.15, 1.5 + t * 0.1, -0.4 + t * 0.12], [0.0, 0.7, 3.4]); return { bloom: 0.4 }; } };
+  return { scene: B.scene, camera: c, update(t, T) { B.update(T); place(c, [2.4 - t * 0.15, 1.5 + t * 0.1, -0.4 + t * 0.12], [-0.75, 0.45, 3.1]); return { bloom: 0.4 }; } };
 }
 function sYears({ makeStage }) {  // crane up: the island, the empty sea
   const B = beachSet(makeStage), c = cam(50);

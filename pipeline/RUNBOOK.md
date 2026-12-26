@@ -1,5 +1,19 @@
 # >>> CURRENT PLAN (owner, 2026-12-24) - SUPERSEDES ANYTHING BELOW THAT DISAGREES <<<
 
+## >>> LOOK: CARTOON STYLE (owner approved 26 Dec 2026) - EVERY new reel on BOTH accounts uses it <<<
+Flat 2D cartoon characters (our own designs) standing in the 3D world, black ink outlines, lens blur, glides + slow push-ins.
+Study source: github.com/mromidev/claude-animated-shorts (look and pacing only; never its characters, scripts or shots).
+Build: write the film as before (copy the closest template project, shots.js with makeHuman characters), then
+  `python3 <repo>/pipeline/zach/toonkit/build.py <project_dir> /home/claude/zach/toon_<name>; ln -s /home/claude/zach/node_modules /home/claude/zach/toon_<name>/node_modules`
+and render THAT folder. Output is already 1080x1920 (finish.sh still used for audio/loudness). ~2 s per frame per worker: a 60 s reel
+takes ~30 min on 2 workers, so start the earliest slot first.
+- toonkit/toon.js: CAST = per character (keyed by cloth colour: hat, hair, dress, default face). BEATS = face changes by time, keyed by
+  the project folder name. Add entries for each new film so faces react to every line; no character may keep one face all film.
+- Check stills for every shot: heads inside frame, hook frame shows a face, signs/boards readable.
+Script shape: Tiny Town 45-60 s (problem -> bigger -> snap -> funny fix -> callback); What-if 55-65 s ("If X, you'd..." -> 3 bigger
+consequences -> "You see," + everyday comparison -> twist); Puzzle 25-30 s; Adventure recap 55-65 s (danger first -> 4 beats -> cliffhanger).
+Keep captions and the comment/follow ending. Fast steady narration.
+
 ## Daily schedule (Asia/Kolkata) - 5 reels/day, all in the 3D engine (pipeline/zach, see "3D engine" section)
 | account | 08:00 | 19:00 | 21:00 |
 |---|---|---|---|
