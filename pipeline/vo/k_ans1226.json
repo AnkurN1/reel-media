@@ -1,0 +1,13 @@
+{"lead": 0.15, "tail": 1.6, "lines": [
+ {"who": "narr", "text": "This morning's puzzle. Did you get it right?", "gap": 0.35},
+ {"who": "narr", "text": "Five hens lay five eggs in five days. How long do one hundred hens need for one hundred eggs?", "gap": 0.4},
+ {"who": "narr", "text": "Did you say one hundred days? Not quite!", "gap": 0.35},
+ {"who": "narr", "text": "The answer is five days!", "gap": 0.35},
+ {"who": "narr", "text": "Each hen lays one egg in five days. So one hundred hens lay one hundred eggs in the very same five days.", "gap": 0.45},
+ {"who": "narr", "text": "Now, our top three.", "gap": 0.35},
+ {"who": "narr", "text": "Third place... I am Karissa!", "gap": 0.4},
+ {"who": "narr", "text": "Second place... Miss Real X Dee Dee!", "gap": 0.4},
+ {"who": "narr", "text": "And first place... Gab Sankar!", "gap": 0.45},
+ {"who": "narr", "text": "And many, many more of you got it right too.", "gap": 0.35},
+ {"who": "narr", "text": "New puzzle tomorrow at eight. Comment first, and you could be up here. Follow so you don't miss it.", "gap": 0.2}
+]}

@@ -152,6 +152,7 @@ const all = (keys, e) => Object.fromEntries(keys.map(k => [k, e]));
 const TOWN = [M, N, B], SUIT = [S1, S2, S3];
 const MI = '2f9fd0', BK = 'f0ede4', EX = ['3f6f9a', '4f7f5a', 'c9a040', 'c4558a'], FOLK = [BK, N, ...EX];
 export const BEATS = {
+  ans2: [[0, { '7a5a3a': 'happy' }], [8.6, { '7a5a3a': 'stern' }], [11.8, { '7a5a3a': 'joy' }], [15.4, { '7a5a3a': 'happy' }], [28.2, { '7a5a3a': 'joy' }]],
   town1: [[0, { [MI]: 'happy', [M]: 'happy', ...all(FOLK, 'joy') }], [3.1, { [MI]: 'sad' }], [9.8, { [MI]: 'wow', [BK]: 'joy' }], [13.4, { [MI]: 'happy', [N]: 'joy' }],
     [16.3, all(FOLK, 'joy')], [19.5, { [MI]: 'sad' }], [23.2, { [MI]: 'wow', [M]: 'joy' }], [28.6, { [M]: 'wow', ...all(FOLK, 'wow') }], [33.5, { [MI]: 'stern' }],
     [37, { [MI]: 'joy', [M]: 'joy', ...all(FOLK, 'joy') }], [39.3, { [M]: 'sad', [MI]: 'happy' }], [43.3, { [M]: 'joy' }], [45.4, { [MI]: 'stern', [M]: 'wow', ...all(FOLK, 'wow') }], [47.2, { [MI]: 'joy' }]],

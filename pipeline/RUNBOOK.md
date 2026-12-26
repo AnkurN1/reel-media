@@ -42,11 +42,13 @@ Plus an Instagram STORY 20 min after every reel (pipeline/stories/mkstory.py, ho
    reel cannot be ready by 08:00, post it with shareNow as soon as it passes (never skip it). Reels for a slot that already has a post
    in Buffer are skipped (check list_posts first; some may have been made the day before).
 2. ANSWER RUN (trigger ~20:03 IST): make the 21:00 answer reel for that morning's puzzle.
+   FIRST check list_posts: if a 21:00 answer reel is already scheduled (the owner may send the screenshot in another chat), do nothing.
+   Latest answer template: pipeline/zach/ans2 (cartoon look, avatars in src/avatars.js which is gitignored: never commit commenter pictures).
    Comment data: the owner emails himself a screenshot of the puzzle's comments with subject "PUZZLE COMMENTS" (Gmail, ankurnarwade1@gmail.com)
    around 20:00. Search Gmail for it (today), download the image attachment(s), READ them, and extract: the first 3 commenters whose answer is
    correct (in comment order, oldest first; use Instagram's relative times shown), their @username, their answer, the relative time, and crop
    each profile picture from the screenshot for the podium medal (avatarTex -> use the crop instead of initials). Count all correct answers;
-   "+N more got it right" = correct total minus 3. Also note the most common WRONG answer for the "Most people said X" beat.
+   NEVER say or show how many others got it right (owner, 26 Dec): after the top 3 say "and many more of you got it right too". Also note the most common WRONG answer for the "Most people said X" beat.
    If there is no email / no correct answers: make the answer-only version (skip the podium beats; say "Winners get featured from tomorrow,
    comment fast!"). Never invent commenters in a real post.
    Template: pipeline/zach/ans1 (answer) and pipeline/zach/q1 (question); fill DATA + VO (vo/k_ans_*.json) and re-render.
