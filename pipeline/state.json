@@ -630,7 +630,21 @@
    "post": "6b2f0b3b3b7750b7eac547b6",
    "story": "6b2f0b4073b72b98a4e61ae1",
    "qa": "PASS all: hook board+hens at 0 s, question by 3 s, cuts at 3.1/5.5/7.1/9.9/11.2/19.8 + egg pops / 95 hens rain in / ? DAYS hit; 26.0 s; 1080x1920 h264/aac 30fps; -14.0 LUFS TP -3.2; no silence >1.5 s; glitch scan 0/780; ~20 check stills + 10 final frames viewed; narrator af_heart only; answer verified (each hen lays 1 egg per 5 days -> 100 hens lay 100 eggs in 5 days); no countdown (question-only format); answer never shown",
-   "answer_reel": "21:00 by the answer run (template pipeline/zach/ans1; the farm world in pipeline/zach/qhens has the hens/eggs/board for the reveal)"
+   "answer_reel": {
+    "post": "6b2f947673b72b98a40ff0cb",
+    "story": "6b2f94763b7750b7eaf0ae2a",
+    "slot": "21:00",
+    "story_slot": "21:20",
+    "project": "pipeline/zach/ans2, vo k_ans1226.json",
+    "comment_source": "owner screenshot sent in chat 15:11 IST",
+    "winners": [
+     "@gabsankar",
+     "@msreal.xdeede",
+     "@iiamm.karissaaa"
+    ],
+    "rule": "never state how many others were correct",
+    "qa": "PASS: 1080x1920 h264/aac 30fps, 37.5 s, -14.2 LUFS TP -3.2, no silence >1.5 s, glitch 0/1125, 22 final frames viewed"
+   }
   }
  },
  "buffer_limit_note": "Buffer plan allows 10 scheduled posts at once: morning run schedules at most 4 reels + 4 stories.",
