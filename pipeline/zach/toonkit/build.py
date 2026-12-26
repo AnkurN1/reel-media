@@ -32,6 +32,6 @@ sub(m, "  composer.render();\n  // captions", """  // framing is decided once pe
 sub(m, "const W = 720, H = 1280;", f"const W = 720, H = 1280;\nconst PROJ = '{os.path.basename(os.path.normpath(src))}';")
 sub(m, "renderer.setPixelRatio(1);", "renderer.setPixelRatio(window.devicePixelRatio);")
 s = open(m).read().replace("samples: 4, type: THREE.HalfFloatType });\nconst composer", "samples: 4, type: THREE.HalfFloatType });\nconst composer")
-if 'qhens' in src: s = s.replace("maxR: { value: 9 * PR / 1.5 }", "maxR: { value: 2 * PR / 1.5 }")   # puzzle text must stay sharp
+if any(k in os.path.basename(os.path.normpath(src)) for k in ('qhens', 'ans', 'q1')): s = s.replace("maxR: { value: 9 * PR / 1.5 }", "maxR: { value: 2 * PR / 1.5 }")   # puzzle text must stay sharp
 open(m, 'w').write(s)
 sub(f'{out}/render.mjs', "viewport: { width: 720, height: 1280 } });", "viewport: { width: 720, height: 1280 }, deviceScaleFactor: 1.5 });")

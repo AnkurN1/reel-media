@@ -443,7 +443,8 @@
    "slot": "19:00",
    "post": "6b2f1a099150bd720a7ba944",
    "note": "Odyssey Part 3 (finale) scheduled ~07:06 IST + story 19:20 6b2f1a09b240e18b87be2c47. Morning run done: all 4 reels + 4 stories scheduled by 07:06 IST."
-  }
+  },
+  "26 Dec ~12:50 IST: owner approved the cartoon style; Tiny Town EP3 and Odyssey Part 3 (19:00) and both 19:20 stories re-rendered with pipeline/zach/toonkit and swapped into the same Buffer posts. QA: glitch 0, -14.0 LUFS, frames viewed."
  ],
  "trends": [
   {
