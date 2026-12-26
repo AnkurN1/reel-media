@@ -1,0 +1,8 @@
+{"lead": 0.15, "tail": 1.8, "lines": [
+ {"who": "narr", "text": "Most people get this wrong in two seconds. Can you?", "gap": 0.35},
+ {"who": "narr", "text": "Five hens lay five eggs in five days.", "gap": 0.35},
+ {"who": "narr", "text": "So how many days do one hundred hens need to lay one hundred eggs?", "gap": 0.6},
+ {"who": "narr", "text": "Think carefully.", "gap": 0.5},
+ {"who": "narr", "text": "Comment your answer now. The first three correct answers get featured in tonight's answer reel at nine. Let's see who gets it first, and correctly!", "gap": 0.3},
+ {"who": "narr", "text": "Send this to the friend who'll say one hundred, and follow so you see the answer tonight.", "gap": 0.2}
+]}

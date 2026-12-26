@@ -421,6 +421,18 @@ def cues_qsheep():
     c += [(L[5], chord(0.12, 2.0, 392.0)), (L[5] + 3.6, bell(0.22, 1175))]
     return c
 
+def cues_qhens():
+    import json as _j
+    L = [l["start"] for l in _j.load(open("/home/claude/vo/kqhens/timeline.json"))["lines"]]
+    c = [(0.1, pop(0.25)), (L[1] - 0.1, whoosh(0.15, 0.5))]
+    c += [(L[1] + 0.9 + i * 0.22, pop(0.2)) for i in range(5)]
+    c += [(L[2] - 0.1, whoosh(0.15, 0.5)), (L[2] + 1.35, whoosh(0.3, 1.2))]
+    c += [(L[2] + 1.6 + 0.45 + k * 0.12, pop(0.08)) for k in range(14)]
+    c += [(L[3] - 0.05, impact(0.4)), (L[3] + 0.1, shimmer(0.12, 1.0)), (L[4] - 0.1, whoosh(0.2, 0.6))]
+    for k, d in enumerate((3.4, 3.8, 4.2)): c += [(L[4] + d + 0.45, thump(0.35)), (L[4] + d + 0.5, bell(0.16, 880 + 110 * k))]
+    c += [(L[5], chord(0.12, 2.0, 349.2)), (L[5] + 3.6, bell(0.22, 1175))]
+    return c
+
 def cues_tiny2():
     import json as _j
     L = [l["start"] for l in _j.load(open("/home/claude/vo/ktiny2/timeline.json"))["lines"]]
@@ -449,6 +461,7 @@ def cues_odyssey2():
     return c
 
 CONF = {
+    "qhens": ("/home/claude/vo/kqhens/vo.wav", "qhens", cues_qhens, 0.28),
     "ans1225": ("/home/claude/vo/kans1225/vo.wav", "ans1225", cues_ans1225, 0.28),
     "odyssey2": ("/home/claude/vo/kodyssey2/vo.wav", "odyssey2", cues_odyssey2, 0.3),
     "tiny2": ("/home/claude/vo/ktiny2/vo.wav", "tiny2", cues_tiny2, 0.3),

@@ -1,0 +1,10 @@
+{"lead": 0.15, "tail": 1.8, "lines": [
+ {"who": "narr", "text": "What if the Earth suddenly stopped spinning?", "gap": 0.35},
+ {"who": "narr", "text": "Right now, at the equator, you're spinning with the planet at about sixteen hundred and seventy kilometres an hour. You just can't feel it.", "gap": 0.3},
+ {"who": "traveler", "text": "Wait... I'm moving that fast?", "gap": 0.3},
+ {"who": "narr", "text": "If the Earth stopped, you wouldn't. You, the air, and everything not bolted down would keep flying east at that speed.", "gap": 0.35},
+ {"who": "narr", "text": "Then it gets weirder. The oceans would slowly slide toward the poles, and one giant new continent would rise around the middle of the world.", "gap": 0.35},
+ {"who": "narr", "text": "And one day would last a whole year. Six months of daylight, then six months of night.", "gap": 0.35},
+ {"who": "narr", "text": "Don't worry. The Earth is slowing down, but only by about two thousandths of a second every hundred years.", "gap": 0.35},
+ {"who": "narr", "text": "Which part freaks you out most? Comment below, send this to a friend who should hold on tight, and follow for more what ifs.", "gap": 0.2}
+]}

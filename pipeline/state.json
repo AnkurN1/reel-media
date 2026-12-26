@@ -297,6 +297,13 @@
    "date": "2026-12-25",
    "question_post": "6b2ccd1ea67e7d5caa7afde1",
    "answer_post": "6b2e508d20526577bb4f9c1f"
+  },
+  {
+   "name": "Maths trap: 5 hens lay 5 eggs in 5 days - how many days for 100 hens to lay 100 eggs? (answer 5 days)",
+   "date": "2026-12-26",
+   "question_post": "6b2f0b3b3b7750b7eac547b6",
+   "story": "6b2f0b4073b72b98a4e61ae1",
+   "film": "pipeline/zach/qhens"
   }
  ],
  "log": [
@@ -408,6 +415,13 @@
   {
    "date": "2026-12-25",
    "note": "21:00 answer reel (sheep) scheduled 6b2e508d20526577bb4f9c1f + story 21:20 6b2e508d2b0a871074c80318; winners from owner's screen recordings (sent in chat, not Gmail)."
+  },
+  {
+   "date": "2026-12-26",
+   "account": "viral_ai_clash",
+   "slot": "08:00",
+   "post": "6b2f0b3b3b7750b7eac547b6",
+   "note": "puzzle question (hens) scheduled ~06:03 IST + story 08:20 6b2f0b4073b72b98a4e61ae1"
   }
  ],
  "trends": [
@@ -436,6 +450,11 @@
    "date": "2026-12-25",
    "what": "quick check: repeatable episodic series formats and story-driven animation still recommended for 2026 Reels; Christmas Day festive content everywhere; maths 'most people get it wrong' traps keep circulating",
    "how_used": "Tiny Town EP2 keeps the giant-pet crisis + twist loop; Odyssey Part 2 keeps the cliffhanger part format with 'Follow so you don't miss Part 3'"
+  },
+  {
+   "date": "2026-12-26",
+   "what": "quick check: quiz/brain-teaser reels and 'what if' explainers still recommended formats; nothing new rising",
+   "how_used": "maths-trap puzzle (hens) because the bow/present maths trap is our best performer; curiosity reel on a classic what-if"
   }
  ],
  "learnings": [
@@ -444,7 +463,8 @@
   "2026-12-23: Part 4 (as of 14:24 IST next day): 10 views, 1 like, 0 comments/shares, avg watch 6.5 s - series reach is collapsing (153 -> 71 -> 10 views); puzzles hold ~140 views. Consider a series recap/standalone hook or a puzzle-style twist in Part 6. Buffer metrics for a 19:00 post only appeared ~19 h later.",
   "2026-12-24: own numbers (Buffer, 24 Dec ~06:00 IST): rooster trick question = best reel so far (168 views, 7 likes, 1 comment, avg watch 18.4 s); polar 127 views/16.0 s; daughters 149/16.7 s; apples 138/14.3 s; gift (maths) metrics not in yet. Bears Part 5: 43 views, 1 like, 5.5 s watch (series stopped by owner). Still 0 shares/0 saves everywhere. Doubling down on pure trick questions with a 'most people say X' wrong guess on screen; keep 'send this to the friend who'll say X' in caption + end card.",
   "2026-12-25: own numbers (Buffer, 24 Dec ~18:00 IST): maths trap 'present + bow = $1.10' (23 Dec 19:00) BROKE OUT: 1216 views, 29 likes, 2 comments, 3 saves (first saves ever), 17.4 s avg watch. Race question (24 Dec 08:00) 137 views/13.8 s. Odyssey P1 + Tiny Town EP1 metrics not in yet. Doubling down on maths-trap puzzles for the next puzzle slots.",
-  "2026-12-25: IG comment list is sorted by relevance, not time, and only shows hour-level times; the owner's activity-feed recording gives the true order. Ask for the activity feed (or both) when the comment data arrives."
+  "2026-12-25: IG comment list is sorted by relevance, not time, and only shows hour-level times; the owner's activity-feed recording gives the true order. Ask for the activity feed (or both) when the comment data arrives.",
+  "2026-12-26: 25 Dec reel metrics not in Buffer yet (only stories: 1-17 views each). Stories get very few views; keep them but reels are what matters."
  ],
  "snip_plan": {
   "from": "2026-12-24",
@@ -574,6 +594,20 @@
      "checks": "hook board+caption frame 0; cuts every 2-4 s; '8?' + red X, sheep run, big 9 + burst, podium 3rd/2nd/1st with real cropped pfps + handles, +12 counter, CTA; 33.0 s; 1080x1920 h264/aac 30fps; -14.0 LUFS TP -3.0; no silence >1.5 s; glitch scan 0/990; 12 check stills + 12 final frames viewed; captions never cover the avatars (podium cameras re-aimed); narrator af_heart only; answer verified (all but 9 run away -> 9 left); 'some of you said 8' used because wrong answers were 17/8/0 once each; no countdown needed (answer reel)"
     }
    }
+  },
+  "2026-12-26": {
+   "question": [
+    "5 hens lay 5 eggs in 5 days.",
+    "100 hens, 100 eggs:",
+    "how many days?"
+   ],
+   "answer": "5 (days)",
+   "answer_explained": "Each hen lays 1 egg every 5 days, so 100 hens lay 100 eggs in the same 5 days.",
+   "expected_common_wrong": "100",
+   "post": "6b2f0b3b3b7750b7eac547b6",
+   "story": "6b2f0b4073b72b98a4e61ae1",
+   "qa": "PASS all: hook board+hens at 0 s, question by 3 s, cuts at 3.1/5.5/7.1/9.9/11.2/19.8 + egg pops / 95 hens rain in / ? DAYS hit; 26.0 s; 1080x1920 h264/aac 30fps; -14.0 LUFS TP -3.2; no silence >1.5 s; glitch scan 0/780; ~20 check stills + 10 final frames viewed; narrator af_heart only; answer verified (each hen lays 1 egg per 5 days -> 100 hens lay 100 eggs in 5 days); no countdown (question-only format); answer never shown",
+   "answer_reel": "21:00 by the answer run (template pipeline/zach/ans1; the farm world in pipeline/zach/qhens has the hens/eggs/board for the reveal)"
   }
  },
  "buffer_limit_note": "Buffer plan allows 10 scheduled posts at once: morning run schedules at most 4 reels + 4 stories.",
