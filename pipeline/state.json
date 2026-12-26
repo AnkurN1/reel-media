@@ -738,7 +738,11 @@
     "ep": 1,
     "date": "2026-12-27",
     "rule": "bragging inflates your balloon",
-    "project": "pipeline/zach/town1"
+    "project": "pipeline/zach/town1",
+    "slot": "19:00 snip_farming",
+    "buffer_post": "6b2f90f39150bd720aa0e24c",
+    "story": "6b2f90f4b240e18b87e20826",
+    "qa": "PASS: 1080x1920 h264/aac 30fps, 52.2 s, -14.2 LUFS TP -2.8, no silence >1.5 s, glitch 0/1566, 22 final frames viewed; original rule/characters; kid-friendly"
    }
   ]
  }
