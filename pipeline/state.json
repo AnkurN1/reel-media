@@ -429,6 +429,13 @@
    "slot": "08:00",
    "post": "6b2f0e9d73b72b98a4e7182d",
    "note": "curiosity (Earth stops spinning) scheduled ~06:17 IST + story 08:20 6b2f0e9d20526577bb91c9d8"
+  },
+  {
+   "date": "2026-12-26",
+   "account": "snip_farming",
+   "slot": "19:00",
+   "post": "6b2f1476b240e18b87bc632a",
+   "note": "Tiny Town EP3 scheduled ~06:42 IST + story 19:20 6b2f14779150bd720a7a1311"
   }
  ],
  "trends": [
@@ -471,7 +478,8 @@
   "2026-12-24: own numbers (Buffer, 24 Dec ~06:00 IST): rooster trick question = best reel so far (168 views, 7 likes, 1 comment, avg watch 18.4 s); polar 127 views/16.0 s; daughters 149/16.7 s; apples 138/14.3 s; gift (maths) metrics not in yet. Bears Part 5: 43 views, 1 like, 5.5 s watch (series stopped by owner). Still 0 shares/0 saves everywhere. Doubling down on pure trick questions with a 'most people say X' wrong guess on screen; keep 'send this to the friend who'll say X' in caption + end card.",
   "2026-12-25: own numbers (Buffer, 24 Dec ~18:00 IST): maths trap 'present + bow = $1.10' (23 Dec 19:00) BROKE OUT: 1216 views, 29 likes, 2 comments, 3 saves (first saves ever), 17.4 s avg watch. Race question (24 Dec 08:00) 137 views/13.8 s. Odyssey P1 + Tiny Town EP1 metrics not in yet. Doubling down on maths-trap puzzles for the next puzzle slots.",
   "2026-12-25: IG comment list is sorted by relevance, not time, and only shows hour-level times; the owner's activity-feed recording gives the true order. Ask for the activity feed (or both) when the comment data arrives.",
-  "2026-12-26: 25 Dec reel metrics not in Buffer yet (only stories: 1-17 views each). Stories get very few views; keep them but reels are what matters."
+  "2026-12-26: 25 Dec reel metrics not in Buffer yet (only stories: 1-17 views each). Stories get very few views; keep them but reels are what matters.",
+  "2026-12-26: never SIGSTOP a render worker to free CPU: playwright's screenshot times out after 30 s and the worker dies (resume by rendering from frame N with the from-time = N/30). Also check file size: a 38 s Tiny Town at CRF came out 101.7 MB -> re-encode at -b:v 15M."
  ],
  "snip_plan": {
   "from": "2026-12-24",
@@ -663,6 +671,16 @@
     "result": "PASS",
     "checks": "hook: giant Mochi + flour on nose + caption at 0.15s, scale contrast with tiny townsfolk in frame 0; 13 shots, cut every 1-4 s; twist (hat lands on Mochi) at 17.7 s, CTA end; last shot = frame-0 composition (loop); 29.6 s; 1080x1920 h264/aac 30fps; -14.0 LUFS, TP -3.4; glitch scan 0/887; 13 check stills + 12 final frames viewed, captions clear of faces; locked cast narr af_heart / mayor am_michael / nana af_heart / bo af_bella / mochi sneeze af_bella, no pitch shift; captions from the script with proportional word timing (no ASR available)"
    }
+  },
+  {
+   "ep": 3,
+   "name": "Mochi (in the Mayor's hat) gets sleepy on the bakery roof; Bo lures her down with a tiny yarn ball; she leaps, lands softly on the lawn, curls up; the hat slides back onto the Mayor",
+   "date": "2026-12-26",
+   "slot": "19:00 snip_farming",
+   "buffer_post": "6b2f1476b240e18b87bc632a",
+   "story": "6b2f14779150bd720a7a1311",
+   "film": "pipeline/zach/tiny3",
+   "qa": "PASS all: hook = tiny townsfolk + giant sleepy Mochi in the Mayor's hat on frame 0 (scale contrast); 14 shots, cut every 1.2-4 s; yawn 2.6 s, yarn OTS 13.8 s, leap 19.9 s with landing shake, twist (hat slides back onto the Mayor) at 27.4-28.7 s; 38.2 s; 1080x1920 h264/aac 30fps (re-encoded at 15 Mbps -> 69 MB, under the 100 MB limit); -14.0 LUFS TP -3.2; no silence >1.5 s; glitch scan 0/1145; ~25 check stills + 14 final frames viewed; captions clear of faces; locked cast narr af_heart / mayor am_michael / nana af_heart / bo af_bella; continuity: hat from EP2 on Mochi's head. Weakest: CTA is one 7.7 s shot."
   }
  ],
  "recap": {

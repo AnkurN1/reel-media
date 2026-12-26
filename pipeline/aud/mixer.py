@@ -456,6 +456,20 @@ def cues_tiny3():
          (L[10] - 0.1, whoosh(0.15, 0.5)), (L[10] + 5.6, bell(0.22, 1175))]
     return c
 
+def cues_odyssey3():
+    import json as _j
+    L = [l["start"] for l in _j.load(open("/home/claude/vo/kodyssey3/timeline.json"))["lines"]]
+    DIS, ARG, PICK, SHOT, REV, FLEE = L[4] + 1.4, L[4] + 4.2, L[7] + 1.9, L[8] + 0.35, L[9] - 0.25, L[10] + 0.3
+    T0 = [2.6, L[1] - 0.1, L[1] + 2.6, L[2] - 0.1, L[3] - 0.1, L[3] + 3.4, L[4] - 0.1, ARG - 0.6, L[5] - 0.1, L[6] - 0.3, L[7] - 0.1, L[8] - 0.1, L[9] - 0.35, L[10] - 0.1, L[11] - 0.1]
+    c = [(0.05, chord(0.12, 2.2, 293.7)), (0.1, whoosh(0.2, 1.2))]
+    c += [(t - 0.1, whoosh(0.1, 0.35)) for t in T0]
+    c += [(L[1] + 0.5, shimmer(0.1, 1.6)), (DIS, shimmer(0.16, 1.4)), (DIS, pop(0.3)), (ARG, bell(0.12, 1319)), (L[5] + 0.3, chord(0.1, 1.6, 220.0)),
+          (L[6] + 0.1, creak(0.18, 0.8)), (PICK + 0.2, creak(0.2, 0.9)), (SHOT, whoosh(0.4, 0.9))]
+    c += [(SHOT + 0.8 * (i + 1.4) / 13.5, tick(0.12)) for i in range(12)]
+    c += [(SHOT + 0.85, impact(0.5)), (REV, shimmer(0.16, 1.6)), (REV, pop(0.35)), (L[9] + 0.2, chord(0.14, 2.4, 293.7)), (FLEE, whoosh(0.3, 1.0)),
+          (L[11] - 0.1, chord(0.14, 2.6, 293.7)), (L[11] + 0.1, bell(0.2, 1175))]
+    return c
+
 def cues_tiny2():
     import json as _j
     L = [l["start"] for l in _j.load(open("/home/claude/vo/ktiny2/timeline.json"))["lines"]]
@@ -484,6 +498,7 @@ def cues_odyssey2():
     return c
 
 CONF = {
+    "odyssey3": ("/home/claude/vo/kodyssey3/vo.wav", "odyssey3", cues_odyssey3, 0.3),
     "tiny3": ("/home/claude/vo/ktiny3/vo.wav", "tiny3", cues_tiny3, 0.3),
     "spin": ("/home/claude/vo/kspin/vo.wav", "spin", cues_spin, 0.28),
     "qhens": ("/home/claude/vo/kqhens/vo.wav", "qhens", cues_qhens, 0.28),
