@@ -436,6 +436,13 @@
    "slot": "19:00",
    "post": "6b2f1476b240e18b87bc632a",
    "note": "Tiny Town EP3 scheduled ~06:42 IST + story 19:20 6b2f14779150bd720a7a1311"
+  },
+  {
+   "date": "2026-12-26",
+   "account": "viral_ai_clash",
+   "slot": "19:00",
+   "post": "6b2f1a099150bd720a7ba944",
+   "note": "Odyssey Part 3 (finale) scheduled ~07:06 IST + story 19:20 6b2f1a09b240e18b87be2c47. Morning run done: all 4 reels + 4 stories scheduled by 07:06 IST."
   }
  ],
  "trends": [
@@ -708,7 +715,18 @@
      "result": "PASS",
      "checks": "hook: ship + home island on horizon + 'Part two... so close to home' caption by 0.2 s; 21 shots, cut every 1-4 s; payoffs: burst 13.4 s, pigs 21 s, strike 46 s, cliffhanger end; 55.6 s (series spec 40-60 s); 1080x1920 h264/aac 30 fps, 9.2 Mbps (re-encoded under 100 MB); -14.0 LUFS, TP -2.8; glitch scan 0/1668; ~35 check stills + 21 final frames viewed, captions clear of faces; locked cast narr af_heart / odys am_michael / crew am_fenrir, no pitch shift; captions from the script with proportional word timing (no ASR available). Weakest: Scylla heads only partly in frame, Circe partly hidden in the wide."
     }
+   },
+   {
+    "part": 3,
+    "date": "2026-12-26",
+    "slot": "19:00 viral_ai_clash",
+    "buffer_post": "6b2f1a099150bd720a7ba944",
+    "story": "6b2f1a09b240e18b87be2c47",
+    "film": "pipeline/zach/ody3",
+    "covers": "Calypso 7 years, raft, home after 20 years, suitors, Athena's beggar disguise, Argos, bow + 12 axes, reveal, suitors flee, family together; THE END + 'which adventure next?'",
+    "qa": "PASS all: hook Odysseus washed up + Calypso at 0 s; 16 shots, cut every 1.5-5 s; payoffs: disguise sparkle 25.1 s, Argos wags 27.9 s, arrow through 12 glowing rings 42 s, reveal 43.3 s, suitors flee 45.5 s, THE END card; 58.1 s (series spec 40-60 s); 1080x1920 h264/aac 30fps, 11 Mbps (81 MB); -14.0 LUFS TP -3.0; no silence >1.5 s; glitch scan 0/1742; ~35 check stills + 20 final frames viewed; beach section re-rendered after Calypso's hair read as a beard; captions clear of faces; locked cast narr af_heart / odys am_michael / crew am_fenrir; facts per Homer: 7 years on Ogygia, gods (Hermes/Zeus) order release, raft, home after 20 years, Athena's beggar disguise, Argos recognises him, bow + 12 axes; kid-safe ending (suitors flee). Weakest: Penelope's face reads a bit stern; the arrow itself is small, the glowing rings carry the shot."
    }
-  ]
+  ],
+  "status": "THE ODYSSEY complete (3 parts). Next: a new public-domain adventure Part 1 (pick from Treasure Island / Journey to the Centre of the Earth / Around the World in 80 Days / Sinbad; check Part 3 comments for votes)."
  }
 }

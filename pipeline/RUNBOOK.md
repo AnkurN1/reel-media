@@ -25,15 +25,15 @@ Plus an Instagram STORY 20 min after every reel (pipeline/stories/mkstory.py, ho
    tonight at 9"), commit state.json after each reel, message the owner at the end (SendUserMessage + PushNotification summary).
 
 ## Series state
-- Movie recap: THE ODYSSEY (Homer, public domain; own 3D designs, not the Nolan film's look). Part 1 posted 24 Dec 19:00, Part 2 scheduled 25 Dec 19:00 (viral_ai_clash, project pipeline/zach/ody2).
+- Movie recap: THE ODYSSEY (Homer, public domain; own 3D designs, not the Nolan film's look). Part 1 posted 24 Dec 19:00, Part 2 25 Dec 19:00 (pipeline/zach/ody2), Part 3 = FINALE 26 Dec 19:00 (pipeline/zach/ody3). SERIES COMPLETE - next recap slot starts a NEW adventure at Part 1 (read the Part 3 comments for votes).
   Part 2 = bag of winds (Aeolus), Circe turns the crew into pigs, the sirens (tied to the mast) + Scylla/Charybdis; ends on shipwreck cliffhanger.
   Part 3 = Calypso's island, home to Ithaca as a beggar, the dog Argos, Penelope's bow test, arrow through 12 axes, reunion (kid-safe: suitors
   flee, no killing). Then pick the next public-domain adventure (Treasure Island, Journey to the Centre of the Earth, Around the World in 80 Days,
   Sinbad...). Each part 40-60 s, ends "Follow so you don't miss Part N+1". Engine project: pipeline/zach/ody1 (copy and extend).
-- Tiny Town (snip 19:00): EP1 posted 24 Dec (Mochi sat on the town hall -> yarn -> bakery); EP2 25 Dec (sneeze -> Mayor's hat lands on Mochi; project pipeline/zach/tiny2). Next EPs: new giant-thing crisis each day
+- Tiny Town (snip 19:00): EP1 posted 24 Dec (Mochi sat on the town hall -> yarn -> bakery); EP2 25 Dec (sneeze -> Mayor's hat lands on Mochi; project pipeline/zach/tiny2); EP3 26 Dec (sleepy Mochi lured down with yarn, hat slides back to the Mayor; pipeline/zach/tiny3 = latest template). Next EPs: new giant-thing crisis each day
   (Mochi sneezes, a giant ice-cream drip, a bouncing ball...), same cast Mayor Pip / Nana Dot / kid Bo / Mochi. Project: pipeline/zach/tiny1.
 - Curiosity (snip 08:00): "what if" / surprising facts explained in 3D, 30-50 s, hook question on frame 0, verified facts only, CTA
-  "would you...? comment / send / follow". First one planned: "What if you jumped into a hole through the Earth?" (script vo/k_hole.json).
+  "would you...? comment / send / follow". Done: hole through the Earth (25 Dec, zach/hole1), Earth stops spinning (26 Dec, zach/spin1 = globe + plaza template).
 - Puzzle: question 08:00 + answer 21:00 the same day. Never reuse a puzzle in state.json viral_puzzles_done.
 
 ## 3D engine (zach-d-films, pipeline/zach) - how a reel is built (written by the 25 Dec morning run)
@@ -46,7 +46,7 @@ Plus an Instagram STORY 20 min after every reel (pipeline/stories/mkstory.py, ho
    `python3 <repo>/pipeline/zach/tools/mkvoenv.py /home/claude/vo/k<name> /home/claude/zach/<name>/src/voenv.js` (ENV mouth envelopes, L line starts,
    TOTAL, CAPS captions; captions are drawn by the page itself).
 4. Check stills: `node render.mjs stills 1.5,4.5,... /tmp/x` (~1.4 s/frame), contact-sheet, LOOK, fix cameras.
-5. Render in 2 workers: `nohup node render.mjs video out/a.mp4 30 0 <mid> &` and `... out/b.mp4 30 <mid> &` (~1.3-2 s/frame each), concat
+5. (Never SIGSTOP a worker - playwright times out and it dies. Files over 100 MB: re-encode at -b:v 11-15M.) Render in 2 workers: `nohup node render.mjs video out/a.mp4 30 0 <mid> &` and `... out/b.mp4 30 <mid> &` (~1.3-2 s/frame each), concat
    (ffmpeg concat demuxer). Kill workers by PID only (a pkill pattern like "out/a.mp4" also kills other films' workers).
 6. Audio: music `uv run $BEATS <name> --synth --mode .. --tonic .. --flavor lofi` in /home/claude/aud (needs <name>/film.json with duration),
    SFX cues `cues_<name>()` + CONF entry in aud/mixer.py, `python3 mixer.py <name>`.
