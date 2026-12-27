@@ -1,0 +1,72 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Montserrat ExtraBold,84,&H00FFFFFF,&H00FFFFFF,&H00241418,&H96000000,-1,0,0,0,100,100,0,0,1,7,4,5,60,60,0,1
+Style: Title,Montserrat ExtraBold,92,&H003AD2FF,&H00FFFFFF,&H00241418,&H96000000,-1,0,0,0,100,100,0,0,1,8,4,8,50,50,230,1
+Style: Title2,Montserrat ExtraBold,92,&H003AD2FF,&H00FFFFFF,&H00241418,&H96000000,-1,0,0,0,100,100,0,0,1,8,4,8,50,50,340,1
+Style: Sub,Montserrat ExtraBold,60,&H00FFFFFF,&H00FFFFFF,&H00241418,&H96000000,-1,0,0,0,100,100,0,0,1,6,3,8,50,50,345,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.15,0:00:00.76,Cap,,0,0,0,,{\pos(540,1640)\fscx80\fscy80\t(0,90,\fscx100\fscy100)}How big can
+Dialogue: 1,0:00:00.76,0:00:01.47,Cap,,0,0,0,,{\pos(540,1640)\fscx80\fscy80\t(0,90,\fscx100\fscy100)}an ocean wave
+Dialogue: 1,0:00:01.47,0:00:02.10,Cap,,0,0,0,,{\pos(540,1640)\fscx80\fscy80\t(0,90,\fscx100\fscy100)}really get?
+Dialogue: 1,0:00:02.10,0:00:02.90,Cap,,0,0,0,,{\pos(540,1640)\fscx80\fscy80\t(0,90,\fscx100\fscy100)}Way bigger than
+Dialogue: 1,0:00:02.90,0:00:03.53,Cap,,0,0,0,,{\pos(540,1640)\fscx80\fscy80\t(0,90,\fscx100\fscy100)}you think
+Dialogue: 1,0:00:03.83,0:00:04.70,Cap,,0,0,0,,{\pos(540,1640)\fscx80\fscy80\t(0,90,\fscx100\fscy100)}On New Year's
+Dialogue: 1,0:00:04.70,0:00:05.09,Cap,,0,0,0,,{\pos(540,1640)\fscx80\fscy80\t(0,90,\fscx100\fscy100)}Day
+Dialogue: 1,0:00:05.09,0:00:05.54,Cap,,0,0,0,,{\pos(540,1640)\fscx80\fscy80\t(0,90,\fscx100\fscy100)}1995
+Dialogue: 1,0:00:05.54,0:00:06.52,Cap,,0,0,0,,{\pos(540,1640)\fscx80\fscy80\t(0,90,\fscx100\fscy100)}a monster wave
+Dialogue: 1,0:00:06.52,0:00:08.05,Cap,,0,0,0,,{\pos(540,1640)\fscx80\fscy80\t(0,90,\fscx100\fscy100)}almost twenty-six metres
+Dialogue: 1,0:00:08.05,0:00:09.21,Cap,,0,0,0,,{\pos(540,1640)\fscx80\fscy80\t(0,90,\fscx100\fscy100)}tall smashed into
+Dialogue: 1,0:00:09.21,0:00:10.32,Cap,,0,0,0,,{\pos(540,1640)\fscx80\fscy80\t(0,90,\fscx100\fscy100)}the Draupner gas
+Dialogue: 1,0:00:10.32,0:00:11.75,Cap,,0,0,0,,{\pos(540,1640)\fscx80\fscy80\t(0,90,\fscx100\fscy100)}platform in the North
+Dialogue: 1,0:00:11.75,0:00:12.14,Cap,,0,0,0,,{\pos(540,1640)\fscx80\fscy80\t(0,90,\fscx100\fscy100)}Sea
+Dialogue: 1,0:00:12.14,0:00:13.28,Cap,,0,0,0,,{\pos(540,1640)\fscx80\fscy80\t(0,90,\fscx100\fscy100)}It was the first
+Dialogue: 1,0:00:13.28,0:00:14.32,Cap,,0,0,0,,{\pos(540,1640)\fscx80\fscy80\t(0,90,\fscx100\fscy100)}rogue wave ever
+Dialogue: 1,0:00:14.32,0:00:15.06,Cap,,0,0,0,,{\pos(540,1640)\fscx80\fscy80\t(0,90,\fscx100\fscy100)}measured
+Dialogue: 1,0:00:15.36,0:00:16.14,Cap,,0,0,0,,{\pos(540,1640)\fscx80\fscy80\t(0,90,\fscx100\fscy100)}In Nazaré
+Dialogue: 1,0:00:16.14,0:00:16.82,Cap,,0,0,0,,{\pos(540,1640)\fscx80\fscy80\t(0,90,\fscx100\fscy100)}Portugal
+Dialogue: 1,0:00:16.82,0:00:17.98,Cap,,0,0,0,,{\pos(540,1640)\fscx80\fscy80\t(0,90,\fscx100\fscy100)}giant waves crash
+Dialogue: 1,0:00:17.98,0:00:18.85,Cap,,0,0,0,,{\pos(540,1640)\fscx80\fscy80\t(0,90,\fscx100\fscy100)}near the old
+Dialogue: 1,0:00:18.85,0:00:19.66,Cap,,0,0,0,,{\pos(540,1640)\fscx80\fscy80\t(0,90,\fscx100\fscy100)}lighthouse
+Dialogue: 1,0:00:19.66,0:00:20.64,Cap,,0,0,0,,{\pos(540,1640)\fscx80\fscy80\t(0,90,\fscx100\fscy100)}A surfer there
+Dialogue: 1,0:00:20.64,0:00:21.56,Cap,,0,0,0,,{\pos(540,1640)\fscx80\fscy80\t(0,90,\fscx100\fscy100)}rode one over
+Dialogue: 1,0:00:21.56,0:00:23.09,Cap,,0,0,0,,{\pos(540,1640)\fscx80\fscy80\t(0,90,\fscx100\fscy100)}twenty-six metres high
+Dialogue: 1,0:00:23.09,0:00:24.24,Cap,,0,0,0,,{\pos(540,1640)\fscx80\fscy80\t(0,90,\fscx100\fscy100)}A world record
+Dialogue: 1,0:00:24.54,0:00:25.61,Cap,,0,0,0,,{\pos(540,1640)\fscx80\fscy80\t(0,90,\fscx100\fscy100)}But the tallest
+Dialogue: 1,0:00:25.61,0:00:26.86,Cap,,0,0,0,,{\pos(540,1640)\fscx80\fscy80\t(0,90,\fscx100\fscy100)}wave ever recorded
+Dialogue: 1,0:00:26.86,0:00:27.99,Cap,,0,0,0,,{\pos(540,1640)\fscx80\fscy80\t(0,90,\fscx100\fscy100)}hit Lituya Bay
+Dialogue: 1,0:00:27.99,0:00:28.57,Cap,,0,0,0,,{\pos(540,1640)\fscx80\fscy80\t(0,90,\fscx100\fscy100)}Alaska
+Dialogue: 1,0:00:28.57,0:00:29.24,Cap,,0,0,0,,{\pos(540,1640)\fscx80\fscy80\t(0,90,\fscx100\fscy100)}in 1958
+Dialogue: 1,0:00:29.24,0:00:30.37,Cap,,0,0,0,,{\pos(540,1640)\fscx80\fscy80\t(0,90,\fscx100\fscy100)}A huge landslide
+Dialogue: 1,0:00:30.37,0:00:31.71,Cap,,0,0,0,,{\pos(540,1640)\fscx80\fscy80\t(0,90,\fscx100\fscy100)}fell into the bay
+Dialogue: 1,0:00:31.71,0:00:32.65,Cap,,0,0,0,,{\pos(540,1640)\fscx80\fscy80\t(0,90,\fscx100\fscy100)}and the water
+Dialogue: 1,0:00:32.65,0:00:33.97,Cap,,0,0,0,,{\pos(540,1640)\fscx80\fscy80\t(0,90,\fscx100\fscy100)}surged five hundred
+Dialogue: 1,0:00:33.97,0:00:35.40,Cap,,0,0,0,,{\pos(540,1640)\fscx80\fscy80\t(0,90,\fscx100\fscy100)}and twenty-four metres
+Dialogue: 1,0:00:35.40,0:00:36.59,Cap,,0,0,0,,{\pos(540,1640)\fscx80\fscy80\t(0,90,\fscx100\fscy100)}up the mountain
+Dialogue: 1,0:00:36.59,0:00:38.11,Cap,,0,0,0,,{\pos(540,1640)\fscx80\fscy80\t(0,90,\fscx100\fscy100)}Taller than the Eiffel
+Dialogue: 1,0:00:38.11,0:00:38.68,Cap,,0,0,0,,{\pos(540,1640)\fscx80\fscy80\t(0,90,\fscx100\fscy100)}Tower!
+Dialogue: 1,0:00:38.98,0:00:39.77,Cap,,0,0,0,,{\pos(540,1640)\fscx80\fscy80\t(0,90,\fscx100\fscy100)}Would you sail
+Dialogue: 1,0:00:39.77,0:00:40.47,Cap,,0,0,0,,{\pos(540,1640)\fscx80\fscy80\t(0,90,\fscx100\fscy100)}a paper boat
+Dialogue: 1,0:00:40.47,0:00:41.09,Cap,,0,0,0,,{\pos(540,1640)\fscx80\fscy80\t(0,90,\fscx100\fscy100)}out there?
+Dialogue: 1,0:00:41.09,0:00:41.90,Cap,,0,0,0,,{\pos(540,1640)\fscx80\fscy80\t(0,90,\fscx100\fscy100)}Comment below
+Dialogue: 1,0:00:41.90,0:00:42.72,Cap,,0,0,0,,{\pos(540,1640)\fscx80\fscy80\t(0,90,\fscx100\fscy100)}send this to a
+Dialogue: 1,0:00:42.72,0:00:43.60,Cap,,0,0,0,,{\pos(540,1640)\fscx80\fscy80\t(0,90,\fscx100\fscy100)}friend who loves
+Dialogue: 1,0:00:43.60,0:00:44.13,Cap,,0,0,0,,{\pos(540,1640)\fscx80\fscy80\t(0,90,\fscx100\fscy100)}the sea
+Dialogue: 1,0:00:44.13,0:00:45.32,Cap,,0,0,0,,{\pos(540,1640)\fscx80\fscy80\t(0,90,\fscx100\fscy100)}and follow for more
+Dialogue: 2,0:00:00.00,0:00:03.70,Title,,0,0,0,,{\fad(120,200)\fscx60\fscy60\t(0,160,\fscx106\fscy106)\t(160,260,\fscx100\fscy100)}HOW BIG CAN
+Dialogue: 2,0:00:00.15,0:00:03.70,Title2,,0,0,0,,{\fad(120,200)\fscx60\fscy60\t(0,160,\fscx106\fscy106)\t(160,260,\fscx100\fscy100)}A WAVE GET?
+Dialogue: 2,0:00:05.40,0:00:15.10,Title,,0,0,0,,{\fad(120,200)\fscx60\fscy60\t(0,160,\fscx106\fscy106)\t(160,260,\fscx100\fscy100)}25.6 m ROGUE WAVE
+Dialogue: 2,0:00:05.55,0:00:15.10,Sub,,0,0,0,,{\fad(120,200)\fscx60\fscy60\t(0,160,\fscx106\fscy106)\t(160,260,\fscx100\fscy100)}Draupner platform, North Sea, 1995
+Dialogue: 2,0:00:18.40,0:00:24.30,Title,,0,0,0,,{\fad(120,200)\fscx60\fscy60\t(0,160,\fscx106\fscy106)\t(160,260,\fscx100\fscy100)}26.2 m
+Dialogue: 2,0:00:18.55,0:00:24.30,Sub,,0,0,0,,{\fad(120,200)\fscx60\fscy60\t(0,160,\fscx106\fscy106)\t(160,260,\fscx100\fscy100)}surfing world record, Nazaré
+Dialogue: 2,0:00:28.00,0:00:36.40,Title,,0,0,0,,{\fad(120,200)\fscx60\fscy60\t(0,160,\fscx106\fscy106)\t(160,260,\fscx100\fscy100)}524 m
+Dialogue: 2,0:00:28.15,0:00:36.40,Sub,,0,0,0,,{\fad(120,200)\fscx60\fscy60\t(0,160,\fscx106\fscy106)\t(160,260,\fscx100\fscy100)}Lituya Bay, Alaska, 1958
+Dialogue: 2,0:00:39.00,0:00:46.80,Title,,0,0,0,,{\fad(120,200)\fscx60\fscy60\t(0,160,\fscx106\fscy106)\t(160,260,\fscx100\fscy100)}WOULD YOU SAIL IT?
+Dialogue: 2,0:00:39.15,0:00:46.80,Sub,,0,0,0,,{\fad(120,200)\fscx60\fscy60\t(0,160,\fscx106\fscy106)\t(160,260,\fscx100\fscy100)}comment + follow for more
