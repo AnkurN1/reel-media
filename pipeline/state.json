@@ -469,6 +469,13 @@
    "slot": "08:00",
    "post": "6b3063dce8ca6160c70adada",
    "note": "curiosity (What if the Moon disappeared) scheduled ~06:33 IST + story 08:20 6b3063dc6a8dfd2bf7782d1b"
+  },
+  {
+   "date": "2026-12-27",
+   "account": "viral_ai_clash",
+   "slot": "19:00",
+   "post": "6b306b6c3b7750b7ea3fe609",
+   "note": "Treasure Island Part 1 scheduled ~07:06 IST + story 19:20 6b306b6deecc05c0d3c255ca. Morning run done: snip 19:00 (In This Town EP1) was already scheduled the day before; 3 new reels + 3 stories scheduled by 07:06 IST."
   }
  ],
  "trends": [
@@ -757,7 +764,7 @@
   }
  ],
  "recap": {
-  "series": "THE ODYSSEY",
+  "series": "TREASURE ISLAND",
   "parts": [
    {
     "part": 1,
@@ -793,7 +800,23 @@
     "qa": "PASS all: hook Odysseus washed up + Calypso at 0 s; 16 shots, cut every 1.5-5 s; payoffs: disguise sparkle 25.1 s, Argos wags 27.9 s, arrow through 12 glowing rings 42 s, reveal 43.3 s, suitors flee 45.5 s, THE END card; 58.1 s (series spec 40-60 s); 1080x1920 h264/aac 30fps, 11 Mbps (81 MB); -14.0 LUFS TP -3.0; no silence >1.5 s; glitch scan 0/1742; ~35 check stills + 20 final frames viewed; beach section re-rendered after Calypso's hair read as a beard; captions clear of faces; locked cast narr af_heart / odys am_michael / crew am_fenrir; facts per Homer: 7 years on Ogygia, gods (Hermes/Zeus) order release, raft, home after 20 years, Athena's beggar disguise, Argos recognises him, bow + 12 axes; kid-safe ending (suitors flee). Weakest: Penelope's face reads a bit stern; the arrow itself is small, the glowing rings carry the shot."
    }
   ],
-  "status": "THE ODYSSEY complete (3 parts). Next: a new public-domain adventure Part 1 (pick from Treasure Island / Journey to the Centre of the Earth / Around the World in 80 Days / Sinbad; check Part 3 comments for votes)."
+  "status": "TREASURE ISLAND in progress. Part 1 posted 27 Dec. Next: Part 2 = voyage to the island, Jim tells the captain/doctor/squire, land on the island, Jim slips ashore and meets marooned Ben Gunn; cliffhanger: the Jolly Roger rises over the old stockade. Part 3 = stockade, Jim takes the Hispaniola back, Ben Gunn already moved the treasure, home (Silver slips away with a small bag). Kid-safe, no killing shown.",
+  "series_done": [
+   "THE ODYSSEY (3 parts, 24-26 Dec)"
+  ],
+  "ti_parts": [
+   {
+    "part": 1,
+    "date": "2026-12-27",
+    "slot": "19:00 viral_ai_clash",
+    "buffer_post": "6b306b6c3b7750b7ea3fe609",
+    "story": "6b306b6deecc05c0d3c255ca",
+    "film": "pipeline/zach/ti1",
+    "vo": "pipeline/vo/k_ti1.json",
+    "covers": "hook Jim in the apple barrel; Admiral Benbow inn, old sailor (Billy Bones) + sea chest + one-legged-man warning; black spot; captain gone, chest opened; Flint's map with red X; pirates raid, Jim escapes to doctor + squire; Hispaniola; Long John Silver (peg leg, parrot); barrel: 'When we've found the treasure, lads, this ship is ours'; Follow for Part 2",
+    "qa": "PASS: hook Jim's eyes over the apples + Silver and a pirate at 0 s; 13 shots, cut every 2-7 s; payoffs: black spot 18.5 s, chest opens 22.5 s, map X sparkle 28.3 s, raid 31.3 s, Silver reveal 37-43 s, whisper 49 s, PART 2 card 55 s; 58.4 s (recap spec 55-65 s); 1080x1920 h264/aac 30fps, 12 Mbps (89 MB); -14.0 LUFS TP -3.1; no silence >1.5 s; glitch 0/1752; ~45 check stills + 18 final frames viewed; title card re-rendered (5-9 s) after the title text was clipped; locked cast narr af_heart / Billy am_fenrir (crew) / Silver am_michael (odys); kid-safe ('the old captain was gone'). Weakest: pirate heads slightly cropped in the hook; Jim's green parrot-less outfit reads young but fine."
+   }
+  ]
  },
  "in_this_town": {
   "from": "2026-12-27",

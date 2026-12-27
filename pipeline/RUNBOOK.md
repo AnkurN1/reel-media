@@ -56,7 +56,8 @@ Plus an Instagram STORY 20 min after every reel (pipeline/stories/mkstory.py, ho
    tonight at 9"), commit state.json after each reel, message the owner at the end (SendUserMessage + PushNotification summary).
 
 ## Series state
-- Movie recap: THE ODYSSEY (Homer, public domain; own 3D designs, not the Nolan film's look). Part 1 posted 24 Dec 19:00, Part 2 25 Dec 19:00 (pipeline/zach/ody2), Part 3 = FINALE 26 Dec 19:00 (pipeline/zach/ody3). SERIES COMPLETE - next recap slot starts a NEW adventure at Part 1 (read the Part 3 comments for votes).
+- Movie recap (27 Dec): NOW TREASURE ISLAND (Stevenson, public domain). Part 1 posted 27 Dec 19:00 (pipeline/zach/ti1 = latest recap template: inn set, night/day ship deck with deckCam(), barrel, chest, map, Jim/Billy/Silver/pirates; toon CAST adds tricorn/bandana hats + Silver's peg leg). Plan for Part 2/3 in state.json recap.status.
+- (done) Movie recap: THE ODYSSEY (Homer, public domain; own 3D designs, not the Nolan film's look). Part 1 posted 24 Dec 19:00, Part 2 25 Dec 19:00 (pipeline/zach/ody2), Part 3 = FINALE 26 Dec 19:00 (pipeline/zach/ody3). SERIES COMPLETE - next recap slot starts a NEW adventure at Part 1 (read the Part 3 comments for votes).
   Part 2 = bag of winds (Aeolus), Circe turns the crew into pigs, the sirens (tied to the mast) + Scylla/Charybdis; ends on shipwreck cliffhanger.
   Part 3 = Calypso's island, home to Ithaca as a beggar, the dog Argos, Penelope's bow test, arrow through 12 axes, reunion (kid-safe: suitors
   flee, no killing). Then pick the next public-domain adventure (Treasure Island, Journey to the Centre of the Earth, Around the World in 80 Days,
@@ -64,7 +65,7 @@ Plus an Instagram STORY 20 min after every reel (pipeline/stories/mkstory.py, ho
 - Tiny Town (RETIRED after EP3, 26 Dec; replaced by In This Town): EP1 posted 24 Dec (Mochi sat on the town hall -> yarn -> bakery); EP2 25 Dec (sneeze -> Mayor's hat lands on Mochi; project pipeline/zach/tiny2); EP3 26 Dec (sleepy Mochi lured down with yarn, hat slides back to the Mayor; pipeline/zach/tiny3 = latest template). 
 - In This Town (snip 19:00): EP1 Balloon Town 27 Dec. Next: a new town and rule each day.
 - Curiosity (snip 08:00): "what if" / surprising facts explained in 3D, 30-50 s, hook question on frame 0, verified facts only, CTA
-  "would you...? comment / send / follow". Done: hole through the Earth (25 Dec, zach/hole1), Earth stops spinning (26 Dec, zach/spin1 = globe + plaza template).
+  "would you...? comment / send / follow". Done: hole through the Earth (25 Dec, zach/hole1), Earth stops spinning (26 Dec, zach/spin1 = globe + plaza template), Moon disappears (27 Dec, zach/moon1: cartoon Moon with a face, night plaza).
 - Puzzle: question 08:00 + answer 21:00 the same day. Never reuse a puzzle in state.json viral_puzzles_done.
 
 ## 3D engine (zach-d-films, pipeline/zach) - how a reel is built (written by the 25 Dec morning run)
