@@ -14,6 +14,25 @@ Script shape: In This Town 45-60 s (section below); What-if 55-65 s ("If X, you'
 consequences -> "You see," + everyday comparison -> twist); Puzzle 25-30 s; Adventure recap 55-65 s (danger first -> 4 beats -> cliffhanger).
 Keep captions and the comment/follow ending. Fast steady narration.
 
+## >>> CINEMATIC STYLE "3d-animator-lite" (owner, 27 Dec 2026): use it wherever it can work, from 28 Dec on <<<
+Engine + rules + licence + speed notes: pipeline/lite3d/README.md (READ IT; never commit the skill's files). It draws sea, sky,
+storm, rain, mist, light and things, but NO people, animals, faces, text or sound, and it is slow (~6.7 s/frame at 720x1280).
+1. snip_farming 08:00 CURIOSITY = fully in this style (several shots cut together + our narrator, ASS captions with big fact titles,
+   mixer.py music/SFX). Made by the separate LITE3D AFTERNOON RUN the day BEFORE (trigger ~13:17 IST), because a 45 s reel takes
+   ~2.5 h to render. The morning run SKIPS this slot when Buffer already has it; only if it is missing does the morning run make a
+   cartoon curiosity reel as a fallback (and tells the owner). Topics must suit the engine: oceans, waves, storms, lightning,
+   weather, light, the sky, lighthouses, ships/boats as objects. Done: biggest waves (28 Dec). Ideas: how deep is the ocean (Mariana
+   Trench); why is the sea salty; what happens when lightning hits the sea; how fast raindrops fall; why sunsets are red; the
+   biggest hailstones; the Bermuda Triangle (myth vs facts); why a paper boat floats (and when it sinks); tsunami vs normal wave;
+   how a lighthouse beam reaches 40 km. Verified facts only, sources in state.json.
+2. MOVIE RECAP 19:00 and IN THIS TOWN 19:00: add 1-2 CINEMATIC INSERTS (3-5 s each, no characters) made with the engine at the
+   start of the morning run, cut into the cartoon reel: e.g. the ship alone on a golden sea, a storm with lightning, an island in
+   mist, a lighthouse beam, the town's sky at sunset. Budget: at most ~250 frames (~28 min) of insert rendering per run; skip the
+   inserts if the 19:00 reels would otherwise be late. Grade them warm/cool to sit next to the cartoon shots.
+3. Puzzle question / answer reels stay cartoon (they need text boards, faces and the podium), but every cartoon reel follows the
+   engine's look rules where it can: one low light source beside/behind the subject, shade a different colour from the light, haze
+   between near and far, one smooth camera move per shot, something new every 2 s, no burnt-white or black patches.
+
 ## >>> snip_farming 19:00 = "IN THIS TOWN" (owner, 26 Dec 2026) - REPLACES TINY TOWN from 27 Dec <<<
 Owner asked for "in this town / in this world" rule-story reels instead of Tiny Town. Do NOT make new Tiny Town episodes.
 Each reel is a standalone story in a new town (or world) with one impossible rule. 45-60 s, our own rules and characters only
@@ -32,7 +51,7 @@ draw comes true at noon; everyone gets one rewind a day; the more you complain t
 ## Daily schedule (Asia/Kolkata) - 5 reels/day, all in the 3D engine (pipeline/zach, see "3D engine" section)
 | account | 08:00 | 19:00 | 21:00 |
 |---|---|---|---|
-| snip_farming (6b2534cdb77058c0400f9823) | CURIOSITY "what if / facts" reel | IN THIS TOWN story | - |
+| snip_farming (6b2534cdb77058c0400f9823) | CURIOSITY reel (3d-animator-lite, made the afternoon before) | IN THIS TOWN story | - |
 | viral_ai_clash (6b268b21b77058c0402400b3) | PUZZLE QUESTION only | MOVIE RECAP Part N | PUZZLE ANSWER + leaderboard |
 Plus an Instagram STORY 20 min after every reel (pipeline/stories/mkstory.py, hook frame, never the answer).
 

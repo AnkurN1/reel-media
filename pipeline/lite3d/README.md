@@ -20,3 +20,23 @@ Local changes made to the example copies (redo them by hand, don't copy code fro
   ([35+0.6t, 60-1.6t, 3, -6, 9] and variant 2 [60+0.8t, 34-t, 1.6, 2, 13]), TOP and LEAP from q ('top'), a separate render
   length q 'len' with a long loop s=20. The giant wave looks right only from ~8 s to ~2 s before its crest reaches the camera.
 - Lightning flashes are flagged by glitch_scan2 (3 frames each); they are intended.
+
+## Making a full curiosity reel (the afternoon run, ~3.5 h in total)
+1. `git clone --depth 1 https://github.com/codesiddhant/3d-animator-lite.git /home/claude/ext/3d-animator-lite`, `cd skills/3d-animator-lite && npm install`
+   (Chrome is at /usr/bin/google-chrome). Read its SKILL.md and examples (paper-boat, lighthouse, red-umbrella, lanterns).
+2. Pick a topic that suits the engine (RUNBOOK list), verify facts with web search, write the narration `vo/k_<name>.json` (narr,
+   40-50 s, line 1 = the hook question, last line = comment/send/follow CTA), run kvo.py. Plan one shot per line (two angles for
+   lines over ~9 s); each shot's length = its line's slot.
+3. Build shots in /home/claude/a3d/shots/<shot>/ from the nearest example (copy the files it imports into the folder). Vertical:
+   --size=540x960 --n=1 for checks, look at every sheet, fix, then posters at 720x1280.
+4. Render ONE queue under nohup (`--video --n=1 --size=720x1280 --q=... --out=<dir>`), check each test.mp4 as it lands.
+5. Captions: mkvoenv.py -> CAPS -> ASS (see waves_subs.ass: captions at y 1640 below the subject, gold title + white subtitle
+   at the top for each fact). Music/SFX: `uv run $BEATS <name> --synth ...`, cues_<name> in aud/mixer.py (whoosh at cuts,
+   impact+thump on lightning/hits). Assemble with assemble.sh (trim/concat, 1080x1920 lanczos, subtitles, loudness -14).
+6. QA_GATE.md (lightning flashes are expected glitch-scan flags), host, schedule for the NEXT day 08:00 +05:30 on snip_farming
+   with a story at 08:20, record in state.json curiosity_done, message the owner.
+
+## Cinematic inserts for cartoon reels (morning run)
+Render one shot of 3-5 s (`--q="s=<len>"` or a len/loop pair) at 720x1280 --n=1, scale to 1080x1920 and concat it into the
+cartoon reel at a cut (before the first cartoon shot of a new place works best), with a whoosh on the cut. Keep the narration
+running over it. Max ~250 frames per run.
