@@ -18,8 +18,9 @@ Keep captions and the comment/follow ending. Fast steady narration.
 Engine + rules + licence + speed notes: pipeline/lite3d/README.md (READ IT; never commit the skill's files). It draws sea, sky,
 storm, rain, mist, light and things, but NO people, animals, faces, text or sound, and it is slow (~6.7 s/frame at 720x1280).
 1. snip_farming 08:00 CURIOSITY = fully in this style (several shots cut together + our narrator, ASS captions with big fact titles,
-   mixer.py music/SFX). Made by the separate LITE3D AFTERNOON RUN the day BEFORE (trigger ~13:17 IST), because a 45 s reel takes
-   ~2.5 h to render. The morning run SKIPS this slot when Buffer already has it; only if it is missing does the morning run make a
+   mixer.py music/SFX). It is made the day BEFORE, because a 45 s reel takes ~2.5 h to render: by a separate LITE3D afternoon
+   run if the owner adds that scheduled task, otherwise by the MORNING RUN as its LAST step (step 5 below: after today's reels and
+   stories are scheduled, make TOMORROW's curiosity reel and schedule it for tomorrow 08:00 + story 08:20). The morning run SKIPS this slot when Buffer already has it; only if it is missing does the morning run make a
    cartoon curiosity reel as a fallback (and tells the owner). Topics must suit the engine: oceans, waves, storms, lightning,
    weather, light, the sky, lighthouses, ships/boats as objects. Done: biggest waves (28 Dec). Ideas: how deep is the ocean (Mariana
    Trench); why is the sea salty; what happens when lightning hits the sea; how fast raindrops fall; why sunsets are red; the
@@ -56,10 +57,15 @@ draw comes true at noon; everyone gets one rewind a day; the more you complain t
 Plus an Instagram STORY 20 min after every reel (pipeline/stories/mkstory.py, hook frame, never the answer).
 
 ## Runs
-1. MORNING RUN (trigger fires ~05:47 IST, right after the usage limit resets): make the day's 4 reels, in this order, scheduling each
+1. MORNING RUN (trigger fires ~05:47 IST, right after the usage limit resets): make the day's reels, in this order, scheduling each
    as soon as it passes QA: (a) puzzle question 08:00, (b) curiosity 08:00, (c) In This Town 19:00, (d) recap part 19:00. If an 08:00
    reel cannot be ready by 08:00, post it with shareNow as soon as it passes (never skip it). Reels for a slot that already has a post
    in Buffer are skipped (check list_posts first; some may have been made the day before).
+   (b) is normally already scheduled the day before (cinematic style); make a cartoon curiosity reel only if the slot is empty.
+   Render the cinematic inserts for (c)/(d) first (CINEMATIC STYLE item 2), while the puzzle builds.
+   (e) LAST STEP, from 28 Dec: if tomorrow's snip_farming 08:00 slot is empty, make TOMORROW's curiosity reel in the
+   3d-animator-lite style (pipeline/lite3d/README.md), schedule it for tomorrow 08:00 + story 08:20, and push state after each
+   rendered shot so a later run can resume. Tell the owner in the final message.
 2. ANSWER RUN (trigger ~20:03 IST): make the 21:00 answer reel for that morning's puzzle.
    FIRST check list_posts: if a 21:00 answer reel is already scheduled (the owner may send the screenshot in another chat), do nothing.
    Latest answer template: pipeline/zach/ans2 (cartoon look, avatars in src/avatars.js which is gitignored: never commit commenter pictures).
