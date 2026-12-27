@@ -445,6 +445,19 @@ def cues_moon1():
     c += [(L[7] - 0.1, chord(0.12, 2.0, 293.7)), (L[7] + 4.0, bell(0.2, 1175))]
     return c
 
+def cues_ti1():
+    import json as _j
+    L = [l["start"] for l in _j.load(open("/home/claude/vo/kti1/timeline.json"))["lines"]]
+    c = [(0.05, chord(0.1, 1.6, 220.0)), (0.1, creak(0.25, 0.7)), (3.6, thump(0.4))]
+    c += [(L[1] - 0.1, whoosh(0.2, 0.7)), (L[1] + 0.1, chord(0.12, 2.0, 293.7)), (L[1] + 1.0, step(0.3)), (L[1] + 2.0, step(0.3)), (L[1] + 3.0, step(0.3)), (L[1] + 6.6, thump(0.4))]
+    c += [(L[2] - 0.15, whoosh(0.15, 0.5)), (L[3] - 0.1, whoosh(0.15, 0.5)), (L[3] + 1.6, impact(0.5)), (L[3] + 4.8, whoosh(0.15, 0.5)), (L[3] + 5.6, creak(0.35, 0.7)), (L[3] + 6.0, shimmer(0.14, 1.4))]
+    c += [(L[4] - 0.1, whoosh(0.15, 0.5)), (L[4] + 0.3, pop(0.25)), (L[4] + 3.1, bell(0.18, 988)), (L[4] + 3.15, shimmer(0.14, 1.2))]
+    c += [(L[5] - 0.1, whoosh(0.2, 0.6))] + [(L[5] + 0.4 + k * 0.28, step(0.35)) for k in range(10)] + [(L[5] + 3.5, whoosh(0.15, 0.5)), (L[5] + 4.3, pop(0.25))]
+    c += [(L[6] - 0.1, whoosh(0.25, 1.2)), (L[6] + 0.5, pop(0.25)), (L[6] + 3.3, whoosh(0.15, 0.5)), (L[6] + 3.8, chirp(0.25)), (L[6] + 4.6, chirp(0.25))]
+    c += [(L[7] - 0.1, whoosh(0.15, 0.5)), (L[7] + 2.4, step(0.3)), (L[7] + 3.4, creak(0.3, 0.6)), (L[7] + 4.3, thump(0.35))]
+    c += [(L[8] - 0.1, chord(0.12, 2.5, 196.0)), (L[9] - 0.05, impact(0.6)), (L[9] + 2.6, pop(0.25)), (L[9] + 2.7, bell(0.2, 1175))]
+    return c
+
 def cues_qhens():
     import json as _j
     L = [l["start"] for l in _j.load(open("/home/claude/vo/kqhens/timeline.json"))["lines"]]
@@ -547,6 +560,7 @@ def cues_odyssey2():
     return c
 
 CONF = {
+    "ti1": ("/home/claude/vo/kti1/vo.wav", "ti1", cues_ti1, 0.3),
     "moon1": ("/home/claude/vo/kmoon1/vo.wav", "moon1", cues_moon1, 0.28),
     "q1lily": ("/home/claude/vo/kq1lily/vo.wav", "q1lily", cues_q1lily, 0.28),
     "ans2": ("/home/claude/vo/kans1226/vo.wav", "ans2", cues_ans2, 0.28),

@@ -679,8 +679,8 @@ function tEnd({ makeStage }) {   // Jim's eyes over the apples; PART 2 card
   const card = titleCard('PART 2', 'follow so you don\u2019t miss it', '#ffd23a'); D.scene.add(card);
   return { scene: D.scene, camera: c, update(t, T) { D.sea.update(T, 0.1); bobShip(D.ship, T, 0.1, 0, 2, 0);
     stand(jim, T, { neck: [0.05, 0, 0] }); jim.setMouth(0.5); jim.root.position.y = 0.58 + Math.sin(T * 2) * 0.02;
-    deckCam(c, D.ship, [2.05, 2.05, -1.9 + t * 0.06], [2.1, 1.8, 0.25]);
-    const k = popK(T, L[9] + 2.6, 0.4); const fw = new THREE.Vector3(); c.getWorldDirection(fw); card.position.copy(c.position).addScaledVector(fw, 3.2); card.position.y += 0.72; card.lookAt(c.position); card.scale.setScalar(k * 0.4);
+    deckCam(c, D.ship, [2.05, 2.15, -2.1 + t * 0.06], [2.1, 2.05, 0.25]);
+    const k = popK(T, L[9] + 2.6, 0.4); const fw = new THREE.Vector3(); c.getWorldDirection(fw); card.position.copy(c.position).addScaledVector(fw, 3.2); card.position.y += 0.8; card.lookAt(c.position); card.material.depthTest = false; card.renderOrder = 20; card.scale.setScalar(k * 0.4);
     return { bloom: 0.6 }; } };
 }
 const T0 = [0, L[1] - 0.1, L[2] - 0.15, L[3] - 0.1, L[3] + 4.9, L[4] - 0.1, L[5] - 0.1, L[5] + 3.6, L[6] - 0.1, L[6] + 3.4, L[7] - 0.1, L[8] - 0.1, L[9] - 0.1, TOTAL];
