@@ -78,6 +78,8 @@ function head(g, x, y, R, st, turn, back, tilt) {
   if (st.hat === 'chef') { for (const [x, y, r] of [[-0.45, -1.5, 0.42], [0.45, -1.5, 0.42], [0, -1.72, 0.52]]) oval(g, x * R, y * R, r * R, r * R, '#ffffff'); shape(g, () => g.roundRect(-R * 0.62, -R * 1.42, R * 1.24, R * 0.55, 10), '#ffffff'); }
   if (st.hat === 'cap') { shape(g, () => { g.arc(0, -R * 0.68, R * 0.88, Math.PI, 0); }, st.capColor); oval(g, turn * R * 0.9 + R * 0.25, -R * 0.66, R * 0.68, R * 0.14, st.capColor); }
   if (st.hat === 'straw') { shape(g, () => g.arc(0, -R * 0.78, R * 0.7, Math.PI, 0), '#f0c85a'); oval(g, 0, -R * 0.74, R * 1.42, R * 0.23, '#f0c85a'); g.fillStyle = '#b5452f'; g.fillRect(-R * 0.69, -R * 1.02, R * 1.38, R * 0.15); }
+  if (st.hat === 'tricorn') { shape(g, () => { g.moveTo(-R * 1.32, -R * 0.62); g.quadraticCurveTo(-R * 0.75, -R * 0.95, -R * 0.62, -R * 1.6); g.quadraticCurveTo(0, -R * 1.28, R * 0.62, -R * 1.6); g.quadraticCurveTo(R * 0.75, -R * 0.95, R * 1.32, -R * 0.62); g.quadraticCurveTo(0, -R * 0.92, -R * 1.32, -R * 0.62); }, '#2b2230'); stroke(g, () => { g.moveTo(-R * 1.15, -R * 0.7); g.quadraticCurveTo(0, -R * 0.98, R * 1.15, -R * 0.7); }, 8, '#e0b040'); }
+  if (st.hat === 'bandana') { shape(g, () => g.arc(0, -R * 0.55, R * 0.98, Math.PI * 1.02, Math.PI * 1.98), st.capColor || '#c0392b'); oval(g, -R * 1.0, -R * 0.45, R * 0.2, R * 0.16, st.capColor || '#c0392b', 6); g.fillStyle = '#fff'; for (const [x, y] of [[-0.4, -1.05], [0.1, -1.2], [0.5, -0.95]]) { g.beginPath(); g.arc(x * R, y * R, R * 0.07, 0, 7); g.fill(); } }
   if (st.hat === 'crown') shape(g, () => { const y0 = -R * 0.88; g.moveTo(-R * 0.62, y0); g.lineTo(-R * 0.68, y0 - R * 0.55); g.lineTo(-R * 0.3, y0 - R * 0.25); g.lineTo(0, y0 - R * 0.66); g.lineTo(R * 0.3, y0 - R * 0.25); g.lineTo(R * 0.68, y0 - R * 0.55); g.lineTo(R * 0.62, y0); }, '#f4c430');
   g.restore();
 }
@@ -100,7 +102,7 @@ function draw(c, h, st, cam) {
   const spread = (a, b, m) => { const mx = (a[0] + b[0]) / 2; const half = Math.max(m, Math.abs(a[0] - b[0]) / 2); const s = a[0] < b[0] ? -1 : 1; return [[mx + s * half, a[1]], [mx - s * half, b[1]]]; };
   const [sl, sr] = spread(shL, shR, 46), [hl, hr] = spread(hipL, hipR, 34);
   const legs = [[hl, Ju('lKn'), Ju('lAn')], [hr, Ju('rKn'), Ju('rAn')]];
-  for (const L of legs) { limb(g, L, 40, st.pants); oval(g, L[2][0] + turn * 34, L[2][1] + 14, 44, 25, st.shoe, 8); }
+  legs.forEach((L, i) => { if (st.peg && i === 1) { limb(g, [L[0], L[1]], 40, st.pants); limb(g, [L[1], L[2]], 16, '#9a6a3a'); return; } limb(g, L, 40, st.pants); oval(g, L[2][0] + turn * 34, L[2][1] + 14, 44, 25, st.shoe, 8); });
   const armCol = st.sleeve || st.skin;
   const arm = (a, el, wr) => { limb(g, [a, el, wr], 34, armCol); limb(g, [a, [(a[0] * 1.4 + el[0] * 0.6) / 2, (a[1] * 1.4 + el[1] * 0.6) / 2]], 44, st.cloth); oval(g, wr[0], wr[1], 25, 25, st.skin, 7); };
   const L = [sl, Ju('lEl'), Ju('lWr')], R2 = [sr, Ju('rEl'), Ju('rWr')];
@@ -138,6 +140,14 @@ export const CAST = {
   'f0ede4': { hat: 'chef', expr: 'happy' },                                // baker
   'c4558a': { long: true, dress: true, expr: 'happy' },
   '3aa08a': { long: true, dress: true, expr: 'happy' },                    // Calypso
+  '5a9a3a': { expr: 'wow' },                                               // Jim Hawkins (Treasure Island)
+  'b0507a': { long: true, dress: true, bun: true, expr: 'happy' },          // Jim's mother
+  '3a4a6a': { hat: 'tricorn', expr: 'stern' },                             // Billy Bones, the old sailor
+  '8a4a2a': { hat: 'tricorn', peg: true, expr: 'happy' },                  // Long John Silver
+  'c0392b': { hat: 'bandana', capColor: '#2b2230', expr: 'stern' },        // pirate 1
+  '4a4a55': { hat: 'bandana', capColor: '#c0392b', expr: 'stern' },        // pirate 2
+  '1f2a44': { hat: 'top', expr: 'happy' },                                 // Doctor Livesey
+  '7a2a6a': { expr: 'joy' },                                               // Squire Trelawney
 };
 
 export function styleFor(opts, extra = {}) {
@@ -152,6 +162,12 @@ const all = (keys, e) => Object.fromEntries(keys.map(k => [k, e]));
 const TOWN = [M, N, B], SUIT = [S1, S2, S3];
 const MI = '2f9fd0', BK = 'f0ede4', EX = ['3f6f9a', '4f7f5a', 'c9a040', 'c4558a'], FOLK = [BK, N, ...EX];
 export const BEATS = {
+  ti1: [[0, { '5a9a3a': 'wow', '8a4a2a': 'stern', 'c0392b': 'stern' }], [5.4, { '3a4a6a': 'stern', '5a9a3a': 'happy', 'b0507a': 'happy' }], [9.5, { '5a9a3a': 'joy' }], [13.9, { '3a4a6a': 'stern', '5a9a3a': 'wow' }],
+    [16.9, { '3a4a6a': 'wow' }], [18.5, { '3a4a6a': 'sad' }], [21.8, { '5a9a3a': 'sad', 'b0507a': 'sad' }], [22.6, { '5a9a3a': 'wow', 'b0507a': 'wow' }], [25.2, { '5a9a3a': 'wow' }], [28.3, { '5a9a3a': 'joy' }],
+    [31.0, { '5a9a3a': 'wow', 'c0392b': 'stern', '4a4a55': 'stern' }], [34.6, { '5a9a3a': 'happy', '1f2a44': 'wow', '7a2a6a': 'joy' }], [37.1, { '8a4a2a': 'joy', '5a9a3a': 'joy' }], [43.4, { '5a9a3a': 'happy' }],
+    [49.1, { '8a4a2a': 'stern', 'c0392b': 'joy', '4a4a55': 'joy' }], [52.5, { '5a9a3a': 'wow' }]],
+  moon1: [[0, { 'e0573a': 'happy' }], [2.0, { 'e0573a': 'wow' }], [8.1, { 'e0573a': 'wow' }], [9.6, { 'e0573a': 'happy' }], [23.4, { 'e0573a': 'stern' }], [25.0, { 'e0573a': 'joy' }], [36.1, { 'e0573a': 'joy' }]],
+  q1lily: [[0, { '7a5a3a': 'happy' }], [3.3, { '7a5a3a': 'wow' }], [6.0, { '7a5a3a': 'joy' }], [8.6, { '7a5a3a': 'wow' }], [10.6, { '7a5a3a': 'stern' }], [12.1, { '7a5a3a': 'happy' }], [20.7, { '7a5a3a': 'joy' }]],
   ans2: [[0, { '7a5a3a': 'happy' }], [8.6, { '7a5a3a': 'stern' }], [11.8, { '7a5a3a': 'joy' }], [15.4, { '7a5a3a': 'happy' }], [28.2, { '7a5a3a': 'joy' }]],
   town1: [[0, { [MI]: 'happy', [M]: 'happy', ...all(FOLK, 'joy') }], [3.1, { [MI]: 'sad' }], [9.8, { [MI]: 'wow', [BK]: 'joy' }], [13.4, { [MI]: 'happy', [N]: 'joy' }],
     [16.3, all(FOLK, 'joy')], [19.5, { [MI]: 'sad' }], [23.2, { [MI]: 'wow', [M]: 'joy' }], [28.6, { [M]: 'wow', ...all(FOLK, 'wow') }], [33.5, { [MI]: 'stern' }],

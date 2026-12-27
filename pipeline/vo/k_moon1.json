@@ -1,0 +1,10 @@
+{"lead": 0.15, "tail": 1.8, "lines": [
+ {"who": "narr", "text": "What if the Moon disappeared tonight?", "gap": 0.35},
+ {"who": "narr", "text": "You'd notice it first at night. With no moonlight, the night sky would get much darker. Just stars.", "gap": 0.3},
+ {"who": "traveler", "text": "Wait... where did it go?", "gap": 0.3},
+ {"who": "narr", "text": "Then the oceans. The Moon's pull makes most of the tides. Without it, tides would shrink to about a third, with only the Sun pulling.", "gap": 0.35},
+ {"who": "narr", "text": "And over millions of years, the Earth could start wobbling on its axis, making the seasons wild.", "gap": 0.35},
+ {"who": "narr", "text": "You see, the Moon is like a hand steadying a spinning top.", "gap": 0.35},
+ {"who": "narr", "text": "And here's the twist. The Moon really is leaving us. It drifts almost four centimetres farther away every year, about as fast as your fingernails grow.", "gap": 0.35},
+ {"who": "narr", "text": "Would you miss the Moon? Comment below, send this to a friend who loves the night sky, and follow for more what ifs.", "gap": 0.2}
+]}

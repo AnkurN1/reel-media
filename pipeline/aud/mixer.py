@@ -421,6 +421,30 @@ def cues_qsheep():
     c += [(L[5], chord(0.12, 2.0, 392.0)), (L[5] + 3.6, bell(0.22, 1175))]
     return c
 
+def cues_q1lily():
+    import json as _j
+    L = [l["start"] for l in _j.load(open("/home/claude/vo/kq1lily/timeline.json"))["lines"]]
+    c = [(0.1, pop(0.25)), (L[1] - 0.1, whoosh(0.15, 0.5)), (L[1] - 0.05, pop(0.2))]
+    c += [(L[1] + 0.2 + i * 0.36, pop(0.14 + 0.02 * i)) for i in range(7)]
+    c += [(L[2] - 0.1, whoosh(0.2, 0.7)), (L[2] + 0.15, shimmer(0.12, 1.0))]
+    c += [(L[2] + 0.15 + k * 0.07, pop(0.06)) for k in range(12)]
+    c += [(L[3] - 0.1, whoosh(0.15, 0.5)), (L[4] - 0.25, impact(0.4)), (L[4] - 0.1, shimmer(0.1, 1.0))]
+    c += [(L[5] - 0.1, whoosh(0.2, 0.6)), (L[5] + 0.3, bell(0.14, 880)), (L[6] - 0.1, whoosh(0.2, 0.8))]
+    c += [(L[6], chord(0.12, 2.0, 349.2)), (L[6] + 3.6, bell(0.22, 1175))]
+    return c
+
+def cues_moon1():
+    import json as _j
+    L = [l["start"] for l in _j.load(open("/home/claude/vo/kmoon1/timeline.json"))["lines"]]
+    c = [(0.05, whoosh(0.2, 1.0)), (0.1, chord(0.1, 1.4, 293.7)), (1.5, impact(0.6)), (1.52, shimmer(0.14, 1.0))]
+    c += [(L[1] - 0.1, whoosh(0.15, 0.5)), (L[1] + 2.5, whoosh(0.15, 0.5)), (L[1] + 3.2, pop(0.25))]
+    c += [(L[2] - 0.1, pop(0.2)), (L[3] - 0.1, whoosh(0.15, 0.5)), (L[3] + 3.6, shimmer(0.12, 1.0)), (L[3] + 4.6, pop(0.25))]
+    c += [(L[4] - 0.1, whoosh(0.15, 0.5)), (L[4] + 1.6, pop(0.25)), (L[4] + 2.5, whoosh(0.3, 2.0))]
+    c += [(L[5] - 0.1, whoosh(0.15, 0.5)), (L[5] + 1.6, thump(0.4)), (L[5] + 1.65, bell(0.14, 988))]
+    c += [(L[6] - 0.1, whoosh(0.15, 0.5)), (L[6] + 0.25, impact(0.4)), (L[6] + 4.2, pop(0.25))]
+    c += [(L[7] - 0.1, chord(0.12, 2.0, 293.7)), (L[7] + 4.0, bell(0.2, 1175))]
+    return c
+
 def cues_qhens():
     import json as _j
     L = [l["start"] for l in _j.load(open("/home/claude/vo/kqhens/timeline.json"))["lines"]]
@@ -523,6 +547,8 @@ def cues_odyssey2():
     return c
 
 CONF = {
+    "moon1": ("/home/claude/vo/kmoon1/vo.wav", "moon1", cues_moon1, 0.28),
+    "q1lily": ("/home/claude/vo/kq1lily/vo.wav", "q1lily", cues_q1lily, 0.28),
     "ans2": ("/home/claude/vo/kans1226/vo.wav", "ans2", cues_ans2, 0.28),
     "town1": ("/home/claude/vo/ktown1/vo.wav", "town1", cues_town1, 0.3),
     "odyssey3": ("/home/claude/vo/kodyssey3/vo.wav", "odyssey3", cues_odyssey3, 0.3),

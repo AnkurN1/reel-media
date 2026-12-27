@@ -1,0 +1,12 @@
+{"lead": 0.15, "tail": 1.6, "lines": [
+ {"who": "narr", "text": "A boy is hiding in an apple barrel on a pirate ship, and he just heard something terrible.", "gap": 0.35},
+ {"who": "narr", "text": "Treasure Island, part one. It started at Jim's family inn by the sea, when an old sailor arrived with a heavy sea chest, and a warning.", "gap": 0.3},
+ {"who": "crew", "text": "Keep your eye open for a seafaring man with one leg!", "gap": 0.35},
+ {"who": "narr", "text": "One night, pirates sent the old sailor the black spot, a pirate's warning. By morning the old captain was gone, and Jim opened his chest.", "gap": 0.3},
+ {"who": "narr", "text": "Inside, wrapped in oilcloth, was a map of an island, with a red X. Captain Flint's treasure!", "gap": 0.35},
+ {"who": "narr", "text": "Pirates stormed the inn to find it, but Jim slipped away with the map, straight to the doctor and the squire.", "gap": 0.35},
+ {"who": "narr", "text": "They bought a ship, the Hispaniola, and hired a cheerful cook with one leg and a parrot: Long John Silver.", "gap": 0.35},
+ {"who": "narr", "text": "Then, one night at sea, Jim climbed into the apple barrel for a snack, and heard Silver whisper.", "gap": 0.3},
+ {"who": "odys", "text": "When we've found the treasure, lads, this ship is ours.", "gap": 0.35},
+ {"who": "narr", "text": "A man with one leg. Jim's heart froze. Follow so you don't miss Part 2.", "gap": 0.2}
+]}

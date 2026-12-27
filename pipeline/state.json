@@ -304,6 +304,17 @@
    "question_post": "6b2f0b3b3b7750b7eac547b6",
    "story": "6b2f0b4073b72b98a4e61ae1",
    "film": "pipeline/zach/qhens"
+  },
+  {
+   "name": "Maths trap: lily pads double every day, pond full on day 48 - on which day was it half full? (answer day 47)",
+   "date": "2026-12-27",
+   "slot": "08:00 question",
+   "answer": "47",
+   "common_wrong": "24",
+   "question_post": "6b305e9237f76de5f0b28e7d",
+   "story": "6b305e923b7750b7ea3bb723",
+   "film": "pipeline/zach/q1lily",
+   "qa": "PASS: hook kid face + puzzle board at 0 s; pads double 1->64 with DAY counter, DAY 48 FULL burst, 'HALF = DAY ?', empty podium, CTA; 26.7 s; 1080x1920 h264/aac 30fps; -14.0 LUFS TP -3.1; no silence >1.5 s; glitch 0/802; 10+3 check stills + 8 final frames viewed; answer verified: area doubles daily, so the day before full (47) it was half"
   }
  ],
  "log": [
@@ -444,7 +455,14 @@
    "post": "6b2f1a099150bd720a7ba944",
    "note": "Odyssey Part 3 (finale) scheduled ~07:06 IST + story 19:20 6b2f1a09b240e18b87be2c47. Morning run done: all 4 reels + 4 stories scheduled by 07:06 IST."
   },
-  "26 Dec ~12:50 IST: owner approved the cartoon style; Tiny Town EP3 and Odyssey Part 3 (19:00) and both 19:20 stories re-rendered with pipeline/zach/toonkit and swapped into the same Buffer posts. QA: glitch 0, -14.0 LUFS, frames viewed."
+  "26 Dec ~12:50 IST: owner approved the cartoon style; Tiny Town EP3 and Odyssey Part 3 (19:00) and both 19:20 stories re-rendered with pipeline/zach/toonkit and swapped into the same Buffer posts. QA: glitch 0, -14.0 LUFS, frames viewed.",
+  {
+   "date": "2026-12-27",
+   "account": "viral_ai_clash",
+   "slot": "08:00",
+   "post": "6b305e9237f76de5f0b28e7d",
+   "note": "puzzle question (lily pads) scheduled ~06:10 IST + story 08:20 6b305e923b7750b7ea3bb723"
+  }
  ],
  "trends": [
   {
@@ -477,6 +495,11 @@
    "date": "2026-12-26",
    "what": "quick check: quiz/brain-teaser reels and 'what if' explainers still recommended formats; nothing new rising",
    "how_used": "maths-trap puzzle (hens) because the bow/present maths trap is our best performer; curiosity reel on a classic what-if"
+  },
+  {
+   "date": "2026-12-27",
+   "what": "quick check: classic viral riddles and maths brain-teaser traps still circulating widely; nothing new rising",
+   "how_used": "exponential-growth maths trap (lily pads) as today's puzzle; what-if Moon explainer"
   }
  ],
  "learnings": [
@@ -645,6 +668,17 @@
     "rule": "never state how many others were correct",
     "qa": "PASS: 1080x1920 h264/aac 30fps, 37.5 s, -14.2 LUFS TP -3.2, no silence >1.5 s, glitch 0/1125, 22 final frames viewed"
    }
+  },
+  "2026-12-27": {
+   "question": [
+    "Lily pads double every day.",
+    "Day 48: the pond is full.",
+    "On which day was it half full?"
+   ],
+   "answer": "47",
+   "common_wrong": "24",
+   "post": "6b305e9237f76de5f0b28e7d",
+   "answer_reel": "21:00 by the answer run (make from pipeline/zach/ans2 template; why: it doubles each day, so half full is one day before full)"
   }
  },
  "buffer_limit_note": "Buffer plan allows 10 scheduled posts at once: morning run schedules at most 4 reels + 4 stories.",
