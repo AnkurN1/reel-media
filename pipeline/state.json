@@ -700,7 +700,23 @@
    "answer": "47",
    "common_wrong": "24",
    "post": "6b305e9237f76de5f0b28e7d",
-   "answer_reel": "21:00 by the answer run (make from pipeline/zach/ans2 template; why: it doubles each day, so half full is one day before full)"
+   "answer_reel": {
+    "post": "6b30c101c0bef71c691c7907",
+    "story": "6b30c10208ffecf39ed2fbf3",
+    "slot": "21:00",
+    "story_slot": "21:20",
+    "project": "pipeline/zach/ans3 (q1lily pond + ans2 podium), vo k_ans1227.json, aud cues_ans3",
+    "comment_source": "owner screenshot sent in chat 12:44 IST (Instagram activity list, oldest = bottom)",
+    "winners": [
+     "@filzakhan1232",
+     "@gagesalazar75",
+     "@charlottepunkari"
+    ],
+    "correct_seen": 7,
+    "wrong_seen": "none in screenshot (24 used only as 'tempted to say' trap line)",
+    "rule": "never state how many others were correct",
+    "qa": "PASS: 1080x1920 h264/aac 30fps, 36.07 s, -14.0 LUFS TP -3.4, no silence >1.5 s, glitch 0/1082, 13 final frames + 18 stills viewed, re-encoded 15M -> 68 MB"
+   }
   }
  },
  "buffer_limit_note": "Buffer plan allows 10 scheduled posts at once: morning run schedules at most 4 reels + 4 stories.",
