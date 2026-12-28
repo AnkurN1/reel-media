@@ -620,7 +620,27 @@ def cues_ans3():
           (L[10], chord(0.12, 2.0, 349.2)), (L[10] + 4.8, bell(0.22, 1175))]
     return c
 
+def cues_ans4():
+    import json as _j
+    L = [l["start"] for l in _j.load(open("/home/claude/vo/kans1228/timeline.json"))["lines"]]
+    W3, W2, W1, MO = L[6] + 0.9, L[7] + 0.85, L[8] + 1.0, L[9] + 0.15
+    CL0, SL0, NT = L[1] + 2.45, L[1] + 4.05, L[1] + 3.9
+    C0, CD, D8, D0, D1 = L[4] + 0.35, 0.74, L[4] + 5.8, L[4] + 6.1, L[4] + 8.4
+    c = [(0.1, pop(0.25))]
+    c += [(t, whoosh(0.15, 0.5)) for t in (L[1] - 0.1, L[1] + 2.2, L[1] + 6.1, L[2] - 0.1, L[3] - 0.1, L[4] - 0.1, D8 - 0.1, L[5] - 0.1)]
+    c += [(CL0 + i * 0.28, pop(0.1 + 0.02 * i)) for i in range(4)] + [(NT, bell(0.12, 660)), (SL0, whoosh(0.18, 1.3)), (L[1] + 6.3, pop(0.3))]
+    c += [(L[2] + 0.2, pop(0.3)), (L[2] + 1.5, impact(0.45)), (L[2] + 1.55, trombone(0.1))]
+    c += [(L[3] + 0.75, pop(0.35)), (L[3] + 0.75, shimmer(0.18, 1.4)), (L[3] + 0.85, chord(0.15, 2.0, 440.0))]
+    c += [(C0 + k * CD, pop(0.1 + 0.012 * k)) for k in range(7)] + [(C0 + k * CD + 0.42, whoosh(0.06, 0.3)) for k in range(7)]
+    c += [(D8, bell(0.14, 784))] + [(D0 + i * 0.5, pop(0.14 + 0.03 * i)) for i in range(5)]
+    c += [(D1 - 0.15, whoosh(0.2, 0.5)), (D1, impact(0.4)), (D1 + 0.05, shimmer(0.2, 1.6)), (D1 + 0.1, chord(0.16, 2.0, 523.3))]
+    for t0 in (W3, W2): c += [(t0, whoosh(0.15, 0.4)), (t0 + 0.5, thump(0.4)), (t0 + 0.55, bell(0.18, 988))]
+    c += [(W1 - 0.6, whoosh(0.25, 0.6)), (W1 + 0.5, thump(0.5)), (W1 + 0.55, chord(0.18, 2.4, 523.3)), (W1 + 0.6, shimmer(0.2, 1.6)), (MO, pop(0.3)),
+          (L[10], chord(0.12, 2.0, 349.2)), (L[10] + 4.8, bell(0.22, 1175))]
+    return c
+
 CONF = {
+    "ans4": ("/home/claude/vo/kans1228/vo.wav", "ans4", cues_ans4, 0.28),
     "ans3": ("/home/claude/vo/kans1227/vo.wav", "ans3", cues_ans3, 0.28),
     "waves": ("/home/claude/vo/kwaves/vo.wav", "waves", cues_waves, 0.3),
     "ti1": ("/home/claude/vo/kti1/vo.wav", "ti1", cues_ti1, 0.3),

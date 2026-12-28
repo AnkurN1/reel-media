@@ -1,0 +1,13 @@
+{"lead": 0.15, "tail": 1.6, "lines": [
+ {"who": "narr", "text": "This morning's puzzle. Did you get it right?", "gap": 0.35},
+ {"who": "narr", "text": "A snail climbs a ten metre wall. Three metres up every day, two metres back down every night. On which day does it reach the top?", "gap": 0.4},
+ {"who": "narr", "text": "Most of you said day ten. That's the trap!", "gap": 0.35},
+ {"who": "narr", "text": "The answer is day eight!", "gap": 0.35},
+ {"who": "narr", "text": "Each day and night, it only gains one metre. After seven days, it's at seven metres. On day eight, it climbs three more and reaches the top, before it can slide back!", "gap": 0.45},
+ {"who": "narr", "text": "Now, our top three.", "gap": 0.35},
+ {"who": "narr", "text": "Third place... Rizzaan!", "gap": 0.4},
+ {"who": "narr", "text": "Second place... Nate Dewey Stinson!", "gap": 0.4},
+ {"who": "narr", "text": "And first place... Rocca Fel!", "gap": 0.45},
+ {"who": "narr", "text": "And many, many more of you got it right too.", "gap": 0.35},
+ {"who": "narr", "text": "New puzzle tomorrow at eight. Comment first, and you could be up here. Follow so you don't miss it.", "gap": 0.2}
+]}

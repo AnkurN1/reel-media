@@ -176,6 +176,7 @@ export const BEATS = {
   moon1: [[0, { 'e0573a': 'happy' }], [2.0, { 'e0573a': 'wow' }], [8.1, { 'e0573a': 'wow' }], [9.6, { 'e0573a': 'happy' }], [23.4, { 'e0573a': 'stern' }], [25.0, { 'e0573a': 'joy' }], [36.1, { 'e0573a': 'joy' }]],
   q1lily: [[0, { '7a5a3a': 'happy' }], [3.3, { '7a5a3a': 'wow' }], [6.0, { '7a5a3a': 'joy' }], [8.6, { '7a5a3a': 'wow' }], [10.6, { '7a5a3a': 'stern' }], [12.1, { '7a5a3a': 'happy' }], [20.7, { '7a5a3a': 'joy' }]],
   qsnail: [[0, { '7a5a3a': 'happy' }], [2.6, { '7a5a3a': 'wow' }], [5.5, { '7a5a3a': 'joy' }], [7.9, { '7a5a3a': 'wow' }], [10.0, { '7a5a3a': 'stern' }], [12.2, { '7a5a3a': 'happy' }], [21.1, { '7a5a3a': 'joy' }]],
+  ans4: [[0, { '7a5a3a': 'happy' }], [2.5, { '7a5a3a': 'wow' }], [10.6, { '7a5a3a': 'stern' }], [13.9, { '7a5a3a': 'joy' }], [15.0, { '7a5a3a': 'happy' }], [24.3, { '7a5a3a': 'wow' }], [35.4, { '7a5a3a': 'joy' }]],
   ans3: [[0, { '7a5a3a': 'happy' }], [2.5, { '7a5a3a': 'wow' }], [8.5, { '7a5a3a': 'stern' }], [12.1, { '7a5a3a': 'joy' }], [13.1, { '7a5a3a': 'happy' }], [18.6, { '7a5a3a': 'joy' }]],
   ans2: [[0, { '7a5a3a': 'happy' }], [8.6, { '7a5a3a': 'stern' }], [11.8, { '7a5a3a': 'joy' }], [15.4, { '7a5a3a': 'happy' }], [28.2, { '7a5a3a': 'joy' }]],
   town2: [[0, { e07a2a: 'happy', [M]: 'happy', ...all(FOLK, 'joy') }], [0.5, { '3f6f9a': 'sad' }], [2.4, { '3f6f9a': 'wow' }], [4.6, { e07a2a: 'happy' }], [7.2, { e07a2a: 'sad' }],
