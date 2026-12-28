@@ -1,0 +1,17 @@
+# 3D cutout style (owner, 28 Dec 2026): use wherever possible
+
+Skill: owner's upload `3d-cutout-shorts.zip` ("3d-cutout-shorts-threejs"). It has NO licence file and this repo is public:
+NEVER commit its files here. Only our own `videos/<slug>/` files (scene.js, vo.json) live in this folder.
+A fresh session needs the skill from the owner (account skill or re-upload). Without it, use the toonkit cartoon look.
+
+Use for: snip 08:00 curiosity, viral puzzles (question + answer), recap and In This Town reels.
+It replaces the stickman-skill idea and is preferred over 3d-animator-lite (keep that only for sea/sky/storm topics).
+
+## Setup on a no-GPU box
+- Copy the skill to a working folder; `npm install three@0.187.0 --no-save --ignore-scripts --omit=optional`
+- tools/render.mjs: ANGLE='swiftshader', add '--enable-unsafe-swiftshader','--headless','--no-sandbox', and remove the
+  software-renderer exit on '/hello'.
+- CHROME=/opt/pw-browsers/chromium_headless_shell-*/chrome-headless-shell-linux64/chrome-headless-shell FFMPEG=ffmpeg
+- Voice: /home/claude/vo/kvo.py videos/<slug>/vo.json videos/<slug>; script.txt = the lines; `node tools/words.mjs videos/<slug> --align`
+- `node tools/render.mjs videos/<slug> --board`, then `--video --blur off` (~0.4 s/frame, 2 workers); loudnorm to -14 LUFS.
+- scene.js must export `film({ words, shots: SHOTS.map((s) => ({ from: s.from, to: s.to, build: () => s.build(s) })) })`.

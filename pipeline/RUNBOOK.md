@@ -1,5 +1,8 @@
 # >>> CURRENT PLAN (owner, 2026-12-24) - SUPERSEDES ANYTHING BELOW THAT DISAGREES <<<
 
+## >>> 3D CUTOUT STYLE (owner, 28 Dec 2026): use it wherever possible; see pipeline/cutout/README.md <<<
+Overrides the look sections below when the skill is available in the session. If it is not, keep the cartoon look and tell the owner.
+
 ## >>> LOOK: CARTOON STYLE (owner approved 26 Dec 2026) - EVERY new reel on BOTH accounts uses it <<<
 Flat 2D cartoon characters (our own designs) standing in the 3D world, black ink outlines, lens blur, glides + slow push-ins.
 Study source: github.com/mromidev/claude-animated-shorts (look and pacing only; never its characters, scripts or shots).
