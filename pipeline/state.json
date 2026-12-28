@@ -504,6 +504,13 @@
    "slot": "19:00",
    "post": "6b31be7831208f43e1caf9c4",
    "note": "Treasure Island Part 2 scheduled 07:12 IST + story 19:20 (6b31be79cd21efd262d64638)"
+  },
+  {
+   "date": "2026-12-28",
+   "account": "snip_farming",
+   "slot": "19:00",
+   "post": "6b31c0d0463a1e3678a8a984",
+   "note": "In This Town EP2 (complain = shrink) scheduled 07:22 IST + story 19:20 (6b31c0d031208f43e1cb9dde)"
   }
  ],
  "trends": [
@@ -916,6 +923,18 @@
     "buffer_post": "6b2f90f39150bd720aa0e24c",
     "story": "6b2f90f4b240e18b87e20826",
     "qa": "PASS: 1080x1920 h264/aac 30fps, 52.2 s, -14.2 LUFS TP -2.8, no silence >1.5 s, glitch 0/1566, 22 final frames viewed; original rule/characters; kid-friendly"
+   },
+   {
+    "ep": 2,
+    "date": "2026-12-28",
+    "rule": "every time you complain, you shrink",
+    "project": "pipeline/zach/town2",
+    "vo": "pipeline/vo/k_town2.json",
+    "slot": "19:00 snip_farming",
+    "buffer_post": "6b31c0d0463a1e3678a8a984",
+    "story": "6b31c0d031208f43e1cb9dde",
+    "story_summary": "Kit never complains but is the smallest kid; baker and Nana Dot complain and shrink (stairs even steeper); people smile through their teeth to stay tall; the mayor moans about weather/noise/soup, shrinks to mouse size, rolls down the drain; only Kit's small hand fits through the grate; mayor promises never to complain... 'that drain was really smelly' -> shrinks again; CTA what would make you shrink",
+    "qa": "PASS: hook rule sign COMPLAIN = SHRINK + Kit + townsman shrinking with UGH! bubble at 0-1.8 s; 19 shots, cut every 1.5-5 s; 57.3 s; 1080x1920 h264/aac 30fps 12 Mbps (83 MB); -14.0 LUFS TP -2.6; no silence >1.5 s; glitch 0/1718; ~35 check stills + 35 final frames viewed; re-rendered 10-17.6 s (complaint bubbles were cut off), 32-35.5 s and 51.5-52.8 s (white particle puffs covered the tiny mayor); voices milo (am_puck, Kit) / guard (baker) / nana / mayor; original rule + characters, kid-friendly. Weakest: Kit's kneel reads best from the side only; tiny-mayor shrink shot is small on screen."
    }
   ]
  }

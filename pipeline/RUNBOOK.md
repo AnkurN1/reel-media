@@ -88,7 +88,7 @@ Plus an Instagram STORY 20 min after every reel (pipeline/stories/mkstory.py, ho
   flee, no killing). Then pick the next public-domain adventure (Treasure Island, Journey to the Centre of the Earth, Around the World in 80 Days,
   Sinbad...). Each part 40-60 s, ends "Follow so you don't miss Part N+1". Engine project: pipeline/zach/ody1 (copy and extend).
 - Tiny Town (RETIRED after EP3, 26 Dec; replaced by In This Town): EP1 posted 24 Dec (Mochi sat on the town hall -> yarn -> bakery); EP2 25 Dec (sneeze -> Mayor's hat lands on Mochi; project pipeline/zach/tiny2); EP3 26 Dec (sleepy Mochi lured down with yarn, hat slides back to the Mayor; pipeline/zach/tiny3 = latest template). 
-- In This Town (snip 19:00): EP1 Balloon Town 27 Dec. Next: a new town and rule each day.
+- In This Town (snip 19:00): EP1 Balloon Town 27 Dec; EP2 complain = shrink 28 Dec (pipeline/zach/town2: Kit, speech bubbles, drain, stairs). Next: a new town and rule each day.
 - Curiosity (snip 08:00): "what if" / surprising facts explained in 3D, 30-50 s, hook question on frame 0, verified facts only, CTA
   "would you...? comment / send / follow". Done: hole through the Earth (25 Dec, zach/hole1), Earth stops spinning (26 Dec, zach/spin1 = globe + plaza template), Moon disappears (27 Dec, zach/moon1: cartoon Moon with a face, night plaza).
 - Puzzle: question 08:00 + answer 21:00 the same day. Never reuse a puzzle in state.json viral_puzzles_done.
