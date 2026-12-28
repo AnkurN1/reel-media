@@ -15,3 +15,7 @@ It replaces the stickman-skill idea and is preferred over 3d-animator-lite (keep
 - Voice: /home/claude/vo/kvo.py videos/<slug>/vo.json videos/<slug>; script.txt = the lines; `node tools/words.mjs videos/<slug> --align`
 - `node tools/render.mjs videos/<slug> --board`, then `--video --blur off` (~0.4 s/frame, 2 workers); loudnorm to -14 LUFS.
 - scene.js must export `film({ words, shots: SHOTS.map((s) => ({ from: s.from, to: s.to, build: () => s.build(s) })) })`.
+
+## Finishing (our files)
+Copy mix.py and finish.sh into the skill working folder. `bash finish.sh <slug> <shot start times> [bell times]` adds music + SFX,
+loudness, checks and a contact sheet. Latest full examples: tickle2/ (curiosity, 31 s) and clockq/ (puzzle question, 21 s).

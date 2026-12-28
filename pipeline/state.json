@@ -322,6 +322,12 @@
    "date": "2026-12-28",
    "slot": "08:00",
    "buffer_post": "6b31b1ac65381f754b733017"
+  },
+  {
+   "name": "Maths trap: clock takes 5 s to strike 6 - how long to strike 12? (answer 11 s)",
+   "date": "2026-12-29",
+   "slot": "08:00",
+   "buffer_post": "6b3219a6292e10551fc381ba"
   }
  ],
  "log": [
@@ -518,6 +524,12 @@
    "slot": "2026-12-29 08:00",
    "post": "6b31e179cd21efd262e2b480",
    "note": "tomorrow's cinematic curiosity (lightning at sea) scheduled 09:41 IST + story 08:20 (6b31e179463a1e3678b3f0ec)"
+  },
+  {
+   "date": "2026-12-28",
+   "account": "both",
+   "slot": "2026-12-29 08:00",
+   "note": "owner approved 3D cutout style: tickle reel (snip) + clock puzzle (viral) scheduled with stories. Lightning reel moved from 29 Dec to 30 Dec 08:00 (snip 30 Dec 08:00 is filled)."
   }
  ],
  "trends": [
@@ -793,6 +805,19 @@
     "rule": "never state how many others were correct",
     "qa": "PASS: 1080x1920 h264/aac 30fps, 42.37 s, -14.0 LUFS TP -3.5, no silence >1.5 s, glitch 0/1271, 15 final frames + 33 stills viewed (kid hidden in wall shots, +1 m label moved off captions), answer verified (net +1 m per day+night, 7 m after 7, day 8 climbs 3 m to the top), re-encoded 14M -> 75 MB"
    }
+  },
+  "2026-12-29": {
+   "question": [
+    "A clock takes 5 seconds to strike 6 o'clock.",
+    "How long does it take to strike 12?"
+   ],
+   "answer": "11 seconds",
+   "answer_explained": "6 strikes have 5 gaps in 5 seconds, so 1 second per gap. 12 strikes have 11 gaps = 11 seconds.",
+   "expected_common_wrong": "10",
+   "post": "6b3219a6292e10551fc381ba",
+   "story": "6b3219a6566862e1b5b4318b",
+   "project": "pipeline/cutout/clockq (3D cutout skill)",
+   "qa": "PASS: 1080x1920 h264/aac 30fps, 21.5 s (below the 25 s target), -14.5 LUFS, no silence >1.5 s, glitch 0/645, framing audit clean, storyboard and final frames viewed; narrator af_heart; answer verified; answer never shown"
   }
  },
  "buffer_limit_note": "Buffer plan allows 10 scheduled posts at once: morning run schedules at most 4 reels + 4 stories.",
@@ -850,6 +875,18 @@
     "https://www.weather.gov/safety/lightning-fish",
     "https://washington.edu/news/2017/09/07/ship-exhaust-makes-oceanic-thunderstorms-more-intense"
    ]
+  },
+  {
+   "name": "Why you can't tickle yourself",
+   "date": "2026-12-29",
+   "post": "6b3219a5db0813d082b76b47",
+   "story": "6b3219a61ba997d516339aea",
+   "project": "pipeline/cutout/tickle2",
+   "sources": [
+    "https://link.springer.com/article/10.1038/2870",
+    "https://Gwern.net/doc/psychology/neuroscience/1999-blakemore.pdf"
+   ],
+   "qa": "PASS: 30.9 s, 1080x1920, -14.2 LUFS, glitch 0/927"
   }
  ],
  "tinytown": [
