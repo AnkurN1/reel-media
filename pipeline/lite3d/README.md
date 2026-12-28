@@ -40,3 +40,10 @@ Local changes made to the example copies (redo them by hand, don't copy code fro
 Render one shot of 3-5 s (`--q="s=<len>"` or a len/loop pair) at 720x1280 --n=1, scale to 1080x1920 and concat it into the
 cartoon reel at a cut (before the first cartoon shot of a new place works best), with a whoosh on the cut. Keep the narration
 running over it. Max ~250 frames per run.
+
+## Lightning reel (29 Dec) - lighthouse example made parametric (redo by hand in the copy, never commit it)
+In shots/lh/shot.js: q 's' = seconds; 'k' = strike times "0.6,3.4" or 'none' (FLICKER keys built per strike, clamp t, no modulo);
+'b' = bolt "x,z"; 'fs' = flash strength (0.3-0.4 when the bolt is near, else it burns white; bolt colour uses min(1, f*2.5));
+'cam' + 'cam2' = start/end camera "ex_ey_ez_lx_ly_lz_fov" lerped with x*x*(3-2x) (engine smooth() takes 3 args - using it
+with one gives NaN and BLACK frames); water loop kept at 8. Lamp angle uses 8 s. Shot params: q_render.sh; cut list: assemble_light1.sh.
+Speed was ~6-9 s/frame at 720x1280 --n=1 (1,224 frames took ~2 h 20 min).

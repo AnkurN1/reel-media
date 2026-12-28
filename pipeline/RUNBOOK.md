@@ -22,7 +22,7 @@ storm, rain, mist, light and things, but NO people, animals, faces, text or soun
    run if the owner adds that scheduled task, otherwise by the MORNING RUN as its LAST step (step 5 below: after today's reels and
    stories are scheduled, make TOMORROW's curiosity reel and schedule it for tomorrow 08:00 + story 08:20). The morning run SKIPS this slot when Buffer already has it; only if it is missing does the morning run make a
    cartoon curiosity reel as a fallback (and tells the owner). Topics must suit the engine: oceans, waves, storms, lightning,
-   weather, light, the sky, lighthouses, ships/boats as objects. Done: biggest waves (28 Dec). Ideas: how deep is the ocean (Mariana
+   weather, light, the sky, lighthouses, ships/boats as objects. Done: biggest waves (28 Dec), lightning hits the sea (29 Dec). Ideas: how deep is the ocean (Mariana
    Trench); why is the sea salty; what happens when lightning hits the sea; how fast raindrops fall; why sunsets are red; the
    biggest hailstones; the Bermuda Triangle (myth vs facts); why a paper boat floats (and when it sinks); tsunami vs normal wave;
    how a lighthouse beam reaches 40 km. Verified facts only, sources in state.json.

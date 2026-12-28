@@ -511,6 +511,13 @@
    "slot": "19:00",
    "post": "6b31c0d0463a1e3678a8a984",
    "note": "In This Town EP2 (complain = shrink) scheduled 07:22 IST + story 19:20 (6b31c0d031208f43e1cb9dde)"
+  },
+  {
+   "date": "2026-12-28",
+   "account": "snip_farming",
+   "slot": "2026-12-29 08:00",
+   "post": "6b31e179cd21efd262e2b480",
+   "note": "tomorrow's cinematic curiosity (lightning at sea) scheduled 09:41 IST + story 08:20 (6b31e179463a1e3678b3f0ec)"
   }
  ],
  "trends": [
@@ -828,6 +835,21 @@
    "buffer_post": "6b30b3246a8dfd2bf790bc9b",
    "story": "6b30b32537f76de5f0ccb0ff",
    "qa": "PASS: hook paper boat + giant golden wave + 'HOW BIG CAN A WAVE GET?' at 0 s; 8 cuts (3.7-10 s apart) with lightning, platform hits, Nazare breakers, mega-wave push-in; 46.9 s; 1080x1920 h264/aac 30fps 13 Mbps (77 MB); -14.1 LUFS TP -2.8; no silence >1.5 s; glitch scan flags only the 3 lightning flashes (intended); 6 shot checks + 18 final frames viewed; captions moved below the boat; facts: Guinness (first proven rogue wave, Draupner 1 Jan 1995, 25.6 m), Guinness (Steudtner 26.21 m Nazare), Guinness/USGS (Lituya Bay 9 Jul 1958, 524 m run-up)"
+  },
+  {
+   "name": "What happens when lightning hits the sea? (50,000 F / 5x Sun's surface; current stays near the surface, most fish deeper are safe; dangerous for swimmers and small boats; nearly 2x lightning over busy shipping lanes)",
+   "date": "2026-12-29",
+   "slot": "08:00 snip_farming",
+   "engine": "3d-animator-lite (lighthouse storm example with strike/bolt/camera params + paper-boat example)",
+   "buffer_post": "6b31e179cd21efd262e2b480",
+   "story": "6b31e179463a1e3678b3f0ec",
+   "vo": "pipeline/vo/k_light1.json",
+   "qa": "PASS: hook storm + lighthouse + 'LIGHTNING vs THE SEA' title at 0 s, bolt hits the sea at 0.6 s; 7 shots cut at 5.7/9.3/13.3/16.9/20.8/29.5 s, 8 lightning strikes, giant-wave paper boat for the danger line; 36.4 s; 1080x1920 h264/aac 30fps 13 Mbps (57 MB); -14.0 LUFS TP -2.8; no silence >1.5 s; glitch scan flags only the lightning flash frames (19, intended); ~10 check stills + 15 final frames viewed; narr af_heart; facts verified 28 Dec. Weakest: the golden paper-boat shot is calmer/warmer than the storm shots around it.",
+   "sources": [
+    "https://weather.gov/safety/lightning-temperature",
+    "https://www.weather.gov/safety/lightning-fish",
+    "https://washington.edu/news/2017/09/07/ship-exhaust-makes-oceanic-thunderstorms-more-intense"
+   ]
   }
  ],
  "tinytown": [
