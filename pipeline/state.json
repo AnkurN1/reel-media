@@ -530,6 +530,13 @@
    "account": "both",
    "slot": "2026-12-29 08:00",
    "note": "owner approved 3D cutout style: tickle reel (snip) + clock puzzle (viral) scheduled with stories. Lightning reel moved from 29 Dec to 30 Dec 08:00 (snip 30 Dec 08:00 is filled)."
+  },
+  {
+   "date": "2026-12-28",
+   "account": "snip_farming",
+   "slot": "2026-12-29 19:00",
+   "post": "6b326988ceb6a7ba67e910d4",
+   "note": "In This Town EP3 (moon) in the new blocky 3D style, scheduled with 19:20 story. Do not make another ITT for 29 Dec."
   }
  ],
  "trends": [
@@ -1015,6 +1022,16 @@
     "story": "6b31c0d031208f43e1cb9dde",
     "story_summary": "Kit never complains but is the smallest kid; baker and Nana Dot complain and shrink (stairs even steeper); people smile through their teeth to stay tall; the mayor moans about weather/noise/soup, shrinks to mouse size, rolls down the drain; only Kit's small hand fits through the grate; mayor promises never to complain... 'that drain was really smelly' -> shrinks again; CTA what would make you shrink",
     "qa": "PASS: hook rule sign COMPLAIN = SHRINK + Kit + townsman shrinking with UGH! bubble at 0-1.8 s; 19 shots, cut every 1.5-5 s; 57.3 s; 1080x1920 h264/aac 30fps 12 Mbps (83 MB); -14.0 LUFS TP -2.6; no silence >1.5 s; glitch 0/1718; ~35 check stills + 35 final frames viewed; re-rendered 10-17.6 s (complaint bubbles were cut off), 32-35.5 s and 51.5-52.8 s (white particle puffs covered the tiny mayor); voices milo (am_puck, Kit) / guard (baker) / nana / mayor; original rule + characters, kid-friendly. Weakest: Kit's kneel reads best from the side only; tiny-mayor shrink shot is small on screen."
+   },
+   {
+    "ep": 3,
+    "date": "2026-12-29",
+    "rule": "running after dark wakes the moon",
+    "project": "pipeline/blocky/moon",
+    "slot": "19:00 snip_farming",
+    "buffer_post": "6b326988ceb6a7ba67e910d4",
+    "story": "6b326988ceb6a7ba67e910dd",
+    "qa": "PASS: 1080x1920 h264/aac 30fps 39.8 s, -14.2 LUFS TP -1.2, glitch 0/1192, frames viewed; blocky 3D style (owner approved 28 Dec)"
    }
   ]
  }
