@@ -81,7 +81,7 @@ Plus an Instagram STORY 20 min after every reel (pipeline/stories/mkstory.py, ho
    tonight at 9"), commit state.json after each reel, message the owner at the end (SendUserMessage + PushNotification summary).
 
 ## Series state
-- Movie recap (27 Dec): NOW TREASURE ISLAND (Stevenson, public domain). Part 1 posted 27 Dec 19:00 (pipeline/zach/ti1 = latest recap template: inn set, night/day ship deck with deckCam(), barrel, chest, map, Jim/Billy/Silver/pirates; toon CAST adds tricorn/bandana hats + Silver's peg leg). Plan for Part 2/3 in state.json recap.status.
+- Movie recap (27 Dec): NOW TREASURE ISLAND (Stevenson, public domain). Part 2 posted 28 Dec 19:00 (pipeline/zach/ti2 = island/jungle/fort/rowboat sets, Ben Gunn, Captain). Part 1 posted 27 Dec 19:00 (pipeline/zach/ti1 = latest recap template: inn set, night/day ship deck with deckCam(), barrel, chest, map, Jim/Billy/Silver/pirates; toon CAST adds tricorn/bandana hats + Silver's peg leg). Plan for Part 2/3 in state.json recap.status.
 - (done) Movie recap: THE ODYSSEY (Homer, public domain; own 3D designs, not the Nolan film's look). Part 1 posted 24 Dec 19:00, Part 2 25 Dec 19:00 (pipeline/zach/ody2), Part 3 = FINALE 26 Dec 19:00 (pipeline/zach/ody3). SERIES COMPLETE - next recap slot starts a NEW adventure at Part 1 (read the Part 3 comments for votes).
   Part 2 = bag of winds (Aeolus), Circe turns the crew into pigs, the sirens (tied to the mast) + Scylla/Charybdis; ends on shipwreck cliffhanger.
   Part 3 = Calypso's island, home to Ithaca as a beggar, the dog Argos, Penelope's bow test, arrow through 12 axes, reunion (kid-safe: suitors

@@ -470,6 +470,31 @@ def cues_ti1():
     c += [(L[8] - 0.1, chord(0.12, 2.5, 196.0)), (L[9] - 0.05, impact(0.6)), (L[9] + 2.6, pop(0.25)), (L[9] + 2.7, bell(0.2, 1175))]
     return c
 
+def cues_ti2():
+    import json as _j
+    L = [l["start"] for l in _j.load(open("/home/claude/vo/kti2/timeline.json"))["lines"]]
+    c = [(0.05, chord(0.1, 1.6, 220.0)), (1.0, step(0.3)), (1.9, thump(0.35))]
+    c += [(L[1] - 0.1, whoosh(0.2, 0.7)), (L[1] + 0.1, chord(0.12, 2.0, 293.7)), (L[1] + 3.0, whoosh(0.15, 0.5)), (L[2] - 0.1, whoosh(0.15, 0.5))]
+    c += [(L[3] - 0.1, whoosh(0.2, 0.8)), (L[3] + 0.3, chord(0.1, 1.8, 329.6)), (L[3] + 2.4, whoosh(0.15, 0.5))]
+    c += [(L[4] - 0.1, whoosh(0.15, 0.5)), (L[4] + 0.8, thump(0.35))] + [(L[4] + 1.0 + k * 0.2, step(0.3)) for k in range(8)]
+    c += [(L[5] - 0.1, whoosh(0.15, 0.5)), (L[5] + 2.4, impact(0.5)), (L[5] + 2.45, trombone(0.08))]
+    c += [(L[6] - 0.1, whoosh(0.15, 0.5)), (L[7] - 0.1, whoosh(0.15, 0.5)), (L[7] + 0.3, shimmer(0.14, 1.4)), (L[7] + 0.4, bell(0.16, 988))]
+    c += [(L[8] - 0.1, whoosh(0.2, 0.7)), (L[9] - 0.1, whoosh(0.15, 0.5)), (L[9] + 0.8, creak(0.3, 1.2)), (L[9] + 2.85, impact(0.8)), (L[9] + 2.9, thump(0.6)), (L[9] + 3.5, impact(0.6))]
+    c += [(L[10] - 0.1, chord(0.12, 2.5, 196.0))] + [(L[10] + 0.3 + k * 0.45, step(0.3)) for k in range(6)] + [(L[10] + 2.8, pop(0.25)), (L[10] + 2.9, bell(0.2, 1175))]
+    return c
+
+def cues_town2():
+    import json as _j
+    L = [l["start"] for l in _j.load(open("/home/claude/vo/ktown2/timeline.json"))["lines"]]
+    c = [(0.0, pop(0.3)), (0.05, chord(0.1, 1.6, 392.0)), (0.9, trombone(0.06)), (L[1] - 0.1, whoosh(0.14, 0.6)), (L[2] - 0.1, whoosh(0.08, 0.3))]
+    c += [(L[3] - 0.1, whoosh(0.14, 0.6)), (L[5] - 0.05, trombone(0.08)), (L[5], pop(0.25)), (L[6] - 0.1, whoosh(0.14, 0.6)), (L[8] - 0.05, trombone(0.08)), (L[8], pop(0.25))]
+    c += [(L[9] - 0.1, whoosh(0.14, 0.6)), (L[9] + 3.0, whoosh(0.1, 0.4)), (L[10] - 0.1, whoosh(0.14, 0.6))] + [(L[10] + 0.3 + k * 0.33, step(0.3)) for k in range(4)]
+    c += [(L[11] + 0.1, pop(0.2)), (L[11] + 1.75, pop(0.2)), (L[11] + 3.3, pop(0.2)), (L[12] + 0.1, trombone(0.07)), (L[12] + 1.0, pop(0.18)), (L[12] + 1.9, pop(0.16))]
+    c += [(L[13] - 0.1, whoosh(0.14, 0.6)), (L[13] + 0.6, thump(0.3))] + [(L[13] + 0.8 + k * 0.18, pop(0.1)) for k in range(5)] + [(L[13] + 1.75, whoosh(0.2, 0.8)), (L[13] + 1.9, thump(0.35))]
+    c += [(L[14] - 0.1, whoosh(0.14, 0.6)), (L[15] - 0.15, chord(0.1, 1.5, 440.0)), (L[16] - 0.1, whoosh(0.14, 0.6)), (L[16] + 1.7, pop(0.3)), (L[16] + 1.75, shimmer(0.15, 1.2))]
+    c += [(L[17] - 0.1, whoosh(0.1, 0.4)), (L[19] - 0.15, trombone(0.1)), (L[19] - 0.1, pop(0.2)), (L[20] - 0.2, chord(0.12, 2.2, 392.0)), (L[20] - 0.1, pop(0.3))]
+    return c
+
 def cues_waves():
     c = [(0.05, whoosh(0.3, 1.6)), (0.1, chord(0.1, 2.0, 220.0)), (3.4, whoosh(0.45, 1.2))]
     for t0 in (3.73, 9.73, 15.26, 24.44, 30.44, 36.44): c += [(t0 - 0.08, whoosh(0.22, 0.6))]
@@ -599,6 +624,8 @@ CONF = {
     "ans3": ("/home/claude/vo/kans1227/vo.wav", "ans3", cues_ans3, 0.28),
     "waves": ("/home/claude/vo/kwaves/vo.wav", "waves", cues_waves, 0.3),
     "ti1": ("/home/claude/vo/kti1/vo.wav", "ti1", cues_ti1, 0.3),
+    "ti2": ("/home/claude/vo/kti2/vo.wav", "ti2", cues_ti2, 0.3),
+    "town2": ("/home/claude/vo/ktown2/vo.wav", "town2", cues_town2, 0.3),
     "moon1": ("/home/claude/vo/kmoon1/vo.wav", "moon1", cues_moon1, 0.28),
     "q1lily": ("/home/claude/vo/kq1lily/vo.wav", "q1lily", cues_q1lily, 0.28),
     "qsnail": ("/home/claude/vo/kqsnail/vo.wav", "qsnail", cues_qsnail, 0.28),
