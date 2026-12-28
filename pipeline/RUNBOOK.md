@@ -39,7 +39,9 @@ storm, rain, mist, light and things, but NO people, animals, faces, text or soun
 
 ## >>> snip_farming 19:00 = "IN THIS TOWN" (owner, 26 Dec 2026) - REPLACES TINY TOWN from 27 Dec <<<
 LOOK (owner, 28 Dec 2026): blocky 3D story style (owner's uploaded "blocky-3d-story-video" skill) for In This Town / In This World
-reels. Story files: pipeline/blocky/<town>/. The skill engine is NOT in this repo (no licence to publish it): if a run does not
+reels. Story files: pipeline/blocky/<town>/.
+Read pipeline/blocky/STYLE.md first (story formula + next stories; its formula replaces the 'Shape' below) and
+pipeline/blocky/CLOUD_RENDER.md. The skill engine is NOT in this repo (no licence to publish it): if a run does not
 have the skill, use the toonkit cartoon look and say so.
 Owner asked for "in this town / in this world" rule-story reels instead of Tiny Town. Do NOT make new Tiny Town episodes.
 Each reel is a standalone story in a new town (or world) with one impossible rule. 45-60 s, our own rules and characters only
