@@ -137,6 +137,7 @@ export const CAST = {
   '2a6a9a': { long: true, hat: 'crown', dress: true, expr: 'happy' },      // Penelope
   '7a6a58': { expr: 'stern' },                                             // beggar
   '2f9fd0': { hat: 'cap', capColor: '#f0a020', expr: 'happy' },           // Milo (In This Town)
+  'e07a2a': { hat: 'cap', capColor: '#3a6ad0', expr: 'happy' },           // Kit (In This Town ep 2)
   'f0ede4': { hat: 'chef', expr: 'happy' },                                // baker
   'c4558a': { long: true, dress: true, expr: 'happy' },
   '3aa08a': { long: true, dress: true, expr: 'happy' },                    // Calypso
@@ -148,6 +149,8 @@ export const CAST = {
   '4a4a55': { hat: 'bandana', capColor: '#c0392b', expr: 'stern' },        // pirate 2
   '1f2a44': { hat: 'top', expr: 'happy' },                                 // Doctor Livesey
   '7a2a6a': { expr: 'joy' },                                               // Squire Trelawney
+  '24365e': { hat: 'tricorn', expr: 'stern' },                             // Captain Smollett
+  '9a8058': { long: true, expr: 'wow' },                                   // Ben Gunn
 };
 
 export function styleFor(opts, extra = {}) {
@@ -166,10 +169,19 @@ export const BEATS = {
     [16.9, { '3a4a6a': 'wow' }], [18.5, { '3a4a6a': 'sad' }], [21.8, { '5a9a3a': 'sad', 'b0507a': 'sad' }], [22.6, { '5a9a3a': 'wow', 'b0507a': 'wow' }], [25.2, { '5a9a3a': 'wow' }], [28.3, { '5a9a3a': 'joy' }],
     [31.0, { '5a9a3a': 'wow', 'c0392b': 'stern', '4a4a55': 'stern' }], [34.6, { '5a9a3a': 'happy', '1f2a44': 'wow', '7a2a6a': 'joy' }], [37.1, { '8a4a2a': 'joy', '5a9a3a': 'joy' }], [43.4, { '5a9a3a': 'happy' }],
     [49.1, { '8a4a2a': 'stern', 'c0392b': 'joy', '4a4a55': 'joy' }], [52.5, { '5a9a3a': 'wow' }]],
+  ti2: [[0, { '5a9a3a': 'wow', '9a8058': 'stern' }], [4.2, { '5a9a3a': 'stern', '24365e': 'stern', '7a2a6a': 'wow', '1f2a44': 'stern' }], [12.0, { '24365e': 'stern', '5a9a3a': 'happy' }],
+    [15.0, { '8a4a2a': 'happy', 'c0392b': 'stern', '4a4a55': 'stern', '5a9a3a': 'stern' }], [22.1, { '5a9a3a': 'wow' }], [27.5, { '5a9a3a': 'wow', '9a8058': 'wow' }], [30.8, { '9a8058': 'joy', '5a9a3a': 'happy' }],
+    [33.0, { '9a8058': 'happy' }], [35.4, { '9a8058': 'joy', '5a9a3a': 'joy' }], [38.8, { '24365e': 'stern', '1f2a44': 'happy', '7a2a6a': 'joy' }], [45.2, { 'c0392b': 'joy', '4a4a55': 'joy' }],
+    [48.5, { '24365e': 'wow', '1f2a44': 'wow', '7a2a6a': 'wow' }], [50.5, { '8a4a2a': 'stern', 'c0392b': 'stern', '4a4a55': 'stern' }]],
   moon1: [[0, { 'e0573a': 'happy' }], [2.0, { 'e0573a': 'wow' }], [8.1, { 'e0573a': 'wow' }], [9.6, { 'e0573a': 'happy' }], [23.4, { 'e0573a': 'stern' }], [25.0, { 'e0573a': 'joy' }], [36.1, { 'e0573a': 'joy' }]],
   q1lily: [[0, { '7a5a3a': 'happy' }], [3.3, { '7a5a3a': 'wow' }], [6.0, { '7a5a3a': 'joy' }], [8.6, { '7a5a3a': 'wow' }], [10.6, { '7a5a3a': 'stern' }], [12.1, { '7a5a3a': 'happy' }], [20.7, { '7a5a3a': 'joy' }]],
+  qsnail: [[0, { '7a5a3a': 'happy' }], [2.6, { '7a5a3a': 'wow' }], [5.5, { '7a5a3a': 'joy' }], [7.9, { '7a5a3a': 'wow' }], [10.0, { '7a5a3a': 'stern' }], [12.2, { '7a5a3a': 'happy' }], [21.1, { '7a5a3a': 'joy' }]],
   ans3: [[0, { '7a5a3a': 'happy' }], [2.5, { '7a5a3a': 'wow' }], [8.5, { '7a5a3a': 'stern' }], [12.1, { '7a5a3a': 'joy' }], [13.1, { '7a5a3a': 'happy' }], [18.6, { '7a5a3a': 'joy' }]],
   ans2: [[0, { '7a5a3a': 'happy' }], [8.6, { '7a5a3a': 'stern' }], [11.8, { '7a5a3a': 'joy' }], [15.4, { '7a5a3a': 'happy' }], [28.2, { '7a5a3a': 'joy' }]],
+  town2: [[0, { e07a2a: 'happy', [M]: 'happy', ...all(FOLK, 'joy') }], [0.5, { '3f6f9a': 'sad' }], [2.4, { '3f6f9a': 'wow' }], [4.6, { e07a2a: 'happy' }], [7.2, { e07a2a: 'sad' }],
+    [10.1, { [BK]: 'sad' }], [13.2, { [BK]: 'wow' }], [14.2, { [N]: 'stern' }], [17.2, { [N]: 'wow', e07a2a: 'joy' }], [19.9, { ...all(FOLK, 'joy'), e07a2a: 'happy' }],
+    [25.8, { [M]: 'stern' }], [32.3, { [M]: 'wow', ...all(FOLK, 'wow') }], [35.6, { e07a2a: 'wow', [M]: 'sad' }], [37.8, all(FOLK, 'sad')], [41.0, { e07a2a: 'stern' }],
+    [43.0, { e07a2a: 'happy' }], [44.8, { [M]: 'joy', e07a2a: 'joy', ...all(FOLK, 'joy') }], [48.8, { [M]: 'stern' }], [51.7, { e07a2a: 'wow', [M]: 'wow' }], [52.9, { e07a2a: 'joy', [M]: 'happy' }]],
   town1: [[0, { [MI]: 'happy', [M]: 'happy', ...all(FOLK, 'joy') }], [3.1, { [MI]: 'sad' }], [9.8, { [MI]: 'wow', [BK]: 'joy' }], [13.4, { [MI]: 'happy', [N]: 'joy' }],
     [16.3, all(FOLK, 'joy')], [19.5, { [MI]: 'sad' }], [23.2, { [MI]: 'wow', [M]: 'joy' }], [28.6, { [M]: 'wow', ...all(FOLK, 'wow') }], [33.5, { [MI]: 'stern' }],
     [37, { [MI]: 'joy', [M]: 'joy', ...all(FOLK, 'joy') }], [39.3, { [M]: 'sad', [MI]: 'happy' }], [43.3, { [M]: 'joy' }], [45.4, { [MI]: 'stern', [M]: 'wow', ...all(FOLK, 'wow') }], [47.2, { [MI]: 'joy' }]],

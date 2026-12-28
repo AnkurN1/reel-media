@@ -315,6 +315,13 @@
    "story": "6b305e923b7750b7ea3bb723",
    "film": "pipeline/zach/q1lily",
    "qa": "PASS: hook kid face + puzzle board at 0 s; pads double 1->64 with DAY counter, DAY 48 FULL burst, 'HALF = DAY ?', empty podium, CTA; 26.7 s; 1080x1920 h264/aac 30fps; -14.0 LUFS TP -3.1; no silence >1.5 s; glitch 0/802; 10+3 check stills + 8 final frames viewed; answer verified: area doubles daily, so the day before full (47) it was half"
+  },
+  {
+   "name": "Maths trap: snail climbs a 10 m wall, up 3 m each day, slides 2 m each night - on which day does it reach the top? (answer day 8)",
+   "film": "pipeline/zach/qsnail",
+   "date": "2026-12-28",
+   "slot": "08:00",
+   "buffer_post": "6b31b1ac65381f754b733017"
   }
  ],
  "log": [
@@ -483,6 +490,13 @@
    "slot": "28 Dec 08:00",
    "post": "6b30b3246a8dfd2bf790bc9b",
    "note": "owner live request: first reel made with 3d-animator-lite (biggest waves), scheduled 12:11 IST for 28 Dec 08:00 + story 08:20 6b30b32537f76de5f0ccb0ff. Tomorrow's morning run must skip the snip 08:00 slot (already filled)."
+  },
+  {
+   "date": "2026-12-28",
+   "account": "viral_ai_clash",
+   "slot": "08:00",
+   "post": "6b31b1ac65381f754b733017",
+   "note": "snail puzzle question scheduled 06:17 IST (customScheduled 08:00) + story 08:20 (6b31b1acda623337d25fa9fa)"
   }
  ],
  "trends": [
@@ -521,6 +535,11 @@
    "date": "2026-12-27",
    "what": "quick check: classic viral riddles and maths brain-teaser traps still circulating widely; nothing new rising",
    "how_used": "exponential-growth maths trap (lily pads) as today's puzzle; what-if Moon explainer"
+  },
+  {
+   "date": "2026-12-28",
+   "what": "quick check: viral 'trickier than you think' riddles and maths brain-teaser traps still circulating (AOL/Parade-style round-ups); nothing new rising",
+   "how_used": "classic snail-and-wall maths trap with a visible ruler + day/night sign"
   }
  ],
  "learnings": [
@@ -532,7 +551,8 @@
   "2026-12-25: IG comment list is sorted by relevance, not time, and only shows hour-level times; the owner's activity-feed recording gives the true order. Ask for the activity feed (or both) when the comment data arrives.",
   "2026-12-26: 25 Dec reel metrics not in Buffer yet (only stories: 1-17 views each). Stories get very few views; keep them but reels are what matters.",
   "2026-12-26: never SIGSTOP a render worker to free CPU: playwright's screenshot times out after 30 s and the worker dies (resume by rendering from frame N with the from-time = N/30). Also check file size: a 38 s Tiny Town at CRF came out 101.7 MB -> re-encode at -b:v 15M.",
-  "2026-12-27: Buffer still returns no metrics for reels (stories only: 5-18 views each). Need IG Insights from the owner to judge reels."
+  "2026-12-27: Buffer still returns no metrics for reels (stories only: 5-18 views each). Need IG Insights from the owner to judge reels.",
+  "2026-12-28: Buffer metrics (as of 28 Dec ~06:15 IST) still only for stories (3-16 views each); reels return no metrics. Morning stories get more views (10-16) than evening ones (3-6). Still need IG Insights from the owner to judge reels."
  ],
  "snip_plan": {
   "from": "2026-12-24",
@@ -717,6 +737,20 @@
     "rule": "never state how many others were correct",
     "qa": "PASS: 1080x1920 h264/aac 30fps, 36.07 s, -14.0 LUFS TP -3.4, no silence >1.5 s, glitch 0/1082, 13 final frames + 18 stills viewed, re-encoded 15M -> 68 MB"
    }
+  },
+  "2026-12-28": {
+   "question": [
+    "A snail is at the bottom of a 10 m wall.",
+    "Every day it climbs 3 m, every night it slides back 2 m.",
+    "On which day does it reach the top?"
+   ],
+   "answer": "8 (day 8)",
+   "answer_explained": "After each full day+night the snail is 1 m higher: after 7 days and nights it is at 7 m. On day 8 it climbs 3 m and reaches 10 m, the top, before it can slide back.",
+   "expected_common_wrong": "10 (also 7 or 9)",
+   "post": "6b31b1ac65381f754b733017",
+   "story": "6b31b1acda623337d25fa9fa",
+   "project": "pipeline/zach/qsnail (cartoon toonkit), vo k_qsnail.json, aud cues_qsnail",
+   "qa": "PASS all: hook kid + wall + snail + TOP flag at 0 s, question by 3 s; cuts at 2.5/5.1/9.9/12.0/13.4/21.0 + snail climb/slide with +3 m / -2 m labels and DAY 1 / NIGHT 1 sign; 26.8 s; 1080x1920 h264/aac 30fps 80 MB; -14.0 LUFS TP -3.1; no silence >1.5 s; glitch 0/804; ~14 check stills + 16 final frames viewed (climb shot re-rendered after the snail's shell covered the + and - signs); narrator af_heart only; answer verified step by step (day 8); answer never shown; question-only format, no countdown"
   }
  },
  "buffer_limit_note": "Buffer plan allows 10 scheduled posts at once: morning run schedules at most 4 reels + 4 stories.",

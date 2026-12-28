@@ -1,0 +1,23 @@
+{"lead": 0.1, "tail": 1.4, "lines": [
+ {"who": "milo", "text": "In this town, every time you complain, you shrink.", "gap": 0.2},
+ {"who": "milo", "text": "Everybody shrinks a little. Except me.", "gap": 0.3},
+ {"who": "milo", "text": "I'm Kit. I never complain. But I'm still the smallest kid in town, and everyone teases me for it.", "gap": 0.3},
+ {"who": "milo", "text": "On Monday, the baker grumbled,", "gap": 0.1},
+ {"who": "guard", "text": "Ugh, this oven is way too hot!", "gap": 0.2},
+ {"who": "milo", "text": "Down he went.", "gap": 0.35},
+ {"who": "milo", "text": "Then Nana Dot sighed,", "gap": 0.1},
+ {"who": "nana", "text": "These stairs are far too steep!", "gap": 0.2},
+ {"who": "milo", "text": "Down she went. And now the stairs are even steeper.", "gap": 0.35},
+ {"who": "milo", "text": "Here, the taller you stand, the happier everyone thinks you are. So all day long, people smile through their teeth.", "gap": 0.3},
+ {"who": "milo", "text": "Then the mayor stomped out and moaned,", "gap": 0.1},
+ {"who": "mayor", "text": "The weather is too cold! The town is too noisy! And my soup is too salty!", "gap": 0.2},
+ {"who": "milo", "text": "He shrank, and shrank, and shrank, until he was the size of a mouse.", "gap": 0.35},
+ {"who": "milo", "text": "Then he tripped, and rolled straight down the drain.", "gap": 0.35},
+ {"who": "milo", "text": "Nobody's hand could fit through the grate. Not one grown up.", "gap": 0.3},
+ {"who": "milo", "text": "But mine could.", "gap": 0.3},
+ {"who": "milo", "text": "I reached all the way down, and pulled the mayor out.", "gap": 0.45},
+ {"who": "mayor", "text": "Kit, you saved me! I promise I will never complain again.", "gap": 0.3},
+ {"who": "mayor", "text": "Although, that drain was really, really smelly.", "gap": 0.5},
+ {"who": "milo", "text": "Oh no.", "gap": 0.6},
+ {"who": "milo", "text": "What would make you shrink? Tell me below, and follow for the next town.", "gap": 0.2}
+]}

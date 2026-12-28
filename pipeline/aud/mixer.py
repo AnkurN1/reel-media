@@ -433,6 +433,18 @@ def cues_q1lily():
     c += [(L[6], chord(0.12, 2.0, 349.2)), (L[6] + 3.6, bell(0.22, 1175))]
     return c
 
+def cues_qsnail():
+    import json as _j
+    L = [l["start"] for l in _j.load(open("/home/claude/vo/kqsnail/timeline.json"))["lines"]]
+    c = [(0.1, pop(0.25)), (L[1] - 0.1, whoosh(0.15, 0.5)), (L[1] - 0.05, pop(0.2))]
+    c += [(L[2] - 0.1, whoosh(0.15, 0.5)), (L[2] + 0.1, pop(0.22))]
+    c += [(L[2] + 0.35 + i * 0.27, pop(0.1 + 0.02 * i)) for i in range(6)]
+    c += [(L[2] + 2.45, bell(0.12, 660)), (L[2] + 2.7, whoosh(0.2, 1.4))]
+    c += [(L[3] - 0.1, whoosh(0.15, 0.5)), (L[3] + 0.05, shimmer(0.12, 1.0)), (L[4] - 0.25, impact(0.4)), (L[4] - 0.1, shimmer(0.1, 1.0))]
+    c += [(L[5] - 0.1, whoosh(0.2, 0.6)), (L[5] + 0.3, bell(0.14, 880)), (L[6] - 0.1, whoosh(0.2, 0.8))]
+    c += [(L[6], chord(0.12, 2.0, 349.2)), (L[6] + 3.6, bell(0.22, 1175))]
+    return c
+
 def cues_moon1():
     import json as _j
     L = [l["start"] for l in _j.load(open("/home/claude/vo/kmoon1/timeline.json"))["lines"]]
@@ -589,6 +601,7 @@ CONF = {
     "ti1": ("/home/claude/vo/kti1/vo.wav", "ti1", cues_ti1, 0.3),
     "moon1": ("/home/claude/vo/kmoon1/vo.wav", "moon1", cues_moon1, 0.28),
     "q1lily": ("/home/claude/vo/kq1lily/vo.wav", "q1lily", cues_q1lily, 0.28),
+    "qsnail": ("/home/claude/vo/kqsnail/vo.wav", "qsnail", cues_qsnail, 0.28),
     "ans2": ("/home/claude/vo/kans1226/vo.wav", "ans2", cues_ans2, 0.28),
     "town1": ("/home/claude/vo/ktown1/vo.wav", "town1", cues_town1, 0.3),
     "odyssey3": ("/home/claude/vo/kodyssey3/vo.wav", "odyssey3", cues_odyssey3, 0.3),
