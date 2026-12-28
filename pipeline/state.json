@@ -764,7 +764,28 @@
    "post": "6b31b1ac65381f754b733017",
    "story": "6b31b1acda623337d25fa9fa",
    "project": "pipeline/zach/qsnail (cartoon toonkit), vo k_qsnail.json, aud cues_qsnail",
-   "qa": "PASS all: hook kid + wall + snail + TOP flag at 0 s, question by 3 s; cuts at 2.5/5.1/9.9/12.0/13.4/21.0 + snail climb/slide with +3 m / -2 m labels and DAY 1 / NIGHT 1 sign; 26.8 s; 1080x1920 h264/aac 30fps 80 MB; -14.0 LUFS TP -3.1; no silence >1.5 s; glitch 0/804; ~14 check stills + 16 final frames viewed (climb shot re-rendered after the snail's shell covered the + and - signs); narrator af_heart only; answer verified step by step (day 8); answer never shown; question-only format, no countdown"
+   "qa": "PASS all: hook kid + wall + snail + TOP flag at 0 s, question by 3 s; cuts at 2.5/5.1/9.9/12.0/13.4/21.0 + snail climb/slide with +3 m / -2 m labels and DAY 1 / NIGHT 1 sign; 26.8 s; 1080x1920 h264/aac 30fps 80 MB; -14.0 LUFS TP -3.1; no silence >1.5 s; glitch 0/804; ~14 check stills + 16 final frames viewed (climb shot re-rendered after the snail's shell covered the + and - signs); narrator af_heart only; answer verified step by step (day 8); answer never shown; question-only format, no countdown",
+   "answer_reel": {
+    "post": "6b31dfc131208f43e1d5dde2",
+    "story": "6b31dfc131208f43e1d5dde3",
+    "slot": "21:00",
+    "story_slot": "21:20",
+    "project": "pipeline/zach/ans4 (qsnail wall + ans3 podium, toonkit), vo k_ans1228.json, aud cues_ans4",
+    "comment_source": "owner screenshot sent in chat 09:04 IST 28 Dec (Instagram activity list, oldest = bottom)",
+    "winners": [
+     "@rocca_fel",
+     "@n8deweyst1nson",
+     "@rizzzaaannn"
+    ],
+    "correct_seen": 4,
+    "wrong_seen": {
+     "10": 4,
+     "The game": 1
+    },
+    "avatars": "rocca + rizz cropped from screenshot; n8deweyst1nson shown as 'N8' initials (his picture is anime fan art of a known series)",
+    "rule": "never state how many others were correct",
+    "qa": "PASS: 1080x1920 h264/aac 30fps, 42.37 s, -14.0 LUFS TP -3.5, no silence >1.5 s, glitch 0/1271, 15 final frames + 33 stills viewed (kid hidden in wall shots, +1 m label moved off captions), answer verified (net +1 m per day+night, 7 m after 7, day 8 climbs 3 m to the top), re-encoded 14M -> 75 MB"
+   }
   }
  },
  "buffer_limit_note": "Buffer plan allows 10 scheduled posts at once: morning run schedules at most 4 reels + 4 stories.",
