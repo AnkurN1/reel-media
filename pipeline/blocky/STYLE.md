@@ -16,7 +16,7 @@ Own stories, characters and look only. Never copy another creator's story; no Ro
 
 ## Next stories (use in order, record in state.json in_this_town.done)
 
-### 30 Dec - Excuses come true
+### DONE (EP4, scheduled 30 Dec) - Excuses come true
 In this town, every excuse you make comes true. / "Pip, where is your homework?" the teacher asked. /
 "A dragon ate it," I said. / So now we have a dragon. / The baker said his oven was too tired to work. / It went to bed. /
 Dad said his back was too weak for the dishes. / It left without him. / People here just say sorry. / Except me. /

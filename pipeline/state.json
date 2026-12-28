@@ -537,6 +537,13 @@
    "slot": "2026-12-29 19:00",
    "post": "6b326988ceb6a7ba67e910d4",
    "note": "In This Town EP3 (moon) in the new blocky 3D style, scheduled with 19:20 story. Do not make another ITT for 29 Dec."
+  },
+  {
+   "date": "2026-12-28",
+   "account": "snip_farming",
+   "slot": "2026-12-30 19:00",
+   "post": "6b327515128e65085a8d2541",
+   "note": "In This Town EP4 (excuses) blocky style, made in advance with 19:20 story. Next in pipeline/blocky/STYLE.md: 31 Dec five more minutes, 1 Jan jealous hair."
   }
  ],
  "trends": [
@@ -1032,6 +1039,16 @@
     "buffer_post": "6b326988ceb6a7ba67e910d4",
     "story": "6b326988ceb6a7ba67e910dd",
     "qa": "PASS: 1080x1920 h264/aac 30fps 39.8 s, -14.2 LUFS TP -1.2, glitch 0/1192, frames viewed; blocky 3D style (owner approved 28 Dec)"
+   },
+   {
+    "ep": 4,
+    "date": "2026-12-30",
+    "rule": "every excuse you make comes true",
+    "project": "pipeline/blocky/excuse",
+    "slot": "19:00 snip_farming",
+    "buffer_post": "6b327515128e65085a8d2541",
+    "story": "6b327516128e65085a8d2542",
+    "qa": "PASS: 1080x1920 30fps 40.7 s, -14.1 LUFS TP -1.2, glitch 0/1220, storyboard + final sheet viewed; blocky style"
    }
   ]
  }
