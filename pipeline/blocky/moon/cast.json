@@ -1,0 +1,4 @@
+{"pip":{"skin":"#d9a27a","hair":{"style":"spikyTop","color":"#4a2c1a"},"outfit":{"torso":{"kind":"plain","color":"#f2c230"},"sleeves":{"color":"#f2c230","cuff":"#2b3a67"},"legs":{"color":"#2b3a67","shoes":"#f2f0ee"}}},
+"grandma":{"skin":"#b98562","hair":{"style":"bun","color":"#e6e2da"},"outfit":{"torso":{"kind":"stripes","color":"#7a4a9a","color2":"#e8d8f0","bands":6},"sleeves":{"color":"#7a4a9a"},"legs":{"color":"#4a3a50","shoes":"#f2f0ee"}}},
+"baker":{"skin":"#f0d0b0","hair":{"style":"beanie","color":"#f4f2ee"},"outfit":{"torso":{"kind":"plain","color":"#f4f2ee"},"sleeves":{"color":"#f4f2ee","length":0.4},"legs":{"color":"#6a5a4a"}}},
+"mayor":{"skin":"#e0b090","hair":{"style":"bald","color":"#888888"},"outfit":{"torso":{"kind":"coat","color":"#b03030","trim":"#f2c230"},"sleeves":{"color":"#b03030","cuff":"#f2c230"},"legs":{"color":"#22222a","shoes":"#111111"}}}}
