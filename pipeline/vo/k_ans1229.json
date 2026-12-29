@@ -1,0 +1,13 @@
+{"lead": 0.15, "tail": 1.6, "lines": [
+ {"who": "narr", "text": "This morning's puzzle. Did you get it right?", "gap": 0.35},
+ {"who": "narr", "text": "A clock takes five seconds to strike six o'clock. How long does it take to strike twelve?", "gap": 0.4},
+ {"who": "narr", "text": "Tempted to say ten seconds? That's the trap!", "gap": 0.35},
+ {"who": "narr", "text": "The answer is eleven seconds!", "gap": 0.35},
+ {"who": "narr", "text": "Six strikes have only five gaps between them. Five gaps in five seconds is one second per gap. Twelve strikes have eleven gaps, so eleven seconds!", "gap": 0.45},
+ {"who": "narr", "text": "Now, our top three.", "gap": 0.35},
+ {"who": "narr", "text": "Third place... Its Not Meh Two!", "gap": 0.4},
+ {"who": "narr", "text": "Second place... Sammy Suisso!", "gap": 0.4},
+ {"who": "narr", "text": "And first place... Pebbeleon!", "gap": 0.45},
+ {"who": "narr", "text": "And many, many more of you got it right too.", "gap": 0.35},
+ {"who": "narr", "text": "New puzzle tomorrow at eight. Comment first, and you could be up here. Follow so you don't miss it.", "gap": 0.2}
+]}
