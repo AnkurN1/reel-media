@@ -4,8 +4,8 @@ Skill: owner's upload `3d-cutout-shorts.zip` ("3d-cutout-shorts-threejs"). It ha
 NEVER commit its files here. Only our own `videos/<slug>/` files (scene.js, vo.json) live in this folder.
 A fresh session needs the skill from the owner (account skill or re-upload). Without it, use the toonkit cartoon look.
 
-Use for: snip 08:00 curiosity, viral puzzles (question + answer), recap and In This Town reels.
-It replaces the stickman-skill idea and is preferred over 3d-animator-lite (keep that only for sea/sky/storm topics).
+Use for EVERY reel on both accounts (owner, 29 Dec 2026). Puzzle answer template: clockans/.
+Skill not in the session: fetch `3d-cutout-shorts.zip` with the Google Drive connector.
 
 ## Setup on a no-GPU box
 - Copy the skill to a working folder; `npm install three@0.187.0 --no-save --ignore-scripts --omit=optional`

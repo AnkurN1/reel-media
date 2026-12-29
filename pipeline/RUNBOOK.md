@@ -1,7 +1,12 @@
 # >>> CURRENT PLAN (owner, 2026-12-24) - SUPERSEDES ANYTHING BELOW THAT DISAGREES <<<
 
-## >>> 3D CUTOUT STYLE (owner, 28 Dec 2026): use it wherever possible; see pipeline/cutout/README.md <<<
-Overrides the look sections below when the skill is available in the session. If it is not, keep the cartoon look and tell the owner.
+## >>> STICKMAN = 3D CUTOUT SKILL for EVERY reel on BOTH accounts (owner, 29 Dec 2026) >>>
+Owner: "keep this skill for all the things, remember this for stickman renders". This replaces the cartoon toonkit look
+AND the cinematic lite3d style below (use those only if the owner asks, or as a last resort if the skill cannot be had,
+and then tell the owner). Get the skill: account skill `3d-cutout-shorts`; else Google Drive connector, search the title
+`3d-cutout-shorts.zip`, download, unzip in a new folder (never commit its files: no licence, public repo).
+Cloud setup + finishing: pipeline/cutout/README.md. Templates (ours): pipeline/cutout/clockq (puzzle question),
+pipeline/cutout/clockans (puzzle answer: recap, trap, answer, board, podium top 3, CTA), tickle2 (curiosity).
 
 ## >>> LOOK: CARTOON STYLE (owner approved 26 Dec 2026) - EVERY new reel on BOTH accounts uses it <<<
 Flat 2D cartoon characters (our own designs) standing in the 3D world, black ink outlines, lens blur, glides + slow push-ins.

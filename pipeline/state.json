@@ -844,7 +844,23 @@
    "post": "6b3219a6292e10551fc381ba",
    "story": "6b3219a6566862e1b5b4318b",
    "project": "pipeline/cutout/clockq (3D cutout skill)",
-   "qa": "PASS: 1080x1920 h264/aac 30fps, 21.5 s (below the 25 s target), -14.5 LUFS, no silence >1.5 s, glitch 0/645, framing audit clean, storyboard and final frames viewed; narrator af_heart; answer verified; answer never shown"
+   "qa": "PASS: 1080x1920 h264/aac 30fps, 21.5 s (below the 25 s target), -14.5 LUFS, no silence >1.5 s, glitch 0/645, framing audit clean, storyboard and final frames viewed; narrator af_heart; answer verified; answer never shown",
+   "answer_reel": {
+    "post": "6b33c063929979eff7451d89",
+    "story": "6b33c063929979eff7451e79",
+    "slot": "21:00",
+    "story_slot": "21:20",
+    "project": "pipeline/cutout/clockans (3D cutout skill)",
+    "comment_source": "owner screenshot sent in chat 19:24 IST",
+    "winners": [
+     "@pebbeleon",
+     "@sammysuisso",
+     "@itsnotmeh.2"
+    ],
+    "wrong_seen": "none in screenshot (10 used only as the 'tempted to say' line)",
+    "rule": "never state how many others were correct",
+    "qa": "PASS: 1080x1920 h264/aac 30fps 38.3 s, -14.2 LUFS TP -0.9, no silence >1.5 s, glitch 0/1149, 15-shot board + 24 final frames viewed; framing audit flags only 'small' on the two podium wides; narrator af_heart"
+   }
   }
  },
  "buffer_limit_note": "Buffer plan allows 10 scheduled posts at once: morning run schedules at most 4 reels + 4 stories.",
