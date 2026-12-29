@@ -483,6 +483,24 @@ def cues_ti2():
     c += [(L[10] - 0.1, chord(0.12, 2.5, 196.0))] + [(L[10] + 0.3 + k * 0.45, step(0.3)) for k in range(6)] + [(L[10] + 2.8, pop(0.25)), (L[10] + 2.9, bell(0.2, 1175))]
     return c
 
+def cues_ti3():
+    import json as _j
+    L = [l["start"] for l in _j.load(open("/home/claude/vo/kti3/timeline.json"))["lines"]]
+    c = [(0.05, chord(0.1, 1.6, 220.0)), (0.1, thump(0.35)), (0.45, thump(0.3)), (0.8, thump(0.3)), (2.35, whoosh(0.2, 0.6))]
+    c += [(L[1] - 0.1, whoosh(0.2, 0.7)), (L[1] + 0.1, chord(0.12, 2.0, 293.7)), (L[1] + 2.9, whoosh(0.15, 0.5))] + [(L[1] + 3.0 + k * 0.22, step(0.3)) for k in range(10)]
+    c += [(L[1] + 5.6, whoosh(0.15, 0.5)), (L[1] + 5.8, bell(0.16, 988)), (L[1] + 6.0, trombone(0.07))]
+    c += [(L[2] - 0.1, chord(0.1, 2.2, 196.0)), (L[3] - 0.1, whoosh(0.15, 0.5)), (L[3] + 1.1, impact(0.45)), (L[3] + 1.15, shimmer(0.12, 1.0)), (L[3] + 1.6, creak(0.3, 1.0))]
+    c += [(L[4] - 0.1, whoosh(0.2, 0.7)), (L[4] + 1.6, bell(0.16, 880))]
+    c += [(L[5] - 0.1, whoosh(0.15, 0.5))] + [(L[5] + 0.3 + k * 0.45, step(0.22)) for k in range(6)]
+    c += [(L[6] - 0.1, pop(0.3)), (L[6] - 0.05, chirp(0.25)), (L[6] + 0.7, chirp(0.25))]
+    c += [(L[7] - 0.1, whoosh(0.15, 0.5)), (L[7] + 1.3, shimmer(0.14, 1.2)), (L[7] + 1.35, bell(0.16, 988))]
+    c += [(L[8] - 0.1, whoosh(0.15, 0.5))] + [(L[8] + 1.2 + k * 0.52, thump(0.3)) for k in range(3)]
+    c += [(L[9] - 0.1, whoosh(0.15, 0.5)), (L[9] + 0.55, impact(0.4)), (L[9] + 0.6, trombone(0.1))]
+    c += [(L[10] - 0.1, whoosh(0.2, 0.7)), (L[10] + 0.1, shimmer(0.18, 1.8)), (L[10] + 0.2, chord(0.12, 2.2, 329.6))]
+    c += [(L[11] - 0.1, whoosh(0.2, 0.8)), (L[11] + 0.2, chord(0.1, 2.0, 293.7)), (L[11] + 3.0, whoosh(0.15, 0.5)), (L[11] + 3.2, creak(0.25, 0.7))]
+    c += [(L[12] - 0.1, whoosh(0.15, 0.5)), (L[12] + 0.1, pop(0.3)), (L[12] + 0.15, bell(0.2, 1175)), (L[12] + 0.2, shimmer(0.14, 1.4))]
+    return c
+
 def cues_town2():
     import json as _j
     L = [l["start"] for l in _j.load(open("/home/claude/vo/ktown2/timeline.json"))["lines"]]
@@ -654,6 +672,7 @@ CONF = {
     "waves": ("/home/claude/vo/kwaves/vo.wav", "waves", cues_waves, 0.3),
     "ti1": ("/home/claude/vo/kti1/vo.wav", "ti1", cues_ti1, 0.3),
     "ti2": ("/home/claude/vo/kti2/vo.wav", "ti2", cues_ti2, 0.3),
+    "ti3": ("/home/claude/vo/kti3/vo.wav", "ti3", cues_ti3, 0.3),
     "town2": ("/home/claude/vo/ktown2/vo.wav", "town2", cues_town2, 0.3),
     "moon1": ("/home/claude/vo/kmoon1/vo.wav", "moon1", cues_moon1, 0.28),
     "q1lily": ("/home/claude/vo/kq1lily/vo.wav", "q1lily", cues_q1lily, 0.28),
