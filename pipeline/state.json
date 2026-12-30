@@ -328,6 +328,14 @@
    "date": "2026-12-29",
    "slot": "08:00",
    "buffer_post": "6b3219a6292e10551fc381ba"
+  },
+  {
+   "name": "Trick question: how many times can you subtract 5 from 25? (answer once - after that it's 20)",
+   "date": "2026-12-30",
+   "slot": "08:00 viral_ai_clash",
+   "buffer_post": "6b3450c6131484acae3f3f3d",
+   "story": "6b3450c6131484acae3f3f3e",
+   "project": "pipeline/cutout/sub5 (3D cutout skill)"
   }
  ],
  "log": [
@@ -551,6 +559,13 @@
    "slot": "19:00",
    "post": "6b33073a13c76ae0620a53cf",
    "note": "Treasure Island Part 3 (finale) scheduled at ~06:35 IST; the other three 29 Dec slots were already scheduled the day before"
+  },
+  {
+   "date": "2026-12-30",
+   "account": "viral_ai_clash",
+   "slot": "08:00",
+   "post": "6b3450c6131484acae3f3f3d",
+   "note": "puzzle question scheduled 08:00 + story 08:20 (3D cutout skill from Drive)"
   }
  ],
  "trends": [
@@ -599,6 +614,11 @@
    "date": "2026-12-29",
    "what": "quick check: no new rising format found in a quick search; puzzles/quiz reels and episodic story recaps still the staple formats",
    "how_used": "finale ends with a 'which adventure next?' comment prompt so the next series is chosen by the audience"
+  },
+  {
+   "date": "2026-12-30",
+   "what": "quick check: viral 'trickier than you think' word riddles still circulating (AOL/Parade round-ups); nothing new rising",
+   "how_used": "wording-trap riddle (subtract 5 from 25) with a 'if you're thinking 5, read it again' line, the same hook that made the clock puzzle our best reel"
   }
  ],
  "learnings": [
@@ -612,7 +632,8 @@
   "2026-12-26: never SIGSTOP a render worker to free CPU: playwright's screenshot times out after 30 s and the worker dies (resume by rendering from frame N with the from-time = N/30). Also check file size: a 38 s Tiny Town at CRF came out 101.7 MB -> re-encode at -b:v 15M.",
   "2026-12-27: Buffer still returns no metrics for reels (stories only: 5-18 views each). Need IG Insights from the owner to judge reels.",
   "2026-12-28: Buffer metrics (as of 28 Dec ~06:15 IST) still only for stories (3-16 views each); reels return no metrics. Morning stories get more views (10-16) than evening ones (3-6). Still need IG Insights from the owner to judge reels.",
-  "2026-12-29: Buffer metrics (as of 29 Dec ~06:30 IST) still only for stories: morning stories 10-20 views, evening 0-6; reels return no metrics. Still need IG Insights from the owner to judge reels."
+  "2026-12-29: Buffer metrics (as of 29 Dec ~06:30 IST) still only for stories: morning stories 10-20 views, evening 0-6; reels return no metrics. Still need IG Insights from the owner to judge reels.",
+  "2026-12-30: Buffer now returns reel metrics. Clock puzzle question (29 Dec 08:00): 1960 views, 1416 reach, 35 likes, 10 comments, 17 shares, 2 saves, avg watch 14.7 s of 21.5 s = best reel so far. Tickle curiosity (29 Dec): 152 views, 3 likes, 0 shares, 10.9 s. Doubling down: puzzle questions with a 'don't say X' trap + featured-comments promise; curiosity needs a stronger hook."
  ],
  "snip_plan": {
   "from": "2026-12-24",
@@ -861,6 +882,18 @@
     "rule": "never state how many others were correct",
     "qa": "PASS: 1080x1920 h264/aac 30fps 38.3 s, -14.2 LUFS TP -0.9, no silence >1.5 s, glitch 0/1149, 15-shot board + 24 final frames viewed; framing audit flags only 'small' on the two podium wides; narrator af_heart"
    }
+  },
+  "2026-12-30": {
+   "question": [
+    "How many times can you subtract 5 from 25?"
+   ],
+   "answer": "Once (accept 'once', '1', 'one time')",
+   "answer_explained": "You can subtract 5 from 25 only once. After that you are subtracting 5 from 20, not from 25.",
+   "expected_common_wrong": "5",
+   "post": "6b3450c6131484acae3f3f3d",
+   "story": "6b3450c6131484acae3f3f3e",
+   "project": "pipeline/cutout/sub5 (3D cutout skill)",
+   "qa": "PASS: 1080x1920 h264/aac 30fps 23.4 s (puzzle question; under 25 s like clockq), -14.3 LUFS TP -1.5, no silence >1.5 s, glitch 0/702, board + 5 stills + 9-frame check sheet viewed (lamp moved off the signs, podium re-framed); hook 'MOST PEOPLE GET THIS WRONG' at 0 s; cuts at 1.9/6.2/9.2/11.5/17.7/21.3 s; empty podium with ? at 17.7 s; captions word-synced to the voice lines (checked vs timeline); narr af_heart; answer never shown"
   }
  },
  "buffer_limit_note": "Buffer plan allows 10 scheduled posts at once: morning run schedules at most 4 reels + 4 stories.",
