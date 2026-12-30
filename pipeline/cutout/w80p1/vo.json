@@ -1,0 +1,17 @@
+{"lead": 0.1, "tail": 1.2, "lines": [
+{"who": "narr", "text": "One man bets everything that he can travel around the whole world in just eighty days.", "gap": 0.3},
+{"who": "narr", "text": "Around the World in Eighty Days. Part one!", "gap": 0.35},
+{"who": "narr", "text": "London, eighteen seventy-two. Phileas Fogg does everything exactly on time.", "gap": 0.3},
+{"who": "odys", "text": "I will bet twenty thousand pounds that I can go around the world in eighty days!", "gap": 0.3},
+{"who": "narr", "text": "Everyone at his club laughs. Impossible!", "gap": 0.3},
+{"who": "narr", "text": "But that same night, at a quarter to nine, he leaves with his new servant, Passepartout.", "gap": 0.3},
+{"who": "crew", "text": "Oh no! I left the gas lamp burning at home!", "gap": 0.2},
+{"who": "odys", "text": "Then it will burn, at your expense.", "gap": 0.35},
+{"who": "narr", "text": "Someone is watching them. A detective called Fix. A bank has just been robbed of fifty-five thousand pounds.", "gap": 0.25},
+{"who": "guard", "text": "That's him. Fogg is the robber!", "gap": 0.3},
+{"who": "narr", "text": "Fix follows them by ship, all the way to India.", "gap": 0.3},
+{"who": "narr", "text": "Then the train suddenly stops. The tracks just end! Fifty miles with no railway.", "gap": 0.3},
+{"who": "narr", "text": "So Fogg buys an elephant named Kiouni, for two thousand pounds!", "gap": 0.35},
+{"who": "narr", "text": "Deep in the jungle, they see a young woman held prisoner by guards.", "gap": 0.25},
+{"who": "odys", "text": "I have twelve hours to spare. We will save her.", "gap": 0.4},
+{"who": "narr", "text": "Follow, so you don't miss Part two!", "gap": 0.2}]}
