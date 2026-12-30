@@ -1,0 +1,61 @@
+{
+ "lead": 0.15,
+ "tail": 1.6,
+ "lines": [
+  {
+   "who": "narr",
+   "text": "This morning's puzzle. Did you get it right?",
+   "gap": 0.35
+  },
+  {
+   "who": "narr",
+   "text": "How many times can you subtract five from twenty-five?",
+   "gap": 0.4
+  },
+  {
+   "who": "narr",
+   "text": "Some of you said six. Lots of people say five. That's the trap!",
+   "gap": 0.35
+  },
+  {
+   "who": "narr",
+   "text": "The answer is once!",
+   "gap": 0.35
+  },
+  {
+   "who": "narr",
+   "text": "You can only subtract five from twenty-five one time. After that, you're subtracting five from twenty, not twenty-five!",
+   "gap": 0.45
+  },
+  {
+   "who": "narr",
+   "text": "Now, our top three.",
+   "gap": 0.35
+  },
+  {
+   "who": "narr",
+   "text": "Third place... Amelia Rangel!",
+   "gap": 0.4
+  },
+  {
+   "who": "narr",
+   "text": "Second place... H, E, J, D, H, H, D, thirty-two!",
+   "gap": 0.4
+  },
+  {
+   "who": "narr",
+   "text": "And first place... I B Illumination!",
+   "gap": 0.45
+  },
+  {
+   "who": "narr",
+   "text": "And many, many more of you got it right too.",
+   "gap": 0.35
+  },
+  {
+   "who": "narr",
+   "text": "New puzzle tomorrow at eight. Comment first, and you could be up here. Follow so you don't miss it.",
+   "gap": 0.2
+  }
+ ]
+}

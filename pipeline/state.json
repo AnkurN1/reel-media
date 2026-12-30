@@ -580,6 +580,13 @@
    "slot": "31 Dec 08:00",
    "post": "6b3456b5816c717eb7648c30",
    "note": "tomorrow's curiosity made by morning run step (e) in the 3D cutout style (lite3d engine not in session) + story 08:20"
+  },
+  {
+   "date": "2026-12-30",
+   "account": "viral_ai_clash",
+   "slot": "21:00",
+   "post": "6b34bb69816c717eb7896e8f",
+   "note": "answer reel (subtract 5 from 25 = once) in 3D cutout style, top 3 from owner's screenshot; story 21:20 (6b34bb6b131484acae653e1d)"
   }
  ],
  "trends": [
@@ -907,7 +914,26 @@
    "post": "6b3450c6131484acae3f3f3d",
    "story": "6b3450c6131484acae3f3f3e",
    "project": "pipeline/cutout/sub5 (3D cutout skill)",
-   "qa": "PASS: 1080x1920 h264/aac 30fps 23.4 s (puzzle question; under 25 s like clockq), -14.3 LUFS TP -1.5, no silence >1.5 s, glitch 0/702, board + 5 stills + 9-frame check sheet viewed (lamp moved off the signs, podium re-framed); hook 'MOST PEOPLE GET THIS WRONG' at 0 s; cuts at 1.9/6.2/9.2/11.5/17.7/21.3 s; empty podium with ? at 17.7 s; captions word-synced to the voice lines (checked vs timeline); narr af_heart; answer never shown"
+   "qa": "PASS: 1080x1920 h264/aac 30fps 23.4 s (puzzle question; under 25 s like clockq), -14.3 LUFS TP -1.5, no silence >1.5 s, glitch 0/702, board + 5 stills + 9-frame check sheet viewed (lamp moved off the signs, podium re-framed); hook 'MOST PEOPLE GET THIS WRONG' at 0 s; cuts at 1.9/6.2/9.2/11.5/17.7/21.3 s; empty podium with ? at 17.7 s; captions word-synced to the voice lines (checked vs timeline); narr af_heart; answer never shown",
+   "answer_reel": {
+    "post": "6b34bb69816c717eb7896e8f",
+    "story": "6b34bb6b131484acae653e1d",
+    "slot": "21:00",
+    "story_slot": "21:20",
+    "project": "pipeline/cutout/sub5ans (3D cutout skill, from clockans)",
+    "comment_source": "owner screenshot (IG activity feed) sent in chat 13:22 IST; order taken bottom-up (all '4h')",
+    "winners": [
+     "@ib.illumination",
+     "@hejdhhd32",
+     "@amelia.rangel16"
+    ],
+    "also_correct_seen": [
+     "@addie_anderson22"
+    ],
+    "wrong_seen": "6 (x2), infinity (x1)",
+    "rule": "never state how many others were correct",
+    "qa": "PASS: 1080x1920 h264/aac 30fps 36.9 s, -14.1 LUFS TP -0.6, glitch 0/1107, 12-shot board + 12 final frames viewed; answer verified (25-5=20, then it's 20-5); narr af_heart"
+   }
   }
  },
  "buffer_limit_note": "Buffer plan allows 10 scheduled posts at once: morning run schedules at most 4 reels + 4 stories.",
