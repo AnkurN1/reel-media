@@ -622,6 +622,11 @@
    "slot": "2027-01-01 08:00",
    "post": "6b35a81d066df54c82cd2b8c",
    "note": "tomorrow's curiosity (December means ten) scheduled by the morning run (step e) + story 08:20 (6b35a81d1ce30ac4b7353fff)"
+  },
+  {
+   "date": "2026-12-31",
+   "run": "answer",
+   "note": "no comment email; answer-only reel cook3ans scheduled 21:00 + story 21:20"
   }
  ],
  "trends": [
@@ -988,7 +993,17 @@
    "post": "6b35a1b30ddb17bb3e26d746",
    "story": "6b35a1b41ce30ac4b732b262",
    "project": "pipeline/cutout/cook3 (3D cutout skill, from sub5)",
-   "qa": "PASS: 1080x1920 h264/aac 30fps 24.9 s, -14.1 LUFS TP -0.8, no silence >1.5 s (music runs under the 1.9 s think pause after the question), glitch 0/748, board + 12-frame check sheet viewed; hook 'MOST PEOPLE GET THIS WRONG' + cookies plate at 0 s; cuts at 1.9/5.1/8.2/10.7/13.0/19.2/22.8 s; empty podium with ? at 19.2 s; captions word-synced; narr af_heart; answer never shown"
+   "qa": "PASS: 1080x1920 h264/aac 30fps 24.9 s, -14.1 LUFS TP -0.8, no silence >1.5 s (music runs under the 1.9 s think pause after the question), glitch 0/748, board + 12-frame check sheet viewed; hook 'MOST PEOPLE GET THIS WRONG' + cookies plate at 0 s; cuts at 1.9/5.1/8.2/10.7/13.0/19.2/22.8 s; empty podium with ? at 19.2 s; captions word-synced; narr af_heart; answer never shown",
+   "answer_reel": {
+    "post": "6b3669d81ce30ac4b78457fd",
+    "story": "6b3669e21ce30ac4b7845b72",
+    "slot": "21:00",
+    "story_slot": "21:20",
+    "project": "pipeline/cutout/cook3ans (3D cutout skill, answer-only version from sub5ans/cook3)",
+    "comment_source": "none: no 'PUZZLE COMMENTS' email in Gmail today (searched 20:05 IST), so answer-only version ('Winners get featured from tomorrow, comment fast!'), no commenters shown",
+    "winners": [],
+    "qa": "PASS: 1080x1920 h264/aac 30fps 29.4 s, -14.1 LUFS TP -0.8, no silence >1.5 s, glitch 0/881, 8-shot board (re-framed gap board + podium sign) + 11-frame check sheet viewed; answer verified (eat at 0, 30, 60 min: 3 cookies = 2 gaps = 60 min); narr af_heart; captions word-synced"
+   }
   }
  },
  "buffer_limit_note": "Buffer plan allows 10 scheduled posts at once: morning run schedules at most 4 reels + 4 stories.",

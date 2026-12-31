@@ -1,0 +1,46 @@
+{
+ "lead": 0.15,
+ "tail": 1.6,
+ "lines": [
+  {
+   "who": "narr",
+   "text": "This morning's puzzle. Did you get it right?",
+   "gap": 0.35
+  },
+  {
+   "who": "narr",
+   "text": "Three cookies. You eat one every thirty minutes. How long until all three are gone?",
+   "gap": 0.4
+  },
+  {
+   "who": "narr",
+   "text": "Most people say ninety minutes. That's the trap!",
+   "gap": 0.35
+  },
+  {
+   "who": "narr",
+   "text": "The answer is sixty minutes!",
+   "gap": 0.35
+  },
+  {
+   "who": "narr",
+   "text": "You eat the first cookie right away. The second at thirty minutes. The third at sixty. Three cookies, but only two gaps!",
+   "gap": 0.45
+  },
+  {
+   "who": "narr",
+   "text": "Winners get featured from tomorrow, so comment fast!",
+   "gap": 0.4
+  },
+  {
+   "who": "narr",
+   "text": "New puzzle tomorrow at eight. The first three correct answers go on the podium.",
+   "gap": 0.35
+  },
+  {
+   "who": "narr",
+   "text": "Follow so you don't miss it.",
+   "gap": 0.2
+  }
+ ]
+}
