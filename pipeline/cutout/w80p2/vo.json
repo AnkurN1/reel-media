@@ -1,0 +1,18 @@
+{"lead": 0.1, "tail": 1.2, "lines": [
+{"who": "narr", "text": "Fogg has twelve hours to spare, and a young woman to save.", "gap": 0.3},
+{"who": "narr", "text": "Around the World in Eighty Days. Part two!", "gap": 0.35},
+{"who": "narr", "text": "Passepartout puts on a clever disguise, and walks right past the guards.", "gap": 0.25},
+{"who": "crew", "text": "Quick, this way! Nobody will stop us!", "gap": 0.3},
+{"who": "narr", "text": "They lead her away to safety. Her name is Aouda.", "gap": 0.35},
+{"who": "narr", "text": "In Calcutta, Passepartout is arrested. He walked into a temple with his shoes on!", "gap": 0.3},
+{"who": "narr", "text": "Fogg pays two thousand pounds bail, and they run for the ship.", "gap": 0.3},
+{"who": "guard", "text": "No! I need my warrant. I must stop them!", "gap": 0.3},
+{"who": "narr", "text": "In Hong Kong, Fix tricks Passepartout, and he falls fast asleep.", "gap": 0.25},
+{"who": "narr", "text": "The ship to Japan leaves early, without Fogg!", "gap": 0.3},
+{"who": "odys", "text": "Then I shall hire a little boat.", "gap": 0.3},
+{"who": "narr", "text": "Through a huge storm, the tiny boat races to Shanghai, and catches the steamer to Japan, just in time!", "gap": 0.35},
+{"who": "narr", "text": "In Japan, Passepartout has no money, so he joins a circus as an acrobat.", "gap": 0.3},
+{"who": "narr", "text": "At the top of a human pyramid, he spots Fogg in the crowd.", "gap": 0.2},
+{"who": "crew", "text": "Master!", "gap": 0.25},
+{"who": "narr", "text": "And the whole pyramid comes crashing down!", "gap": 0.4},
+{"who": "narr", "text": "Follow, so you don't miss Part three!", "gap": 0.2}]}
