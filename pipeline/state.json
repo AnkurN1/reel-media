@@ -608,6 +608,13 @@
    "slot": "19:00",
    "post": "6b35a50e2d966fc1e3e9cc67",
    "note": "recap Around the World Part 2 scheduled at ~06:13 IST + story 19:20 (6b35a50f897ea29066cc897b)"
+  },
+  {
+   "date": "2026-12-31",
+   "account": "snip_farming",
+   "slot": "19:00",
+   "post": "6b35a6c6066df54c82ccb501",
+   "note": "In This Town EP5 (five more minutes) scheduled at ~06:20 IST + story 19:20 (6b35a6c76fcef7f14c4415ca)"
   }
  ],
  "trends": [
@@ -1244,6 +1251,16 @@
     "buffer_post": "6b327515128e65085a8d2541",
     "story": "6b327516128e65085a8d2542",
     "qa": "PASS: 1080x1920 30fps 40.7 s, -14.1 LUFS TP -1.2, glitch 0/1220, storyboard + final sheet viewed; blocky style"
+   },
+   {
+    "ep": 5,
+    "date": "2026-12-31",
+    "rule": "saying 'five more minutes' freezes everyone for five minutes",
+    "project": "pipeline/cutout/town5 (3D cutout skill; blocky skill not available in this run)",
+    "slot": "19:00 snip_farming",
+    "buffer_post": "6b35a6c6066df54c82ccb501",
+    "story": "6b35a6c76fcef7f14c4415ca",
+    "qa": "PASS: 1080x1920 h264/aac 30fps 38.1 s, -14.2 LUFS TP -0.6, no silence >1.5 s, glitch 0/1143, board + 3 still rounds + 16-frame final sheet viewed (fixed: pan + flying egg above Mum, cake banner clipped -> NEW YEAR'S EVE sign, falling cake visible over the mayor); 20 shots, cut every 1-3 s; rule sign + faces + freeze at 0-2.7 s; voices milo (Pip) + nana (Mum); kid-safe. Weakest: 'never on time' high-angle shot is mostly ground; length below the 45 s target (the STYLE.md story is short)."
    }
   ]
  }
