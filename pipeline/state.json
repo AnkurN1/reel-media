@@ -1003,6 +1003,22 @@
     "comment_source": "none: no 'PUZZLE COMMENTS' email in Gmail today (searched 20:05 IST), so answer-only version ('Winners get featured from tomorrow, comment fast!'), no commenters shown",
     "winners": [],
     "qa": "PASS: 1080x1920 h264/aac 30fps 29.4 s, -14.1 LUFS TP -0.8, no silence >1.5 s, glitch 0/881, 8-shot board (re-framed gap board + podium sign) + 11-frame check sheet viewed; answer verified (eat at 0, 30, 60 min: 3 cookies = 2 gaps = 60 min); narr af_heart; captions word-synced"
+   },
+   "winners_reel": {
+    "post": "6b36e79a1ce30ac4b7bd1434",
+    "posted": "2027-01-01 ~05:09 IST shareNow (owner asked: post it now)",
+    "project": "pipeline/cutout/cook3win (3D cutout, podium with profile-crop medals; avatars.js not committed)",
+    "comment_source": "owner screenshot (IG activity feed) sent in chat 1 Jan 05:01; order by relative time, ties bottom-up",
+    "winners": [
+     "@connoralina483 (60minutes, 21h)",
+     "@gfrancesca_tomasi (1 hour, 21h; letter G medal instead of her photo because it shows a child)",
+     "@mazi_3210 (1 hour, 20h)"
+    ],
+    "also_correct_seen": [
+     "@_prx.nshu__ (60 mins, 19h)"
+    ],
+    "wrong_seen": "none in screenshot",
+    "qa": "PASS: 1080x1920 h264/aac 30fps 24.9 s, -14.0 LUFS TP -0.8, glitch 0/746, board + 11-frame check sheet viewed; narr af_heart"
    }
   }
  },
