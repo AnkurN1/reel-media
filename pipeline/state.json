@@ -615,6 +615,13 @@
    "slot": "19:00",
    "post": "6b35a6c6066df54c82ccb501",
    "note": "In This Town EP5 (five more minutes) scheduled at ~06:20 IST + story 19:20 (6b35a6c76fcef7f14c4415ca)"
+  },
+  {
+   "date": "2026-12-31",
+   "account": "snip_farming",
+   "slot": "2027-01-01 08:00",
+   "post": "6b35a81d066df54c82cd2b8c",
+   "note": "tomorrow's curiosity (December means ten) scheduled by the morning run (step e) + story 08:20 (6b35a81d1ce30ac4b7353fff)"
   }
  ],
  "trends": [
@@ -1066,6 +1073,22 @@
    ],
    "facts_note": "each fact in 2 sources (NOAA+USGS: acidic rain/rocks/rivers, 35 ppt; NOAA+WHOI: vents; WHOI+NOAA riversnotsalty: rivers diluted by rain; WHOI: evaporation leaves salt). Dropped the '500 ft layer' fact (only USGS). Teaspoon = 250 ml x 1.025 x 3.5% = ~9 g > 1 tsp table salt (~6 g).",
    "qa": "PASS: hook 'WHY IS THE SEA SALTY?' + pal with a glass of sea water at 0 s; 10 shots cut on words (rain at 2.7 s, rock + salt bits, river carrying salt, sun + salt pile, night vent with smoke, 3.5% card, teaspoon card); 35.6 s; 1080x1920 h264/aac 30fps (23 MB); -14.1 LUFS TP -1.3; no silence >1.5 s; glitch 0/1069; framing audit clean; board + stills + 12-frame final sheet viewed; narr af_heart. Weakest: evaporation steam barely visible."
+  },
+  {
+   "name": "December means ten - why is it the 12th month? (Roman year began in March: Sept 7, Oct 8, Dec 10; Julius Caesar's calendar (46 BC) made Jan 1 the start; January named after Janus, two-faced god of doorways/beginnings looking back and ahead)",
+   "date": "2027-01-01",
+   "slot": "08:00 snip_farming",
+   "post": "6b35a81d066df54c82cd2b8c",
+   "story": "6b35a81d1ce30ac4b7353fff",
+   "project": "pipeline/cutout/dec10 (3D cutout skill; made by the 31 Dec morning run, step e)",
+   "sources": [
+    "https://www.nationalgeographic.com/history/article/the-new-year-once-started-in-march-heres-why",
+    "https://www.history.com/articles/new-year-march-ancient-rome",
+    "https://www.etymonline.com/word/december",
+    "https://www.timeanddate.com/calendar/months/december.html"
+   ],
+   "facts_note": "NatGeo + History.com: Roman year began in March, Caesar's 46 BC calendar made Jan 1 the first day, Janus two-faced god of beginnings/doorways looking to past and future. Etymonline + timeanddate: December from decem (ten), tenth month of the old Roman calendar; septem 7, octo 8.",
+   "qa": "PASS: hook 'DECEMBER = TEN?!' + 12TH MONTH sign at 0-2.3 s; 9 shots on words; 34.4 s; 1080x1920 h264/aac 30fps; -13.6 LUFS TP -0.8; no silence >1.5 s; glitch 0/1031; board + stills + 16-frame final sheet viewed (month signs enlarged, Janus faces overlapped, OLD/NEW signs matched to the faces); narr af_heart. Weakest: Janus reads as two overlapping figures rather than one two-faced statue."
   }
  ],
  "tinytown": [
