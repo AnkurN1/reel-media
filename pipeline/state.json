@@ -336,6 +336,13 @@
    "buffer_post": "6b3450c6131484acae3f3f3d",
    "story": "6b3450c6131484acae3f3f3e",
    "project": "pipeline/cutout/sub5 (3D cutout skill)"
+  },
+  {
+   "name": "Maths trap: 3 cookies, eat one every 30 minutes - how long until all are gone? (answer 60 minutes)",
+   "date": "2026-12-31",
+   "slot": "08:00",
+   "buffer_post": "6b35a1b30ddb17bb3e26d746",
+   "project": "pipeline/cutout/cook3"
   }
  ],
  "log": [
@@ -587,6 +594,13 @@
    "slot": "21:00",
    "post": "6b34bb69816c717eb7896e8f",
    "note": "answer reel (subtract 5 from 25 = once) in 3D cutout style, top 3 from owner's screenshot; story 21:20 (6b34bb6b131484acae653e1d)"
+  },
+  {
+   "date": "2026-12-31",
+   "account": "viral_ai_clash",
+   "slot": "08:00",
+   "post": "6b35a1b30ddb17bb3e26d746",
+   "note": "puzzle question (cookies) scheduled at ~05:58 IST + story 08:20 (6b35a1b41ce30ac4b732b262)"
   }
  ],
  "trends": [
@@ -640,6 +654,11 @@
    "date": "2026-12-30",
    "what": "quick check: viral 'trickier than you think' word riddles still circulating (AOL/Parade round-ups); nothing new rising",
    "how_used": "wording-trap riddle (subtract 5 from 25) with a 'if you're thinking 5, read it again' line, the same hook that made the clock puzzle our best reel"
+  },
+  {
+   "date": "2026-12-31",
+   "what": "quick check: AOL/Parade 'viral riddle trickier than you think' round-ups still the dominant riddle format (eggs, cows & chickens, 'if tomorrow is Saturday'); nothing new rising",
+   "how_used": "time-gap maths trap (cookies every 30 min) with the 'if you're thinking 90, read it again' line, same shape as our best reels (clock, subtract)"
   }
  ],
  "learnings": [
@@ -654,7 +673,8 @@
   "2026-12-27: Buffer still returns no metrics for reels (stories only: 5-18 views each). Need IG Insights from the owner to judge reels.",
   "2026-12-28: Buffer metrics (as of 28 Dec ~06:15 IST) still only for stories (3-16 views each); reels return no metrics. Morning stories get more views (10-16) than evening ones (3-6). Still need IG Insights from the owner to judge reels.",
   "2026-12-29: Buffer metrics (as of 29 Dec ~06:30 IST) still only for stories: morning stories 10-20 views, evening 0-6; reels return no metrics. Still need IG Insights from the owner to judge reels.",
-  "2026-12-30: Buffer now returns reel metrics. Clock puzzle question (29 Dec 08:00): 1960 views, 1416 reach, 35 likes, 10 comments, 17 shares, 2 saves, avg watch 14.7 s of 21.5 s = best reel so far. Tickle curiosity (29 Dec): 152 views, 3 likes, 0 shares, 10.9 s. Doubling down: puzzle questions with a 'don't say X' trap + featured-comments promise; curiosity needs a stronger hook."
+  "2026-12-30: Buffer now returns reel metrics. Clock puzzle question (29 Dec 08:00): 1960 views, 1416 reach, 35 likes, 10 comments, 17 shares, 2 saves, avg watch 14.7 s of 21.5 s = best reel so far. Tickle curiosity (29 Dec): 152 views, 3 likes, 0 shares, 10.9 s. Doubling down: puzzle questions with a 'don't say X' trap + featured-comments promise; curiosity needs a stronger hook.",
+  "2026-12-31: Buffer metrics (06:00 IST): 30 Dec reels not in yet; stories again morning 10-11 views vs evening 2-5. Keep morning stories; evening stories low."
  ],
  "snip_plan": {
   "from": "2026-12-24",
@@ -934,6 +954,20 @@
     "rule": "never state how many others were correct",
     "qa": "PASS: 1080x1920 h264/aac 30fps 36.9 s, -14.1 LUFS TP -0.6, glitch 0/1107, 12-shot board + 12 final frames viewed; answer verified (25-5=20, then it's 20-5); narr af_heart"
    }
+  },
+  "2026-12-31": {
+   "question": [
+    "You have 3 cookies.",
+    "You eat one every 30 minutes.",
+    "How long until all 3 are gone?"
+   ],
+   "answer": "60 minutes / 1 hour (accept '60', '60 min', '1 hour', 'an hour')",
+   "answer_explained": "Eat cookie 1 right away (0 min), cookie 2 at 30 min, cookie 3 at 60 min: 3 cookies = 2 gaps of 30 minutes = 60 minutes.",
+   "expected_common_wrong": "90 minutes",
+   "post": "6b35a1b30ddb17bb3e26d746",
+   "story": "6b35a1b41ce30ac4b732b262",
+   "project": "pipeline/cutout/cook3 (3D cutout skill, from sub5)",
+   "qa": "PASS: 1080x1920 h264/aac 30fps 24.9 s, -14.1 LUFS TP -0.8, no silence >1.5 s (longest gap 1.86 s? no: 6.3->8.15 s pause beat 1.85 s of VO with music under), glitch 0/748, board + 12-frame check sheet viewed; hook 'MOST PEOPLE GET THIS WRONG' + cookies plate at 0 s; cuts at 1.9/5.1/8.2/10.7/13.0/19.2/22.8 s; empty podium with ? at 19.2 s; captions word-synced; narr af_heart; answer never shown"
   }
  },
  "buffer_limit_note": "Buffer plan allows 10 scheduled posts at once: morning run schedules at most 4 reels + 4 stories.",
