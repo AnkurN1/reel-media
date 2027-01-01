@@ -701,6 +701,11 @@
    "date": "2026-12-31",
    "what": "quick check: AOL/Parade 'viral riddle trickier than you think' round-ups still the dominant riddle format (eggs, cows & chickens, 'if tomorrow is Saturday'); nothing new rising",
    "how_used": "time-gap maths trap (cookies every 30 min) with the 'if you're thinking 90, read it again' line, same shape as our best reels (clock, subtract)"
+  },
+  {
+   "date": "2027-01-01",
+   "what": "quick check: AOL/Parade/RD 'viral riddle trickier than you think' round-ups still dominate (family-relation riddles: 'someone's mother has four sons', 'Penny has 5 children', cows & chickens, 6 eggs)",
+   "how_used": "family-relation riddle (2 fathers + 2 sons = 3 people) with the 'someone went hungry? think again' trap"
   }
  ],
  "learnings": [
@@ -716,7 +721,8 @@
   "2026-12-28: Buffer metrics (as of 28 Dec ~06:15 IST) still only for stories (3-16 views each); reels return no metrics. Morning stories get more views (10-16) than evening ones (3-6). Still need IG Insights from the owner to judge reels.",
   "2026-12-29: Buffer metrics (as of 29 Dec ~06:30 IST) still only for stories: morning stories 10-20 views, evening 0-6; reels return no metrics. Still need IG Insights from the owner to judge reels.",
   "2026-12-30: Buffer now returns reel metrics. Clock puzzle question (29 Dec 08:00): 1960 views, 1416 reach, 35 likes, 10 comments, 17 shares, 2 saves, avg watch 14.7 s of 21.5 s = best reel so far. Tickle curiosity (29 Dec): 152 views, 3 likes, 0 shares, 10.9 s. Doubling down: puzzle questions with a 'don't say X' trap + featured-comments promise; curiosity needs a stronger hook.",
-  "2026-12-31: Buffer metrics (06:00 IST): 30 Dec reels not in yet; stories again morning 10-11 views vs evening 2-5. Keep morning stories; evening stories low."
+  "2026-12-31: Buffer metrics (06:00 IST): 30 Dec reels not in yet; stories again morning 10-11 views vs evening 2-5. Keep morning stories; evening stories low.",
+  "2027-01-01: Buffer reel metrics (00:30 UTC): puzzle questions win by far: clock 29 Dec 2007 views/17 shares/11 comments, subtract 30 Dec 2003 views/22 comments, cookies 31 Dec 470 views/6 comments (still growing). Answer reels 250-370 views. In This Town ~125-130 views but town5 avg watch 24.3 s of 38 s (best retention). Recaps ~140 views. Curiosity weakest (13-159 views). Keep the puzzle question format exactly; curiosity needs a stronger hook."
  ],
  "snip_plan": {
   "from": "2026-12-24",
