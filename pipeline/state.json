@@ -647,6 +647,10 @@
   {
    "date": "2027-01-01",
    "what": "In This Town EP6 (snip 19:00) + 80 Days Part 3 finale (clash 19:00) scheduled with stories 19:20"
+  },
+  {
+   "date": "2027-01-01",
+   "what": "step e: 2 Jan curiosity (rain) scheduled 08:00 + story 08:20 (snip_farming)"
   }
  ],
  "trends": [
@@ -1155,6 +1159,21 @@
    ],
    "facts_note": "NatGeo + History.com: Roman year began in March, Caesar's 46 BC calendar made Jan 1 the first day, Janus two-faced god of beginnings/doorways looking to past and future. Etymonline + timeanddate: December from decem (ten), tenth month of the old Roman calendar; septem 7, octo 8.",
    "qa": "PASS: hook 'DECEMBER = TEN?!' + 12TH MONTH sign at 0-2.3 s; 9 shots on words; 34.4 s; 1080x1920 h264/aac 30fps; -13.6 LUFS TP -0.8; no silence >1.5 s; glitch 0/1031; board + stills + 16-frame final sheet viewed (month signs enlarged, Janus faces overlapped, OLD/NEW signs matched to the faces); narr af_heart. Weakest: Janus reads as two overlapping figures rather than one two-faced statue."
+  },
+  {
+   "topic": "Why doesn't rain hurt? (no air: a drop from 2 km would hit at ~700 km/h, almost jet speed; with air the biggest drops top out ~10 m/s = ~35 km/h, small drops a few km/h; big drops are hamburger-bun shaped, not tears; above ~4.5 mm radius they split)",
+   "date": "2027-01-02",
+   "slot": "08:00 snip_farming",
+   "post": "6b36fb3d392b2fb2d3709119",
+   "story": "6b36fb3e5871fb99d529a898",
+   "project": "pipeline/cutout/rain2 (3D cutout skill; made by the 1 Jan morning run, step e)",
+   "sources": [
+    "https://gpm.nasa.gov/resources/faq/how-fast-do-raindrops-fall",
+    "https://wxguys.ssec.wisc.edu/2018/07/16/raindrop-speed",
+    "https://www.usgs.gov/water-science-school/science/are-raindrops-shaped-teardrops"
+   ],
+   "facts_note": "NASA GPM: largest drops ~10 m/s (20 knots). UW-Madison wxguys: large drop ~10 m/s (~20 mph), small ~2 mph (~3 km/h). USGS: small drops spherical, larger like a hamburger bun, break up above ~4-4.5 mm radius. 700 km/h is our own calculation v = sqrt(2 g h) = sqrt(2 x 9.8 x 2000) = 198 m/s = 713 km/h (no air resistance, 2 km fall); passenger jets cruise ~900 km/h, so 'almost as fast as a jet'.",
+   "qa": "PASS: hook WHY DOESN'T RAIN HURT? + rain + surprised hero at 0 s; 9 shots on words; 40.1 s; 1080x1920 h264/aac 30fps; -14.9 LUFS TP -1.9; no silence >1.5 s; glitch 0/1202; 3 board rounds (fixed: jet too big/cut, drops too small, umbrella stick through the head, head cut) + 10-frame final sheet viewed; narr af_heart. Stronger question hook per 1 Jan learning. Weakest: dark cloud edge at the top of the hook; X sign sits low under the teardrop."
   }
  ],
  "tinytown": [
