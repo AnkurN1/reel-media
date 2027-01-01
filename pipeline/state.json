@@ -354,7 +354,17 @@
    "answer": "There are only 3 people: a grandfather, his son (the father) and the grandson. The grandfather and the father are the 2 fathers; the father and the grandson are the 2 sons.",
    "accept_as_correct": "any answer saying there are 3 people / grandfather-father-son / grandpa, dad, kid",
    "likely_wrong": "one person didn't get a fish / 4 people / someone shared",
-   "qa": "PASS: hook 'CAN YOU SOLVE THIS IN 10 SEC?' + 3 fish on screen at 0 s; 9 shots on words (cut every 2-6 s); 29.2 s; 1080x1920 h264/aac 30fps; -14.9 LUFS TP -1.9; no silence >1.5 s; glitch 0/877; board + 9-frame final sheet viewed; ends 'comment, first 3 correct featured tonight at 9' + empty podium + follow; narr af_heart; riddle logic checked (3 people = 2 fathers + 2 sons)"
+   "qa": "PASS: hook 'CAN YOU SOLVE THIS IN 10 SEC?' + 3 fish on screen at 0 s; 9 shots on words (cut every 2-6 s); 29.2 s; 1080x1920 h264/aac 30fps; -14.9 LUFS TP -1.9; no silence >1.5 s; glitch 0/877; board + 9-frame final sheet viewed; ends 'comment, first 3 correct featured tonight at 9' + empty podium + follow; narr af_heart; riddle logic checked (3 people = 2 fathers + 2 sons)",
+   "answer_reel": {
+    "post": "6b37bbe285d68a419c3e27f9",
+    "story": "6b37bbe37dc5efb27344bb14",
+    "slot": "21:00",
+    "story_slot": "21:20",
+    "project": "pipeline/cutout/fish3ans (3D cutout skill)",
+    "comment_source": "none: no 'PUZZLE COMMENTS' email found today -> answer-only version",
+    "winners": [],
+    "qa": "PASS: hook 'THE ANSWER / DID YOU GET IT?' + 3 fish at 0 s; 10 shots cut on words every 2-6 s; trap beat '4 people? NOPE' ; reveal 'ONLY 3 PEOPLE!' with rings + bell; grandpa/dad/kid + family board (2 fathers / 2 sons); 'winners featured from tomorrow, comment fast'; 34.9 s; 1080x1920 h264/aac 30fps; -15.1 LUFS TP -1.9; no silence >1.5 s; glitch 0/1046; board + 5 check stills + 12-frame final sheet viewed; narr af_heart only; logic checked (grandpa+dad = 2 fathers, dad+kid = 2 sons, 3 people)"
+   }
   }
  ],
  "log": [
@@ -651,6 +661,11 @@
   {
    "date": "2027-01-01",
    "what": "step e: 2 Jan curiosity (rain) scheduled 08:00 + story 08:20 (snip_farming)"
+  },
+  {
+   "date": "2027-01-01",
+   "run": "answer",
+   "note": "no comment email; answer-only reel fish3ans scheduled 21:00 (6b37bbe285d68a419c3e27f9) + story 21:20 (6b37bbe37dc5efb27344bb14)"
   }
  ],
  "trends": [
