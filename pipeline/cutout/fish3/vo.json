@@ -1,0 +1,11 @@
+{"lead": 0.1, "tail": 1.2, "lines": [
+{"who": "narr", "text": "Can you solve this in ten seconds?", "gap": 0.3},
+{"who": "narr", "text": "Two fathers and two sons go fishing.", "gap": 0.25},
+{"who": "narr", "text": "They catch exactly three fish, and each of them gets one whole fish.", "gap": 0.25},
+{"who": "narr", "text": "Nobody shares, and no fish is cut. How?", "gap": 1.2},
+{"who": "narr", "text": "If you think someone went home hungry, think again!", "gap": 0.5},
+{"who": "narr", "text": "Pause and work it out.", "gap": 1.2},
+{"who": "narr", "text": "Comment your answer now. The first three correct answers get featured in tonight's answer reel at nine!", "gap": 0.5},
+{"who": "narr", "text": "Three empty spots on the podium. Will one of them be yours?", "gap": 0.3},
+{"who": "narr", "text": "Follow, so you don't miss the answer!", "gap": 0.2}
+]}

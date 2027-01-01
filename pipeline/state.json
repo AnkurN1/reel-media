@@ -343,6 +343,18 @@
    "slot": "08:00",
    "buffer_post": "6b35a1b30ddb17bb3e26d746",
    "project": "pipeline/cutout/cook3"
+  },
+  {
+   "name": "Riddle: two fathers and two sons go fishing, catch exactly 3 fish, each gets one whole fish, nobody shares - how? (answer: only 3 people - grandfather, father and son)",
+   "date": "2027-01-01",
+   "slot": "08:00 viral_ai_clash",
+   "buffer_post": "6b36f2db1ce30ac4b7c1d607",
+   "story": "6b36f2db392b2fb2d36cd22f",
+   "project": "pipeline/cutout/fish3 (3D cutout skill)",
+   "answer": "There are only 3 people: a grandfather, his son (the father) and the grandson. The grandfather and the father are the 2 fathers; the father and the grandson are the 2 sons.",
+   "accept_as_correct": "any answer saying there are 3 people / grandfather-father-son / grandpa, dad, kid",
+   "likely_wrong": "one person didn't get a fish / 4 people / someone shared",
+   "qa": "PASS: hook 'CAN YOU SOLVE THIS IN 10 SEC?' + 3 fish on screen at 0 s; 9 shots on words (cut every 2-6 s); 29.2 s; 1080x1920 h264/aac 30fps; -14.9 LUFS TP -1.9; no silence >1.5 s; glitch 0/877; board + 9-frame final sheet viewed; ends 'comment, first 3 correct featured tonight at 9' + empty podium + follow; narr af_heart; riddle logic checked (3 people = 2 fathers + 2 sons)"
   }
  ],
  "log": [
@@ -627,6 +639,10 @@
    "date": "2026-12-31",
    "run": "answer",
    "note": "no comment email; answer-only reel cook3ans scheduled 21:00 + story 21:20"
+  },
+  {
+   "date": "2027-01-01",
+   "what": "puzzle question fish3 scheduled 08:00 + story 08:20 (viral_ai_clash)"
   }
  ],
  "trends": [
@@ -1020,6 +1036,15 @@
     "wrong_seen": "none in screenshot",
     "qa": "PASS: 1080x1920 h264/aac 30fps 24.9 s, -14.0 LUFS TP -0.8, glitch 0/746, board + 11-frame check sheet viewed; narr af_heart"
    }
+  },
+  "2027-01-01": {
+   "question": [
+    "Two fathers and two sons go fishing.",
+    "They catch exactly three fish, and each gets one whole fish.",
+    "Nobody shares, no fish is cut. How?"
+   ],
+   "answer": "Only 3 people: grandfather, father, son",
+   "post": "6b36f2db1ce30ac4b7c1d607"
   }
  },
  "buffer_limit_note": "Buffer plan allows 10 scheduled posts at once: morning run schedules at most 4 reels + 4 stories.",
