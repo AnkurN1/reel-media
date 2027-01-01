@@ -1346,6 +1346,17 @@
     "buffer_post": "6b35a6c6066df54c82ccb501",
     "story": "6b35a6c76fcef7f14c4415ca",
     "qa": "PASS: 1080x1920 h264/aac 30fps 38.1 s, -14.2 LUFS TP -0.6, no silence >1.5 s, glitch 0/1143, board + 3 still rounds + 16-frame final sheet viewed (fixed: pan + flying egg above Mum, cake banner clipped -> NEW YEAR'S EVE sign, falling cake visible over the mayor); 20 shots, cut every 1-3 s; rule sign + faces + freeze at 0-2.7 s; voices milo (Pip) + nana (Mum); kid-safe. Weakest: 'never on time' high-angle shot is mostly ground; length below the 45 s target (the STYLE.md story is short)."
+   },
+   {
+    "ep": 6,
+    "date": "2027-01-01",
+    "rule": "being kind makes you glow, and the town's lights run on the glow",
+    "project": "pipeline/cutout/town6 (3D cutout skill)",
+    "slot": "19:00 snip_farming",
+    "buffer_post": "6b36f5eb392b2fb2d36e5724",
+    "story": "6b36f5ecbb0f54f22d29ba7b",
+    "story_summary": "Pip only glows a tiny bit; baker's free bread lights the ovens, Nana rescues a cat and the street lamps turn on; everyone holds the door 10 times; the mayor's show-off kindness doesn't glow; New Year's Eve blackout; Pip's tiny glow is the only light, he helps the tripped mayor up, the mayor glows for real, everyone helps and the fireworks go up; mayor: 'kind for real! Did everyone see that?' -> lights out again; CTA what would make you glow",
+    "qa": "PASS: hook rule sign BE KIND = YOU GLOW + helper glowing at 0-2 s; 18 shots, cut every 1.3-4 s; 46.0 s; 1080x1920 h264/aac 30fps; -15.4 LUFS TP -2.0; no silence >1.5 s; glitch 0/1380; 3 board rounds + 12-frame final sheet viewed (fixed: blackout shots were not dark -> camera-space dark overlay; hidden townsperson in LOOK AT ME shot); voices milo/mayor; original rule + characters, kid-friendly. Weakest: night ground glows warm-bright near lamps; darkness signs are dim."
    }
   ]
  }
