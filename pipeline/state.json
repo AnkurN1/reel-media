@@ -643,6 +643,10 @@
   {
    "date": "2027-01-01",
    "what": "puzzle question fish3 scheduled 08:00 + story 08:20 (viral_ai_clash)"
+  },
+  {
+   "date": "2027-01-01",
+   "what": "In This Town EP6 (snip 19:00) + 80 Days Part 3 finale (clash 19:00) scheduled with stories 19:20"
   }
  ],
  "trends": [
@@ -1222,9 +1226,20 @@
     "film": "pipeline/zach/ody3",
     "covers": "Calypso 7 years, raft, home after 20 years, suitors, Athena's beggar disguise, Argos, bow + 12 axes, reveal, suitors flee, family together; THE END + 'which adventure next?'",
     "qa": "PASS all: hook Odysseus washed up + Calypso at 0 s; 16 shots, cut every 1.5-5 s; payoffs: disguise sparkle 25.1 s, Argos wags 27.9 s, arrow through 12 glowing rings 42 s, reveal 43.3 s, suitors flee 45.5 s, THE END card; 58.1 s (series spec 40-60 s); 1080x1920 h264/aac 30fps, 11 Mbps (81 MB); -14.0 LUFS TP -3.0; no silence >1.5 s; glitch scan 0/1742; ~35 check stills + 20 final frames viewed; beach section re-rendered after Calypso's hair read as a beard; captions clear of faces; locked cast narr af_heart / odys am_michael / crew am_fenrir; facts per Homer: 7 years on Ogygia, gods (Hermes/Zeus) order release, raft, home after 20 years, Athena's beggar disguise, Argos recognises him, bow + 12 axes; kid-safe ending (suitors flee). Weakest: Penelope's face reads a bit stern; the arrow itself is small, the glowing rings carry the shot."
+   },
+   {
+    "series": "Around the World in 80 Days",
+    "part": 3,
+    "date": "2027-01-01",
+    "slot": "19:00 viral_ai_clash",
+    "buffer_post": "6b36f91a392b2fb2d36f7f4d",
+    "story": "6b36f91be2ea5b483696910d",
+    "project": "pipeline/cutout/w80p3 (3D cutout skill)",
+    "facts_note": "Plot points checked against Verne's novel (public domain): General Grant to San Francisco; buffalo herd delays the train; Mudge's sail-sledge to Omaha; China left NY 45 min before; Fogg buys the Henrietta and burns her woodwork; Fix arrests him at Liverpool, real robber caught 3 days earlier; arrives 8:50 pm, 5 min late; Aouda proposes; Passepartout learns from the reverend it is Saturday; gained a day going east; reaches the Reform Club at 8:45; marries Aouda. Kid-safe: Sioux attack and the punch left out.",
+    "qa": "PASS: hook DAY 80! + clock + running Fogg at 0 s; 18 shots on words (cut every 1.5-4 s); 65.6 s (recap 55-65 s plan); 1080x1920 h264/aac 30fps; -15.1 LUFS TP -1.9; no silence >1.5 s; glitch 0/1968; board + sledge stills round (re-framed: was tiny, snow burnt white) + 12-frame final sheet viewed; voices narr/odys (Fogg)/guard (Fix)/crew (Passepartout) as in Parts 1-2; ends with next-story vote + follow. Weakest: flame on the ship barely visible; 0.6 s over the 65 s target."
    }
   ],
-  "status": "AROUND THE WORLD IN 80 DAYS: Part 1 30 Dec, Part 2 31 Dec 19:00 (pipeline/cutout/w80p2; ends at the Yokohama circus pyramid crash). Next: Part 3 = FINALE: steamer to San Francisco, train across America (buffalo herd, wind-powered sledge), Atlantic (burns the ship's wood for fuel), Liverpool: Fix arrests Fogg, wrong man (real robber caught 3 days earlier), arrives London apparently 5 minutes late, then the date-line twist (he gained a day) and wins; marries Aouda.",
+  "status": "AROUND THE WORLD IN 80 DAYS: COMPLETE. Part 1 30 Dec, Part 2 31 Dec, Part 3 = FINALE 1 Jan 19:00 (pipeline/cutout/w80p3: Pacific ship, buffalo herd, sail sledge, buys + burns the ship, Fix arrests the wrong man, 5 min late, Aouda proposes, 'only Saturday' date-line twist, wins, marries Aouda). NEXT recap slot starts a NEW public-domain adventure at Part 1 (read the Part 3 comments for votes; ideas: Journey to the Centre of the Earth, Sinbad, Robinson Crusoe, Twenty Thousand Leagues Under the Sea).",
   "series_done": [
    "THE ODYSSEY (3 parts, 24-26 Dec)",
    "TREASURE ISLAND (3 parts, 27-29 Dec)"
