@@ -1,0 +1,10 @@
+{"lead": 0.1, "tail": 1.2, "lines": [
+{"who": "narr", "text": "Can you solve this in ten seconds?", "gap": 0.3},
+{"who": "narr", "text": "A brick weighs one kilo, plus half a brick.", "gap": 0.3},
+{"who": "narr", "text": "How much does the whole brick weigh?", "gap": 1.2},
+{"who": "narr", "text": "If you're thinking one and a half kilos, read it again!", "gap": 0.5},
+{"who": "narr", "text": "Pause and work it out.", "gap": 1.2},
+{"who": "narr", "text": "Comment your answer now. The first three correct answers get featured in tonight's answer reel at nine!", "gap": 0.5},
+{"who": "narr", "text": "Three empty spots on the podium. Will one of them be yours?", "gap": 0.3},
+{"who": "narr", "text": "Follow, so you don't miss the answer!", "gap": 0.2}
+]}

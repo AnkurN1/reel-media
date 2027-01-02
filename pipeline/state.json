@@ -365,6 +365,19 @@
     "winners": [],
     "qa": "PASS: hook 'THE ANSWER / DID YOU GET IT?' + 3 fish at 0 s; 10 shots cut on words every 2-6 s; trap beat '4 people? NOPE' ; reveal 'ONLY 3 PEOPLE!' with rings + bell; grandpa/dad/kid + family board (2 fathers / 2 sons); 'winners featured from tomorrow, comment fast'; 34.9 s; 1080x1920 h264/aac 30fps; -15.1 LUFS TP -1.9; no silence >1.5 s; glitch 0/1046; board + 5 check stills + 12-frame final sheet viewed; narr af_heart only; logic checked (grandpa+dad = 2 fathers, dad+kid = 2 sons, 3 people)"
    }
+  },
+  {
+   "name": "Maths trap: a brick weighs 1 kg plus half a brick - how much does the whole brick weigh? (answer 2 kg)",
+   "date": "2027-01-02",
+   "slot": "08:00",
+   "buffer_post": "6b38450e5871fb99d5b5892a",
+   "story": "6b384510392b2fb2d3fdc341",
+   "project": "pipeline/cutout/brick1 (3D cutout skill)",
+   "answer": "2 kg",
+   "answer_working": "Whole brick = 1 kg + half a brick, so the other half of the brick weighs 1 kg; half = 1 kg, whole = 2 kg.",
+   "accept_as_correct": "2 kg / 2 kilos / two kilograms / 2",
+   "likely_wrong": "1.5 kg (the trap), 1 kg",
+   "qa": "PASS: hook 'CAN YOU SOLVE THIS IN 10 SEC?' + floating brick + hero at 0 s; 8 shots on words (cut every 2-6 s); balance scale shows 1 brick = 1 kg + half brick; trap beat 'THINKING 1.5 KG? READ IT AGAIN!'; 24.5 s; 1080x1920 h264/aac 30fps; -14.9 LUFS TP -2.0; no silence >1.5 s; glitch 0/736; board + stills round (scale was cut off -> shrunk/reframed) + 9-frame final sheet viewed; ends 'comment, first 3 correct featured tonight at 9' + empty podium + follow; narr af_heart; logic checked (b = 1 + b/2 -> b/2 = 1 -> b = 2 kg)"
   }
  ],
  "log": [
@@ -666,6 +679,10 @@
    "date": "2027-01-01",
    "run": "answer",
    "note": "no comment email; answer-only reel fish3ans scheduled 21:00 (6b37bbe285d68a419c3e27f9) + story 21:20 (6b37bbe37dc5efb27344bb14)"
+  },
+  {
+   "date": "2027-01-02",
+   "what": "puzzle question brick1 (1 kg + half a brick) scheduled 08:00 (6b38450e5871fb99d5b5892a) + story 08:20 (6b384510392b2fb2d3fdc341); Buffer upload via direct PUT (no GitHub temp host needed)"
   }
  ],
  "trends": [
@@ -729,6 +746,11 @@
    "date": "2027-01-01",
    "what": "quick check: AOL/Parade/RD 'viral riddle trickier than you think' round-ups still dominate (family-relation riddles: 'someone's mother has four sons', 'Penny has 5 children', cows & chickens, 6 eggs)",
    "how_used": "family-relation riddle (2 fathers + 2 sons = 3 people) with the 'someone went hungry? think again' trap"
+  },
+  {
+   "date": "2027-01-02",
+   "what": "quick check: AOL/Parade 'viral riddle trickier than you think' round-ups still dominate (boys wear it daily, cities but not houses, 6 eggs, cows & chickens); nothing new rising",
+   "how_used": "weight maths trap (brick = 1 kg + half a brick) with the 'thinking 1.5 kg? read it again' line, same shape as our best reels (clock, subtract)"
   }
  ],
  "learnings": [
@@ -745,7 +767,8 @@
   "2026-12-29: Buffer metrics (as of 29 Dec ~06:30 IST) still only for stories: morning stories 10-20 views, evening 0-6; reels return no metrics. Still need IG Insights from the owner to judge reels.",
   "2026-12-30: Buffer now returns reel metrics. Clock puzzle question (29 Dec 08:00): 1960 views, 1416 reach, 35 likes, 10 comments, 17 shares, 2 saves, avg watch 14.7 s of 21.5 s = best reel so far. Tickle curiosity (29 Dec): 152 views, 3 likes, 0 shares, 10.9 s. Doubling down: puzzle questions with a 'don't say X' trap + featured-comments promise; curiosity needs a stronger hook.",
   "2026-12-31: Buffer metrics (06:00 IST): 30 Dec reels not in yet; stories again morning 10-11 views vs evening 2-5. Keep morning stories; evening stories low.",
-  "2027-01-01: Buffer reel metrics (00:30 UTC): puzzle questions win by far: clock 29 Dec 2007 views/17 shares/11 comments, subtract 30 Dec 2003 views/22 comments, cookies 31 Dec 470 views/6 comments (still growing). Answer reels 250-370 views. In This Town ~125-130 views but town5 avg watch 24.3 s of 38 s (best retention). Recaps ~140 views. Curiosity weakest (13-159 views). Keep the puzzle question format exactly; curiosity needs a stronger hook."
+  "2027-01-01: Buffer reel metrics (00:30 UTC): puzzle questions win by far: clock 29 Dec 2007 views/17 shares/11 comments, subtract 30 Dec 2003 views/22 comments, cookies 31 Dec 470 views/6 comments (still growing). Answer reels 250-370 views. In This Town ~125-130 views but town5 avg watch 24.3 s of 38 s (best retention). Recaps ~140 views. Curiosity weakest (13-159 views). Keep the puzzle question format exactly; curiosity needs a stronger hook.",
+  "2027-01-02: Buffer metrics (00:25 UTC): fish puzzle question 261 views/4 comments, answer reel 406 views/3 comments/1 save (answer reels now beat questions on day 1), 80 Days finale 111 views; snip_farming reels collapsed: December curiosity 6 views, town6 5 views, snip stories 3-10 views -> snip_farming reach problem (possible account-level issue); flag to owner."
  ],
  "snip_plan": {
   "from": "2026-12-24",
@@ -1074,6 +1097,17 @@
    ],
    "answer": "Only 3 people: grandfather, father, son",
    "post": "6b36f2db1ce30ac4b7c1d607"
+  },
+  "2027-01-02": {
+   "question": [
+    "A brick weighs one kilo, plus half a brick.",
+    "How much does the whole brick weigh?"
+   ],
+   "answer": "2 kg (half a brick = 1 kg)",
+   "trap": "1.5 kg",
+   "post": "6b38450e5871fb99d5b5892a",
+   "story": "6b384510392b2fb2d3fdc341",
+   "project": "pipeline/cutout/brick1"
   }
  },
  "buffer_limit_note": "Buffer plan allows 10 scheduled posts at once: morning run schedules at most 4 reels + 4 stories.",
