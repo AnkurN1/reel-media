@@ -687,6 +687,10 @@
   {
    "date": "2027-01-02",
    "what": "In This Town EP7 (jealous hair) scheduled 19:00 (6b384785392b2fb2d3fec64e) + story 19:20 (6b3847865871fb99d5b68074)"
+  },
+  {
+   "date": "2027-01-02",
+   "what": "recap NEW series Journey to the Centre of the Earth Part 1 scheduled 19:00 (6b384aa94ded4d9c913f17ab) + story 19:20 (6b384aa95871fb99d5b78d15)"
   }
  ],
  "trends": [
@@ -1264,7 +1268,7 @@
   }
  ],
  "recap": {
-  "series": "AROUND THE WORLD IN 80 DAYS",
+  "series": "JOURNEY TO THE CENTRE OF THE EARTH",
   "parts": [
    {
     "part": 1,
@@ -1309,12 +1313,25 @@
     "project": "pipeline/cutout/w80p3 (3D cutout skill)",
     "facts_note": "Plot points checked against Verne's novel (public domain): General Grant to San Francisco; buffalo herd delays the train; Mudge's sail-sledge to Omaha; China left NY 45 min before; Fogg buys the Henrietta and burns her woodwork; Fix arrests him at Liverpool, real robber caught 3 days earlier; arrives 8:50 pm, 5 min late; Aouda proposes; Passepartout learns from the reverend it is Saturday; gained a day going east; reaches the Reform Club at 8:45; marries Aouda. Kid-safe: Sioux attack and the punch left out.",
     "qa": "PASS: hook DAY 80! + clock + running Fogg at 0 s; 18 shots on words (cut every 1.5-4 s); 65.6 s (recap 55-65 s plan); 1080x1920 h264/aac 30fps; -15.1 LUFS TP -1.9; no silence >1.5 s; glitch 0/1968; board + sledge stills round (re-framed: was tiny, snow burnt white) + 12-frame final sheet viewed; voices narr/odys (Fogg)/guard (Fix)/crew (Passepartout) as in Parts 1-2; ends with next-story vote + follow. Weakest: flame on the ship barely visible; 0.6 s over the 65 s target."
+   },
+   {
+    "series": "Journey to the Centre of the Earth",
+    "part": 1,
+    "date": "2027-01-02",
+    "slot": "19:00 viral_ai_clash",
+    "buffer_post": "6b384aa94ded4d9c913f17ab",
+    "story": "6b384aa95871fb99d5b78d15",
+    "project": "pipeline/cutout/jce1 (3D cutout skill)",
+    "covers": "hook: three explorers underground, water ran out; title PART 1; Hamburg 1863, Lidenbrock finds a secret rune note in an old book; 300 years old; 'Nobody eats until we crack this code!'; Axel cracks it by accident, reads backwards; message: go down the volcano in Iceland where the shadow falls before July -> centre of the Earth; 'Uncle, that's impossible!' 'Pack your bags'; Iceland, Hans the quiet duck hunter; three holes on top; clouds, then the shadow points to the middle one; down into the dark; wrong tunnel, water runs out, Axel can barely stand; Hans hears a river, pickaxe, hot water bursts: the Hansbach; deeper; Axel turns around: all alone; Follow for Part 2",
+    "facts_checked": "Wikipedia plot summary: May 1863 Hamburg, Professor Otto Lidenbrock + nephew Axel, runic note by 16th-century alchemist Arne Saknussemm in a saga manuscript; message 'descend into the crater of Snaefells Jokull which Scartaris's shadow caresses just before the calends of July'; hire Hans Bjelke, eiderduck hunter, stoical; late June descend; wrong turn, water runs out, Axel nearly dies, Hans finds a subterranean river named the Hansbach; Axel later diverges from the others and is lost. From the novel: Axel discovers the cipher reads backwards; the professor forbids food until it is solved; three chimneys in the crater; the Hansbach is a hot spring.",
+    "qa": "PASS: hook cave + 3 explorers + lantern at 0 s, NO WATER! sign + flask tip by 3 s; 18 shots on story words, cut every 1.5-6 s; 66.1 s (recap plan 55-65 s; finale yesterday 65.6 s); 1080x1920 h264/aac 30fps; -15.0 LUFS TP -1.9; no silence >1.5 s; glitch 0/1982; board + 2 still rounds (fixed: cave faces blown white by the night grade + near lamp -> interior grade + dimmer high lamp; crater re-staged with holes in front; water drops made bright) + 20-frame final sheet viewed; voices narr af_heart / Lidenbrock odys am_michael / Axel crew am_fenrir; kid-safe. Weakest: cave is simple rock primitives; crater shadow beam is faint, the orange middle hole carries the reveal."
    }
   ],
-  "status": "AROUND THE WORLD IN 80 DAYS: COMPLETE. Part 1 30 Dec, Part 2 31 Dec, Part 3 = FINALE 1 Jan 19:00 (pipeline/cutout/w80p3: Pacific ship, buffalo herd, sail sledge, buys + burns the ship, Fix arrests the wrong man, 5 min late, Aouda proposes, 'only Saturday' date-line twist, wins, marries Aouda). NEXT recap slot starts a NEW public-domain adventure at Part 1 (read the Part 3 comments for votes; ideas: Journey to the Centre of the Earth, Sinbad, Robinson Crusoe, Twenty Thousand Leagues Under the Sea).",
+  "status": "JOURNEY TO THE CENTRE OF THE EARTH (Verne, PD): Part 1 posted 2 Jan 19:00 (pipeline/cutout/jce1). Plan: Part 2 = Axel lost alone in the dark, hears voices through the rock (whispering gallery), finds the others; the underground sea with a raft; giant sea monsters battle; Part 3 = storm, giant shepherd/mastodons glimpse (optional), blocked passage, explosion, the raft is swept up a volcano shaft on lava/water and they pop out of Stromboli in Italy. Kid-safe. Cast: narr af_heart, Lidenbrock = odys (am_michael), Axel = crew (am_fenrir), Hans silent.",
   "series_done": [
    "THE ODYSSEY (3 parts, 24-26 Dec)",
-   "TREASURE ISLAND (3 parts, 27-29 Dec)"
+   "TREASURE ISLAND (3 parts, 27-29 Dec)",
+   "AROUND THE WORLD IN 80 DAYS (3 parts, 30 Dec - 1 Jan)"
   ],
   "ti_parts": [
    {

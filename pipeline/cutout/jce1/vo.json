@@ -1,0 +1,96 @@
+{
+"lead": 0.1,
+"tail": 1.2,
+"lines": [
+{
+"who": "narr",
+"text": "Three explorers, deep under the ground. And their water just ran out.",
+"gap": 0.3
+},
+{
+"who": "narr",
+"text": "Journey to the Centre of the Earth. Part one.",
+"gap": 0.35
+},
+{
+"who": "narr",
+"text": "Hamburg, 1863. Professor Lidenbrock finds a secret note inside an old book.",
+"gap": 0.2
+},
+{
+"who": "narr",
+"text": "It's written in runes, three hundred years old.",
+"gap": 0.2
+},
+{
+"who": "odys",
+"text": "Nobody eats until we crack this code!",
+"gap": 0.25
+},
+{
+"who": "narr",
+"text": "His nephew Axel cracks it by accident. The message reads backwards!",
+"gap": 0.2
+},
+{
+"who": "narr",
+"text": "Go down the volcano in Iceland, where the mountain's shadow falls before July, and you will reach the centre of the Earth.",
+"gap": 0.25
+},
+{
+"who": "crew",
+"text": "Uncle, that's impossible!",
+"gap": 0.15
+},
+{
+"who": "odys",
+"text": "Pack your bags, Axel.",
+"gap": 0.3
+},
+{
+"who": "narr",
+"text": "In Iceland, they hire Hans, a quiet duck hunter who never panics.",
+"gap": 0.2
+},
+{
+"who": "narr",
+"text": "On top of the volcano, three dark holes. Which one?",
+"gap": 0.2
+},
+{
+"who": "narr",
+"text": "Clouds hide the sun for days. Then, just before July, the shadow points to the middle one.",
+"gap": 0.2
+},
+{
+"who": "narr",
+"text": "Down they go, into the dark.",
+"gap": 0.3
+},
+{
+"who": "narr",
+"text": "But they take a wrong tunnel. The water runs out, and Axel can barely stand.",
+"gap": 0.2
+},
+{
+"who": "narr",
+"text": "Then Hans puts his ear to the rock, and hears a river!",
+"gap": 0.2
+},
+{
+"who": "narr",
+"text": "One swing of his pickaxe, and hot water bursts out. They name it the Hansbach.",
+"gap": 0.3
+},
+{
+"who": "narr",
+"text": "Deeper and deeper they go. Until Axel turns around, and he is all alone.",
+"gap": 0.4
+},
+{
+"who": "narr",
+"text": "Follow, so you don't miss Part two!",
+"gap": 0.2
+}
+]
+}
