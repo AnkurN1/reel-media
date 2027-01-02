@@ -1,0 +1,96 @@
+{
+"lead": 0.1,
+"tail": 1.2,
+"lines": [
+{
+"who": "milo",
+"text": "In this town, when you feel jealous, your hair turns bright green.",
+"gap": 0.2
+},
+{
+"who": "bo",
+"text": "Do you like my new bike?",
+"gap": 0.15
+},
+{
+"who": "milo",
+"text": "Not really, I said.",
+"gap": 0.15
+},
+{
+"who": "milo",
+"text": "My hair went green.",
+"gap": 0.25
+},
+{
+"who": "milo",
+"text": "The baker saw a bigger bakery. Green.",
+"gap": 0.2
+},
+{
+"who": "milo",
+"text": "The mayor saw a taller hat. Very green.",
+"gap": 0.25
+},
+{
+"who": "milo",
+"text": "So people here wear really big hats.",
+"gap": 0.2
+},
+{
+"who": "milo",
+"text": "And me? I'm jealous of everything, and no hat fits me.",
+"gap": 0.3
+},
+{
+"who": "milo",
+"text": "My dog has a nicer bed than me. Green again.",
+"gap": 0.3
+},
+{
+"who": "milo",
+"text": "Then one day, the park lost all its trees.",
+"gap": 0.15
+},
+{
+"who": "milo",
+"text": "It was grey, and sad.",
+"gap": 0.25
+},
+{
+"who": "milo",
+"text": "So I looked at all my friends' presents. All of them. At once.",
+"gap": 0.2
+},
+{
+"who": "milo",
+"text": "My hair grew green, and tall, and wide.",
+"gap": 0.2
+},
+{
+"who": "milo",
+"text": "By lunch, the park had a forest again!",
+"gap": 0.15
+},
+{
+"who": "milo",
+"text": "The birds came back. The mayor even climbed a tree.",
+"gap": 0.3
+},
+{
+"who": "bo",
+"text": "I wish I had hair like that!",
+"gap": 0.15
+},
+{
+"who": "milo",
+"text": "Then hers turned green too.",
+"gap": 0.4
+},
+{
+"who": "milo",
+"text": "What would turn your hair green? Tell me below, and follow for the next town!",
+"gap": 0.2
+}
+]
+}

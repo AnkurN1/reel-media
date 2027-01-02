@@ -683,6 +683,10 @@
   {
    "date": "2027-01-02",
    "what": "puzzle question brick1 (1 kg + half a brick) scheduled 08:00 (6b38450e5871fb99d5b5892a) + story 08:20 (6b384510392b2fb2d3fdc341); Buffer upload via direct PUT (no GitHub temp host needed)"
+  },
+  {
+   "date": "2027-01-02",
+   "what": "In This Town EP7 (jealous hair) scheduled 19:00 (6b384785392b2fb2d3fec64e) + story 19:20 (6b3847865871fb99d5b68074)"
   }
  ],
  "trends": [
@@ -1440,6 +1444,17 @@
     "story": "6b36f5ecbb0f54f22d29ba7b",
     "story_summary": "Pip only glows a tiny bit; baker's free bread lights the ovens, Nana rescues a cat and the street lamps turn on; everyone holds the door 10 times; the mayor's show-off kindness doesn't glow; New Year's Eve blackout; Pip's tiny glow is the only light, he helps the tripped mayor up, the mayor glows for real, everyone helps and the fireworks go up; mayor: 'kind for real! Did everyone see that?' -> lights out again; CTA what would make you glow",
     "qa": "PASS: hook rule sign BE KIND = YOU GLOW + helper glowing at 0-2 s; 18 shots, cut every 1.3-4 s; 46.0 s; 1080x1920 h264/aac 30fps; -15.4 LUFS TP -2.0; no silence >1.5 s; glitch 0/1380; 3 board rounds + 12-frame final sheet viewed (fixed: blackout shots were not dark -> camera-space dark overlay; hidden townsperson in LOOK AT ME shot); voices milo/mayor; original rule + characters, kid-friendly. Weakest: night ground glows warm-bright near lamps; darkness signs are dim."
+   },
+   {
+    "ep": 7,
+    "date": "2027-01-02",
+    "rule": "feeling jealous turns your hair bright green",
+    "project": "pipeline/cutout/town7 (3D cutout skill)",
+    "slot": "19:00 snip_farming",
+    "buffer_post": "6b384785392b2fb2d3fec64e",
+    "story": "6b3847865871fb99d5b68074",
+    "story_summary": "STYLE.md 'Jealous hair': Lily's new bike -> Pip's hair goes green; baker (bigger bakery) and mayor (taller hat) go green; everyone wears giant hats; no hat fits Pip; dog's fancy bed; park loses its trees, grey; Pip looks at all friends' presents at once, hair grows huge, forest returns, birds back, mayor climbs a tree; Lily wishes for hair like that -> hers turns green; CTA",
+    "qa": "PASS: hook rule sign JEALOUS? = GREEN HAIR + green-haired townsman + faces at 0 s; 17 shots, cut every 1.2-3 s; 37.5 s (STYLE.md story is short; 2 lines added); 1080x1920 h264/aac 30fps; -15.4 LUFS TP -2.0; no silence >1.5 s; glitch 0/1124; board + stills round (fixed: grey park too washed out, mayor hidden behind tree canopy) + 16-frame final sheet viewed; voices milo (Pip) + bo (Lily); original rule + characters, kid-friendly. Weakest: flying hat + big hair cover part of the NO HAT FITS ME sign for ~1 s (caption carries it); length under the 45 s target."
    }
   ]
  }
