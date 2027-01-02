@@ -1,0 +1,11 @@
+{"lead": 0.1, "tail": 1.2, "lines": [
+{"who": "narr", "text": "The sky is blue all day. So why does it turn red at sunset?", "gap": 0.3},
+{"who": "narr", "text": "Sunlight looks white, but it's really every colour mixed together.", "gap": 0.25},
+{"who": "narr", "text": "When it hits the air, blue light bounces around the most, because it travels in shorter, smaller waves.", "gap": 0.25},
+{"who": "narr", "text": "That scattered blue fills the whole sky. That's why it looks blue!", "gap": 0.35},
+{"who": "narr", "text": "But at sunset, the Sun is low, and its light has to pass through up to thirty-eight times more air to reach you.", "gap": 0.25},
+{"who": "narr", "text": "Almost all the blue gets scattered away on the trip, so only the reds and oranges make it to your eyes.", "gap": 0.35},
+{"who": "narr", "text": "You see, the air is like a giant filter, and the sunlight has to squeeze through it.", "gap": 0.3},
+{"who": "narr", "text": "And on Mars? It's the opposite. Mars has blue sunsets!", "gap": 0.35},
+{"who": "narr", "text": "Did you know that? Comment below, send this to a friend who loves sunsets, and follow for more!", "gap": 0.2}
+]}

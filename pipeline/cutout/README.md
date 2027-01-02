@@ -19,3 +19,6 @@ Skill not in the session: fetch `3d-cutout-shorts.zip` with the Google Drive con
 ## Finishing (our files)
 Copy mix.py and finish.sh into the skill working folder. `bash finish.sh <slug> <shot start times> [bell times]` adds music + SFX,
 loudness, checks and a contact sheet. Latest full examples: tickle2/ (curiosity, 31 s) and clockq/ (puzzle question, 21 s).
+
+## Buffer upload (2 Jan 2027)
+upload_asset with `file` {name, size} then `curl --fail-with-body -X PUT --data-binary @file <upload.url>` works from the cloud box: no GitHub temp hosting needed. Pass the exact byte size (stat -c %s).
