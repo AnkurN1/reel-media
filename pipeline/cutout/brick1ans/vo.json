@@ -1,0 +1,56 @@
+{
+"lead": 0.15,
+"tail": 1.6,
+"lines": [
+{
+"who": "narr",
+"text": "This morning's puzzle. Did you get it right?",
+"gap": 0.35
+},
+{
+"who": "narr",
+"text": "A brick weighs one kilo, plus half a brick. How much does the whole brick weigh?",
+"gap": 0.4
+},
+{
+"who": "narr",
+"text": "Most people think one and a half kilos. That's the trap!",
+"gap": 0.35
+},
+{
+"who": "narr",
+"text": "Look at the scale. The whole brick balances one kilo plus half a brick.",
+"gap": 0.3
+},
+{
+"who": "narr",
+"text": "Take half a brick off both sides. Half a brick is left on one side, one kilo on the other.",
+"gap": 0.3
+},
+{
+"who": "narr",
+"text": "So half a brick weighs one kilo.",
+"gap": 0.3
+},
+{
+"who": "narr",
+"text": "The answer: the whole brick weighs two kilos!",
+"gap": 0.45
+},
+{
+"who": "narr",
+"text": "Winners get featured from tomorrow, so comment fast!",
+"gap": 0.4
+},
+{
+"who": "narr",
+"text": "New puzzle tomorrow at eight. The first three correct answers go on the podium.",
+"gap": 0.35
+},
+{
+"who": "narr",
+"text": "Follow so you don't miss it.",
+"gap": 0.2
+}
+]
+}

@@ -377,7 +377,17 @@
    "answer_working": "Whole brick = 1 kg + half a brick, so the other half of the brick weighs 1 kg; half = 1 kg, whole = 2 kg.",
    "accept_as_correct": "2 kg / 2 kilos / two kilograms / 2",
    "likely_wrong": "1.5 kg (the trap), 1 kg",
-   "qa": "PASS: hook 'CAN YOU SOLVE THIS IN 10 SEC?' + floating brick + hero at 0 s; 8 shots on words (cut every 2-6 s); balance scale shows 1 brick = 1 kg + half brick; trap beat 'THINKING 1.5 KG? READ IT AGAIN!'; 24.5 s; 1080x1920 h264/aac 30fps; -14.9 LUFS TP -2.0; no silence >1.5 s; glitch 0/736; board + stills round (scale was cut off -> shrunk/reframed) + 9-frame final sheet viewed; ends 'comment, first 3 correct featured tonight at 9' + empty podium + follow; narr af_heart; logic checked (b = 1 + b/2 -> b/2 = 1 -> b = 2 kg)"
+   "qa": "PASS: hook 'CAN YOU SOLVE THIS IN 10 SEC?' + floating brick + hero at 0 s; 8 shots on words (cut every 2-6 s); balance scale shows 1 brick = 1 kg + half brick; trap beat 'THINKING 1.5 KG? READ IT AGAIN!'; 24.5 s; 1080x1920 h264/aac 30fps; -14.9 LUFS TP -2.0; no silence >1.5 s; glitch 0/736; board + stills round (scale was cut off -> shrunk/reframed) + 9-frame final sheet viewed; ends 'comment, first 3 correct featured tonight at 9' + empty podium + follow; narr af_heart; logic checked (b = 1 + b/2 -> b/2 = 1 -> b = 2 kg)",
+   "answer_reel": {
+    "post": "6b3911d15491fab350c6e072",
+    "story": "6b3911d285d68a419cd74e43",
+    "slot": "21:00",
+    "story_slot": "21:20",
+    "project": "pipeline/cutout/brick1ans (3D cutout skill)",
+    "comment_source": "none: no 'PUZZLE COMMENTS' email found (checked 20:04-20:33 IST) -> answer-only version",
+    "winners": [],
+    "qa": "PASS: hook 'THE ANSWER / DID YOU GET IT?' + floating brick + hero at 0 s; 10 shots cut on words every 2-6 s; trap beat '1.5 KG? NOPE, THAT'S THE TRAP'; balance scale proof (whole brick = 1 kg + half; take half off both sides, still balanced -> half = 1 kg); reveal 'WHOLE BRICK 2 KG!' with rings + bell; 'winners featured from tomorrow, comment fast'; 34.4 s; 1080x1920 h264/aac 30fps; -15.1 LUFS TP -2.0; no silence >1.5 s; glitch 0/1033; 3 board rounds (scale reframed + enlarged, half=1kg shot rebuilt) + 10-frame final sheet viewed; narr af_heart only; logic checked (b = 1 + b/2 -> b = 2 kg)"
+   }
   }
  ],
  "log": [
